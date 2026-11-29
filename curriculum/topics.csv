@@ -1,0 +1,31 @@
+class_id,subject_id,subject_name,term,week,topic_id,topic_name,sustainability_link
+SS2,BIO,Biology,1,1,SS2-BIO-T1-W1,Nutrient cycling: the carbon cycle,true
+SS2,BIO,Biology,1,2,SS2-BIO-T1-W2,Nitrogen and water cycles,true
+SS2,BIO,Biology,1,3,SS2-BIO-T1-W3,Ecological associations,false
+SS2,BIO,Biology,1,4,SS2-BIO-T1-W4,Tolerance and adaptation,true
+SS2,BIO,Biology,1,5,SS2-BIO-T1-W5,Pollution,true
+SS2,BIO,Biology,1,6,SS2-BIO-T1-W6,Microorganisms around us,false
+SS2,BIO,Biology,1,7,SS2-BIO-T1-W7,Microorganisms in action,false
+SS2,BIO,Biology,1,8,SS2-BIO-T1-W8,Towards better health,false
+SS2,BIO,Biology,1,9,SS2-BIO-T1-W9,Excretion in animals,false
+SS2,BIO,Biology,1,10,SS2-BIO-T1-W10,Conservation of natural resources,true
+SS2,AGR,Agricultural Science,1,1,SS2-AGR-T1-W1,Land and its uses,true
+SS2,AGR,Agricultural Science,1,2,SS2-AGR-T1-W2,Land tenure systems,false
+SS2,AGR,Agricultural Science,1,3,SS2-AGR-T1-W3,Soil formation and the soil profile,true
+SS2,AGR,Agricultural Science,1,4,SS2-AGR-T1-W4,Soil fertility and its maintenance,true
+SS2,AGR,Agricultural Science,1,5,SS2-AGR-T1-W5,Soil erosion and conservation,true
+SS2,AGR,Agricultural Science,1,6,SS2-AGR-T1-W6,Farm surveying,false
+SS2,AGR,Agricultural Science,1,7,SS2-AGR-T1-W7,Farmstead planning,false
+SS2,AGR,Agricultural Science,1,8,SS2-AGR-T1-W8,Crop improvement,false
+SS2,AGR,Agricultural Science,1,9,SS2-AGR-T1-W9,Crop storage and food preservation,true
+SS2,AGR,Agricultural Science,1,10,SS2-AGR-T1-W10,Forest management,true
+SS2,GEO,Geography,1,1,SS2-GEO-T1-W1,The earth's crust and rocks,false
+SS2,GEO,Geography,1,2,SS2-GEO-T1-W2,Weathering,false
+SS2,GEO,Geography,1,3,SS2-GEO-T1-W3,Mountains,false
+SS2,GEO,Geography,1,4,SS2-GEO-T1-W4,Rivers and river features,false
+SS2,GEO,Geography,1,5,SS2-GEO-T1-W5,Elements of weather and climate,false
+SS2,GEO,Geography,1,6,SS2-GEO-T1-W6,Climate change,true
+SS2,GEO,Geography,1,7,SS2-GEO-T1-W7,Vegetation zones of Nigeria,false
+SS2,GEO,Geography,1,8,SS2-GEO-T1-W8,Environmental hazards,true
+SS2,GEO,Geography,1,9,SS2-GEO-T1-W9,Population,false
+SS2,GEO,Geography,1,10,SS2-GEO-T1-W10,Settlements,false

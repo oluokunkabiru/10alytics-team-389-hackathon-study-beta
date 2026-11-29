@@ -1,0 +1,66 @@
+{
+  "topic_id": "SS2-GEO-T1-W8",
+  "topic_name": "Environmental hazards",
+  "questions": [
+    {
+      "question_id": "SS2-GEO-T1-W8-Q001",
+      "topic_id": "SS2-GEO-T1-W8",
+      "objective_id": "SS2-GEO-T1-W8-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Desertification in northern Nigeria is made worse mainly by:",
+      "options": [
+        "Overgrazing and deforestation",
+        "Heavy snow",
+        "Too many rivers",
+        "Earthquakes"
+      ],
+      "answer": "A",
+      "explanation": "Removing plant cover exposes soil to wind and sun."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W8-Q002",
+      "topic_id": "SS2-GEO-T1-W8",
+      "objective_id": "SS2-GEO-T1-W8-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Gully erosion is a major problem in:",
+      "options": [
+        "South-eastern Nigeria",
+        "The Sahara",
+        "Sokoto only",
+        "The Lagos lagoon"
+      ],
+      "answer": "A",
+      "explanation": "States such as Anambra and Imo have severe gullies."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W8-Q003",
+      "topic_id": "SS2-GEO-T1-W8",
+      "objective_id": "SS2-GEO-T1-W8-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "apply",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Which is the best way to reduce flooding in a town?",
+      "options": [
+        "Pave over all open soil",
+        "Block canals",
+        "Keep drains clear and avoid building on floodplains",
+        "Dump refuse in drains"
+      ],
+      "answer": "C",
+      "explanation": "Clear drains and open floodplains let water flow away."
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "topic_id": "SS2-BIO-T1-W3",
+  "topic_name": "Ecological associations",
+  "questions": [
+    {
+      "question_id": "SS2-BIO-T1-W3-Q001",
+      "topic_id": "SS2-BIO-T1-W3",
+      "objective_id": "SS2-BIO-T1-W3-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "An association in which both organisms benefit is called:",
+      "options": [
+        "Commensalism",
+        "Parasitism",
+        "Mutualism",
+        "Predation"
+      ],
+      "answer": "C",
+      "explanation": "In mutualism (symbiosis) both partners gain."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W3-Q002",
+      "topic_id": "SS2-BIO-T1-W3",
+      "objective_id": "SS2-BIO-T1-W3-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "The relationship between Rhizobium and the roots of legumes is an example of:",
+      "options": [
+        "Parasitism",
+        "Competition",
+        "Mutualism",
+        "Commensalism"
+      ],
+      "answer": "C",
+      "explanation": "Rhizobium fixes nitrogen for the plant and receives food and shelter in return."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W3-Q003",
+      "topic_id": "SS2-BIO-T1-W3",
+      "objective_id": "SS2-BIO-T1-W3-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "A tapeworm living in the human intestine is an example of:",
+      "options": [
+        "Parasitism",
+        "Saprophytism",
+        "Mutualism",
+        "Commensalism"
+      ],
+      "answer": "A",
+      "explanation": "The tapeworm benefits while the host is harmed."
+    }
+  ]
+}

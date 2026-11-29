@@ -1,0 +1,66 @@
+{
+  "topic_id": "SS2-BIO-T1-W5",
+  "topic_name": "Pollution",
+  "questions": [
+    {
+      "question_id": "SS2-BIO-T1-W5-Q001",
+      "topic_id": "SS2-BIO-T1-W5",
+      "objective_id": "SS2-BIO-T1-W5-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Which gas is a major cause of acid rain?",
+      "options": [
+        "Ozone",
+        "Carbon monoxide",
+        "Sulphur dioxide",
+        "Methane"
+      ],
+      "answer": "C",
+      "explanation": "SO2 dissolves in rainwater to form sulphuric acid."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W5-Q002",
+      "topic_id": "SS2-BIO-T1-W5",
+      "objective_id": "SS2-BIO-T1-W5-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Excess fertiliser washing into a pond causes rapid growth of algae. This is called:",
+      "options": [
+        "Desertification",
+        "Leaching",
+        "Biomagnification",
+        "Eutrophication"
+      ],
+      "answer": "D",
+      "explanation": "Nutrient enrichment causes algal blooms that use up oxygen in the water."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W5-Q003",
+      "topic_id": "SS2-BIO-T1-W5",
+      "objective_id": "SS2-BIO-T1-W5-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "apply",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Which is the best way for a community to reduce plastic waste blocking its drains?",
+      "options": [
+        "Reduce, reuse and recycle plastics",
+        "Burn plastics in the open",
+        "Dump plastics in the river at night",
+        "Bury plastics near streams"
+      ],
+      "answer": "A",
+      "explanation": "Cutting plastic use and recycling removes the waste without polluting air or water."
+    }
+  ]
+}

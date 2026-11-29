@@ -1,0 +1,66 @@
+{
+  "topic_id": "SS2-AGR-T1-W2",
+  "topic_name": "Land tenure systems",
+  "questions": [
+    {
+      "question_id": "SS2-AGR-T1-W2-Q001",
+      "topic_id": "SS2-AGR-T1-W2",
+      "objective_id": "SS2-AGR-T1-W2-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Land passed down within a family from one generation to the next is held by:",
+      "options": [
+        "Leasehold",
+        "Tenancy",
+        "Inheritance",
+        "Government ownership"
+      ],
+      "answer": "C",
+      "explanation": "Inheritance transfers land within the family."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W2-Q002",
+      "topic_id": "SS2-AGR-T1-W2",
+      "objective_id": "SS2-AGR-T1-W2-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Nigeria's Land Use Act of 1978 vests land in each state in the:",
+      "options": [
+        "Family heads",
+        "Local chiefs",
+        "State Governor",
+        "Farmers"
+      ],
+      "answer": "C",
+      "explanation": "The Act places land in trust with the Governor of each state."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W2-Q003",
+      "topic_id": "SS2-AGR-T1-W2",
+      "objective_id": "SS2-AGR-T1-W2-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "A major disadvantage of land inheritance is:",
+      "options": [
+        "Security of tenure",
+        "Land is obtained free",
+        "Land is easy to obtain",
+        "Fragmentation of land into small plots"
+      ],
+      "answer": "D",
+      "explanation": "Sharing among heirs splits land into plots too small to farm efficiently."
+    }
+  ]
+}

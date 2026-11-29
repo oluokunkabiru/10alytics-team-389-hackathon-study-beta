@@ -1,0 +1,66 @@
+{
+  "topic_id": "SS2-GEO-T1-W4",
+  "topic_name": "Rivers and river features",
+  "questions": [
+    {
+      "question_id": "SS2-GEO-T1-W4-Q001",
+      "topic_id": "SS2-GEO-T1-W4",
+      "objective_id": "SS2-GEO-T1-W4-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "A lake formed when a river meander is cut off is called:",
+      "options": [
+        "A waterfall",
+        "An ox-bow lake",
+        "A gorge",
+        "A crater lake"
+      ],
+      "answer": "B",
+      "explanation": "Ox-bow lakes form in the old (lower) stage."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W4-Q002",
+      "topic_id": "SS2-GEO-T1-W4",
+      "objective_id": "SS2-GEO-T1-W4-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "V-shaped valleys are typical of a river's:",
+      "options": [
+        "Delta",
+        "Old stage",
+        "Estuary",
+        "Youthful (upper) stage"
+      ],
+      "answer": "D",
+      "explanation": "Fast water cuts downward in the upper course."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W4-Q003",
+      "topic_id": "SS2-GEO-T1-W4",
+      "objective_id": "SS2-GEO-T1-W4-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "The Niger Delta was formed by:",
+      "options": [
+        "Volcanic activity",
+        "Wind",
+        "Deposition of sediment at the river mouth",
+        "Glaciers"
+      ],
+      "answer": "C",
+      "explanation": "Slow water at the mouth drops its load, building a delta."
+    }
+  ]
+}

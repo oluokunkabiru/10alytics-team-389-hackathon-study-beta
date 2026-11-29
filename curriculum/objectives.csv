@@ -1,0 +1,61 @@
+objective_id,topic_id,objective
+SS2-BIO-T1-W1-O1,SS2-BIO-T1-W1,Describe the processes that move carbon through the environment
+SS2-BIO-T1-W1-O2,SS2-BIO-T1-W1,Explain how human activities alter the carbon cycle
+SS2-BIO-T1-W2-O1,SS2-BIO-T1-W2,Describe the stages of the nitrogen cycle
+SS2-BIO-T1-W2-O2,SS2-BIO-T1-W2,Describe the stages of the water cycle
+SS2-BIO-T1-W3-O1,SS2-BIO-T1-W3,"Distinguish between parasitism, mutualism and commensalism"
+SS2-BIO-T1-W3-O2,SS2-BIO-T1-W3,Give examples of each type of association
+SS2-BIO-T1-W4-O1,SS2-BIO-T1-W4,Explain the tolerance range of organisms
+SS2-BIO-T1-W4-O2,SS2-BIO-T1-W4,Describe how organisms are adapted to their habitats
+SS2-BIO-T1-W5-O1,SS2-BIO-T1-W5,Identify types and sources of pollutants
+SS2-BIO-T1-W5-O2,SS2-BIO-T1-W5,Explain the effects and control of pollution
+SS2-BIO-T1-W6-O1,SS2-BIO-T1-W6,Identify the main groups of microorganisms
+SS2-BIO-T1-W6-O2,SS2-BIO-T1-W6,Describe where microorganisms are found
+SS2-BIO-T1-W7-O1,SS2-BIO-T1-W7,Describe beneficial uses of microorganisms
+SS2-BIO-T1-W7-O2,SS2-BIO-T1-W7,Describe harmful effects of microorganisms
+SS2-BIO-T1-W8-O1,SS2-BIO-T1-W8,Describe common diseases and their causes
+SS2-BIO-T1-W8-O2,SS2-BIO-T1-W8,"Explain how diseases are prevented, including vaccination"
+SS2-BIO-T1-W9-O1,SS2-BIO-T1-W9,Identify excretory organs in mammals
+SS2-BIO-T1-W9-O2,SS2-BIO-T1-W9,Describe the structure and function of the kidney
+SS2-BIO-T1-W10-O1,SS2-BIO-T1-W10,Identify natural resources and explain why they should be conserved
+SS2-BIO-T1-W10-O2,SS2-BIO-T1-W10,Describe methods of conservation
+SS2-AGR-T1-W1-O1,SS2-AGR-T1-W1,Identify the uses of land
+SS2-AGR-T1-W1-O2,SS2-AGR-T1-W1,Explain factors affecting the availability of land for agriculture
+SS2-AGR-T1-W2-O1,SS2-AGR-T1-W2,Describe the types of land tenure
+SS2-AGR-T1-W2-O2,SS2-AGR-T1-W2,State the advantages and disadvantages of each system
+SS2-AGR-T1-W3-O1,SS2-AGR-T1-W3,Explain the factors and processes of soil formation
+SS2-AGR-T1-W3-O2,SS2-AGR-T1-W3,Describe the horizons of a soil profile
+SS2-AGR-T1-W4-O1,SS2-AGR-T1-W4,Explain the roles of major plant nutrients
+SS2-AGR-T1-W4-O2,SS2-AGR-T1-W4,Describe methods of maintaining soil fertility
+SS2-AGR-T1-W5-O1,SS2-AGR-T1-W5,Describe the types and causes of soil erosion
+SS2-AGR-T1-W5-O2,SS2-AGR-T1-W5,Describe methods of soil conservation
+SS2-AGR-T1-W6-O1,SS2-AGR-T1-W6,Explain the meaning and importance of farm surveying
+SS2-AGR-T1-W6-O2,SS2-AGR-T1-W6,Identify survey equipment and their uses
+SS2-AGR-T1-W7-O1,SS2-AGR-T1-W7,State factors considered in farmstead planning
+SS2-AGR-T1-W7-O2,SS2-AGR-T1-W7,Describe the layout of a farmstead
+SS2-AGR-T1-W8-O1,SS2-AGR-T1-W8,State the aims of crop improvement
+SS2-AGR-T1-W8-O2,SS2-AGR-T1-W8,Describe methods of crop improvement
+SS2-AGR-T1-W9-O1,SS2-AGR-T1-W9,Explain the causes of post-harvest losses
+SS2-AGR-T1-W9-O2,SS2-AGR-T1-W9,Describe methods of storing and preserving crops
+SS2-AGR-T1-W10-O1,SS2-AGR-T1-W10,Explain the importance of forests
+SS2-AGR-T1-W10-O2,SS2-AGR-T1-W10,Describe forest regulations and management practices
+SS2-GEO-T1-W1-O1,SS2-GEO-T1-W1,Describe the structure of the earth
+SS2-GEO-T1-W1-O2,SS2-GEO-T1-W1,Classify rocks and describe how they form
+SS2-GEO-T1-W2-O1,SS2-GEO-T1-W2,Describe the types of weathering
+SS2-GEO-T1-W2-O2,SS2-GEO-T1-W2,Explain the factors that influence weathering
+SS2-GEO-T1-W3-O1,SS2-GEO-T1-W3,Describe the types of mountains
+SS2-GEO-T1-W3-O2,SS2-GEO-T1-W3,Explain how mountains are formed and why they are important
+SS2-GEO-T1-W4-O1,SS2-GEO-T1-W4,Describe the stages of a river
+SS2-GEO-T1-W4-O2,SS2-GEO-T1-W4,Explain the features formed at each stage
+SS2-GEO-T1-W5-O1,SS2-GEO-T1-W5,Distinguish between weather and climate
+SS2-GEO-T1-W5-O2,SS2-GEO-T1-W5,Identify instruments for measuring weather elements
+SS2-GEO-T1-W6-O1,SS2-GEO-T1-W6,Explain the causes of climate change
+SS2-GEO-T1-W6-O2,SS2-GEO-T1-W6,Describe the effects of climate change and ways to reduce it
+SS2-GEO-T1-W7-O1,SS2-GEO-T1-W7,Identify the vegetation zones of Nigeria
+SS2-GEO-T1-W7-O2,SS2-GEO-T1-W7,Describe the characteristics of each zone
+SS2-GEO-T1-W8-O1,SS2-GEO-T1-W8,Identify environmental hazards in Nigeria
+SS2-GEO-T1-W8-O2,SS2-GEO-T1-W8,Explain their causes and how they can be managed
+SS2-GEO-T1-W9-O1,SS2-GEO-T1-W9,Explain the factors affecting population distribution
+SS2-GEO-T1-W9-O2,SS2-GEO-T1-W9,Describe the effects of population growth
+SS2-GEO-T1-W10-O1,SS2-GEO-T1-W10,Distinguish between rural and urban settlements
+SS2-GEO-T1-W10-O2,SS2-GEO-T1-W10,Describe settlement patterns and functions

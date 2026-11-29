@@ -1,0 +1,66 @@
+{
+  "topic_id": "SS2-BIO-T1-W8",
+  "topic_name": "Towards better health",
+  "questions": [
+    {
+      "question_id": "SS2-BIO-T1-W8-Q001",
+      "topic_id": "SS2-BIO-T1-W8",
+      "objective_id": "SS2-BIO-T1-W8-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Cholera is caused by:",
+      "options": [
+        "Vibrio cholerae",
+        "Influenza virus",
+        "Mycobacterium tuberculosis",
+        "Plasmodium falciparum"
+      ],
+      "answer": "A",
+      "explanation": "Cholera is a bacterial disease spread through contaminated water."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W8-Q002",
+      "topic_id": "SS2-BIO-T1-W8",
+      "objective_id": "SS2-BIO-T1-W8-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Vaccination protects the body by:",
+      "options": [
+        "Killing all germs in the body",
+        "Removing toxins from the blood",
+        "Increasing the number of red blood cells",
+        "Stimulating the production of antibodies"
+      ],
+      "answer": "D",
+      "explanation": "A vaccine trains the immune system to recognise the pathogen."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W8-Q003",
+      "topic_id": "SS2-BIO-T1-W8",
+      "objective_id": "SS2-BIO-T1-W8-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "apply",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Sleeping under insecticide-treated nets mainly prevents:",
+      "options": [
+        "Tuberculosis",
+        "Cholera",
+        "Malaria",
+        "Typhoid"
+      ],
+      "answer": "C",
+      "explanation": "Nets stop Anopheles mosquitoes that carry Plasmodium from biting."
+    }
+  ]
+}

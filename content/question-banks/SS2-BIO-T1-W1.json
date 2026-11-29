@@ -1,0 +1,66 @@
+{
+  "topic_id": "SS2-BIO-T1-W1",
+  "topic_name": "Nutrient cycling: the carbon cycle",
+  "questions": [
+    {
+      "question_id": "SS2-BIO-T1-W1-Q001",
+      "topic_id": "SS2-BIO-T1-W1",
+      "objective_id": "SS2-BIO-T1-W1-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Which process removes carbon dioxide from the atmosphere?",
+      "options": [
+        "Combustion",
+        "Respiration",
+        "Decay",
+        "Photosynthesis"
+      ],
+      "answer": "D",
+      "explanation": "Green plants take in CO2 during photosynthesis and convert it to glucose."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W1-Q002",
+      "topic_id": "SS2-BIO-T1-W1",
+      "objective_id": "SS2-BIO-T1-W1-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Burning fossil fuels affects the carbon cycle mainly by:",
+      "options": [
+        "Fixing nitrogen in the soil",
+        "Increasing oxygen production",
+        "Increasing the amount of CO2 in the atmosphere",
+        "Reducing the amount of CO2 in the atmosphere"
+      ],
+      "answer": "C",
+      "explanation": "Combustion releases carbon stored for millions of years as CO2."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W1-Q003",
+      "topic_id": "SS2-BIO-T1-W1",
+      "objective_id": "SS2-BIO-T1-W1-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Which organisms return carbon locked in dead plants and animals to the air?",
+      "options": [
+        "Producers",
+        "Carnivores",
+        "Herbivores",
+        "Decomposers"
+      ],
+      "answer": "D",
+      "explanation": "Decomposers break down dead matter and release CO2 through respiration."
+    }
+  ]
+}

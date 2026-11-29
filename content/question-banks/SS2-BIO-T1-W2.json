@@ -1,0 +1,66 @@
+{
+  "topic_id": "SS2-BIO-T1-W2",
+  "topic_name": "Nitrogen and water cycles",
+  "questions": [
+    {
+      "question_id": "SS2-BIO-T1-W2-Q001",
+      "topic_id": "SS2-BIO-T1-W2",
+      "objective_id": "SS2-BIO-T1-W2-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Which bacteria convert ammonium compounds to nitrites?",
+      "options": [
+        "Rhizobium",
+        "Pseudomonas",
+        "Nitrosomonas",
+        "Azotobacter"
+      ],
+      "answer": "C",
+      "explanation": "Nitrosomonas carries out the first step of nitrification."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W2-Q002",
+      "topic_id": "SS2-BIO-T1-W2",
+      "objective_id": "SS2-BIO-T1-W2-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "The loss of water vapour from the leaves of plants is called:",
+      "options": [
+        "Evaporation",
+        "Condensation",
+        "Precipitation",
+        "Transpiration"
+      ],
+      "answer": "D",
+      "explanation": "Transpiration is evaporation of water through the stomata of leaves."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W2-Q003",
+      "topic_id": "SS2-BIO-T1-W2",
+      "objective_id": "SS2-BIO-T1-W2-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Denitrifying bacteria:",
+      "options": [
+        "Fix nitrogen in root nodules",
+        "Convert nitrites to nitrates",
+        "Convert ammonia to nitrites",
+        "Convert nitrates to nitrogen gas"
+      ],
+      "answer": "D",
+      "explanation": "Denitrification returns nitrogen to the atmosphere as N2 gas."
+    }
+  ]
+}

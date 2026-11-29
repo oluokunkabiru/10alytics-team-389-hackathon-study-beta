@@ -1,0 +1,66 @@
+{
+  "topic_id": "SS2-BIO-T1-W9",
+  "topic_name": "Excretion in animals",
+  "questions": [
+    {
+      "question_id": "SS2-BIO-T1-W9-Q001",
+      "topic_id": "SS2-BIO-T1-W9",
+      "objective_id": "SS2-BIO-T1-W9-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "The functional unit of the kidney is the:",
+      "options": [
+        "Alveolus",
+        "Nephron",
+        "Neuron",
+        "Villus"
+      ],
+      "answer": "B",
+      "explanation": "Each kidney contains about a million nephrons."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W9-Q002",
+      "topic_id": "SS2-BIO-T1-W9",
+      "objective_id": "SS2-BIO-T1-W9-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "The main nitrogenous waste in mammalian urine is:",
+      "options": [
+        "Uric acid",
+        "Carbon dioxide",
+        "Urea",
+        "Ammonia"
+      ],
+      "answer": "C",
+      "explanation": "The liver converts ammonia to urea, which the kidneys excrete."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W9-Q003",
+      "topic_id": "SS2-BIO-T1-W9",
+      "objective_id": "SS2-BIO-T1-W9-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Ultrafiltration in the kidney takes place in the:",
+      "options": [
+        "Ureter",
+        "Collecting duct",
+        "Loop of Henle",
+        "Glomerulus and Bowman's capsule"
+      ],
+      "answer": "D",
+      "explanation": "High blood pressure in the glomerulus forces small molecules into Bowman's capsule."
+    }
+  ]
+}

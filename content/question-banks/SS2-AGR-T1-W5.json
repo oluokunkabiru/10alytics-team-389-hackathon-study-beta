@@ -1,0 +1,66 @@
+{
+  "topic_id": "SS2-AGR-T1-W5",
+  "topic_name": "Soil erosion and conservation",
+  "questions": [
+    {
+      "question_id": "SS2-AGR-T1-W5-Q001",
+      "topic_id": "SS2-AGR-T1-W5",
+      "objective_id": "SS2-AGR-T1-W5-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "The removal of a thin, even layer of topsoil by running water is:",
+      "options": [
+        "Wind erosion",
+        "Gully erosion",
+        "Rill erosion",
+        "Sheet erosion"
+      ],
+      "answer": "D",
+      "explanation": "Sheet erosion is hard to see but removes the most fertile soil."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W5-Q002",
+      "topic_id": "SS2-AGR-T1-W5",
+      "objective_id": "SS2-AGR-T1-W5-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "apply",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "On sloping farmland, soil loss is best reduced by:",
+      "options": [
+        "Burning the bush",
+        "Contour ploughing and terracing",
+        "Removing all vegetation",
+        "Ploughing up and down the slope"
+      ],
+      "answer": "B",
+      "explanation": "Ridges across the slope slow runoff."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W5-Q003",
+      "topic_id": "SS2-AGR-T1-W5",
+      "objective_id": "SS2-AGR-T1-W5-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Which agent of erosion is most common in the dry north of Nigeria?",
+      "options": [
+        "Sea waves",
+        "Wind",
+        "Ice",
+        "Glaciers"
+      ],
+      "answer": "B",
+      "explanation": "Dry, loose soil with little cover is easily blown away."
+    }
+  ]
+}

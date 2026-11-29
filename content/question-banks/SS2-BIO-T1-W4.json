@@ -1,0 +1,66 @@
+{
+  "topic_id": "SS2-BIO-T1-W4",
+  "topic_name": "Tolerance and adaptation",
+  "questions": [
+    {
+      "question_id": "SS2-BIO-T1-W4-Q001",
+      "topic_id": "SS2-BIO-T1-W4",
+      "objective_id": "SS2-BIO-T1-W4-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Which adaptation helps desert plants reduce water loss?",
+      "options": [
+        "Many stomata on the upper leaf surface",
+        "Large air spaces in the leaves",
+        "Leaves reduced to spines",
+        "Broad thin leaves"
+      ],
+      "answer": "C",
+      "explanation": "Spines reduce the surface area from which water is lost."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W4-Q002",
+      "topic_id": "SS2-BIO-T1-W4",
+      "objective_id": "SS2-BIO-T1-W4-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "The range of an environmental factor within which an organism can survive is its:",
+      "options": [
+        "Habitat",
+        "Niche",
+        "Carrying capacity",
+        "Tolerance range"
+      ],
+      "answer": "D",
+      "explanation": "Outside its tolerance range an organism cannot survive."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W4-Q003",
+      "topic_id": "SS2-BIO-T1-W4",
+      "objective_id": "SS2-BIO-T1-W4-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Water hyacinth floats on water mainly because:",
+      "options": [
+        "It has thorns on its stem",
+        "It has a thick waxy cuticle",
+        "It has very deep roots",
+        "It has air spaces (aerenchyma) in its tissues"
+      ],
+      "answer": "D",
+      "explanation": "Aerenchyma traps air and makes the plant buoyant."
+    }
+  ]
+}

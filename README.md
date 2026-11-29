@@ -321,7 +321,9 @@ The Streamlit dashboard has five pages:
 4. **Question bank:** AI-generated questions waiting for approval, difficulty of each question and flagged faulty questions.
 5. **Impact:** paper, teacher time, data and money saved, with the formulas and assumptions behind each number.
 
-Teachers upload the CSV exported from the app, or use the built-in synthetic sample.
+Teachers upload the CSV exported from the app, or use the built-in synthetic sample. Uploads are cleaned, scored with the saved models and shown in memory only. Each page can be linked directly, for example `?page=at-risk-students`. All charts have a table view.
+
+On a fresh deployment with no `data/` folder, the dashboard rebuilds the seeded synthetic sample on first load (about 30 seconds).
 
 ## 9. Impact measurement
 

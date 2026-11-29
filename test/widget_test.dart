@@ -1,30 +1,28 @@
-// This is a basic Flutter widget test.
-//
-// To perform an interaction with a widget in your test, use the WidgetTester
-// utility in the flutter_test package. For example, you can send tap and scroll
-// gestures. You can also use WidgetTester to find child widgets in the widget
-// tree, read text, and verify that the values of widget properties are correct.
-
-import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-
+import 'package:sqflite_common_ffi/sqflite_ffi.dart';
+import 'package:team389_hackathon/app_state.dart';
+import 'package:team389_hackathon/data/attempt_store.dart';
 import 'package:team389_hackathon/main.dart';
 
 void main() {
-  testWidgets('Counter increments smoke test', (WidgetTester tester) async {
-    // Build our app and trigger a frame.
-    await tester.pumpWidget(const MyApp());
+  setUpAll(() {
+    sqfliteFfiInit();
+    databaseFactory = databaseFactoryFfi;
+  });
 
-    // Verify that our counter starts at 0.
-    expect(find.text('0'), findsOneWidget);
-    expect(find.text('1'), findsNothing);
+  testWidgets('home shows this week and the subjects', (tester) async {
+    final state = (await tester.runAsync(() async {
+      final store = await AttemptStore.open(path: inMemoryDatabasePath);
+      return AppState.load(rootBundle, store);
+    }))!;
 
-    // Tap the '+' icon and trigger a frame.
-    await tester.tap(find.byIcon(Icons.add));
-    await tester.pump();
+    await tester.pumpWidget(KoaditApp(state: state));
+    await tester.pumpAndSettle();
 
-    // Verify that our counter has incremented.
-    expect(find.text('0'), findsNothing);
-    expect(find.text('1'), findsOneWidget);
+    expect(find.text('Week 1 of 10'), findsOneWidget);
+    expect(find.text('This week'), findsOneWidget);
+    expect(find.text('Nutrient cycling: the carbon cycle'), findsOneWidget);
+    expect(find.text('Geography'), findsWidgets);
   });
 }

@@ -1,0 +1,9 @@
+[project]
+name = "studybeta-learning-insights"
+version = "0.1.0"
+description = "Analytics layer for StudyBeta Learning Insights (10Alytics Global Hackathon 2026)"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

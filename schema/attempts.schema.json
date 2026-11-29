@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:studybeta:schema:attempts",
+  "title": "Attempt row",
+  "description": "One row of attempts.csv as exported by the Flutter app (lib/data/attempt_csv.dart), after CSV values are parsed to their types. IDs are random; never names, phone numbers or device identifiers.",
+  "type": "object",
+  "required": ["attempt_id", "student_id", "school_id", "topic_id", "question_id", "session_id", "mode", "is_correct", "skipped", "time_taken_s", "answered_at"],
+  "additionalProperties": false,
+  "properties": {
+    "attempt_id": {"type": "string", "minLength": 1},
+    "student_id": {"type": "string", "pattern": "^STU-[A-Z0-9]+$"},
+    "school_id": {"type": "string", "minLength": 1},
+    "topic_id": {"type": "string"},
+    "question_id": {"type": "string"},
+    "session_id": {"type": "string", "minLength": 1},
+    "mode": {"enum": ["weekly", "practice", "drill", "exam"]},
+    "is_correct": {"type": "boolean"},
+    "skipped": {"type": "boolean"},
+    "time_taken_s": {"type": "integer", "minimum": 1},
+    "answered_at": {"type": "string", "format": "date-time"}
+  },
+  "not": {
+    "properties": {"is_correct": {"const": true}, "skipped": {"const": true}},
+    "required": ["is_correct", "skipped"]
+  }
+}

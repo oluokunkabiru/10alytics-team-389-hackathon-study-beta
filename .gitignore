@@ -46,3 +46,16 @@ app.*.map.json
 
 # Widget Preview related
 .widget_preview/
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+.ipynb_checkpoints/
+
+# Generated data (rebuild with the commands in README Section 10)
+data/synthetic/*
+!data/synthetic/.gitkeep
+data/processed/*
+!data/processed/.gitkeep

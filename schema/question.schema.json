@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:studybeta:schema:question",
+  "title": "Weekly topic question bank",
+  "description": "One file in content/question-banks/: all questions for one topic.",
+  "type": "object",
+  "required": ["topic_id", "topic_name", "questions"],
+  "properties": {
+    "topic_id": {"type": "string"},
+    "topic_name": {"type": "string"},
+    "questions": {"type": "array", "items": {"$ref": "#/$defs/question"}}
+  },
+  "$defs": {
+    "question": {
+      "type": "object",
+      "required": ["question_id", "topic_id", "objective_id", "source", "bloom_level", "difficulty_tag", "review_status"],
+      "properties": {
+        "question_id": {"type": "string", "minLength": 1},
+        "topic_id": {"type": "string"},
+        "objective_id": {"type": "string"},
+        "source": {"enum": ["ai", "waec", "neco", "jamb", "teacher"]},
+        "exam_year": {"type": ["integer", "null"], "minimum": 1980, "maximum": 2100},
+        "bloom_level": {"enum": ["remember", "understand", "apply"]},
+        "difficulty_tag": {"enum": ["easy", "medium", "hard"]},
+        "review_status": {"enum": ["draft", "approved", "rejected"]},
+        "generator_model": {"type": ["string", "null"]},
+        "question": {"type": "string", "minLength": 1},
+        "options": {"type": "array", "items": {"type": "string", "minLength": 1}, "minItems": 4, "maxItems": 4, "uniqueItems": true},
+        "answer": {"enum": ["A", "B", "C", "D"]},
+        "explanation": {"type": "string"}
+      },
+      "allOf": [
+        {
+          "if": {"properties": {"source": {"const": "ai"}}},
+          "then": {"required": ["generator_model", "question", "options", "answer", "explanation"]}
+        },
+        {
+          "if": {"properties": {"source": {"enum": ["waec", "neco", "jamb"]}}},
+          "then": {"required": ["exam_year"]}
+        }
+      ]
+    }
+  }
+}

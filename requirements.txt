@@ -1,0 +1,6 @@
+# Python analytics layer (README Sections 5 and 10). Python 3.11+.
+pandas>=2.2
+numpy>=2.0
+jsonschema>=4.23
+python-dotenv>=1.0
+pytest>=8.3

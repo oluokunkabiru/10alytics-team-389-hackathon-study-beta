@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:studybeta:schema:curriculum",
+  "title": "Curriculum map rows",
+  "description": "One row of curriculum/topics.csv or curriculum/objectives.csv, after CSV values are parsed to their types.",
+  "$defs": {
+    "topic": {
+      "type": "object",
+      "required": ["class_id", "subject_id", "subject_name", "term", "week", "topic_id", "topic_name", "sustainability_link"],
+      "additionalProperties": false,
+      "properties": {
+        "class_id": {"type": "string", "pattern": "^(JS|SS)[1-3]$"},
+        "subject_id": {"type": "string", "pattern": "^[A-Z]{2,5}$"},
+        "subject_name": {"type": "string", "minLength": 1},
+        "term": {"type": "integer", "enum": [1, 2, 3]},
+        "week": {"type": "integer", "minimum": 1, "maximum": 14},
+        "topic_id": {"type": "string", "pattern": "^(JS|SS)[1-3]-[A-Z]{2,5}-T[1-3]-W[0-9]{1,2}$"},
+        "topic_name": {"type": "string", "minLength": 1},
+        "sustainability_link": {"type": "boolean"}
+      }
+    },
+    "objective": {
+      "type": "object",
+      "required": ["objective_id", "topic_id", "objective"],
+      "additionalProperties": false,
+      "properties": {
+        "objective_id": {"type": "string", "pattern": "^(JS|SS)[1-3]-[A-Z]{2,5}-T[1-3]-W[0-9]{1,2}-O[0-9]+$"},
+        "topic_id": {"type": "string"},
+        "objective": {"type": "string", "minLength": 1}
+      }
+    }
+  }
+}

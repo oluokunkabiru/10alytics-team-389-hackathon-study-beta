@@ -1,6 +1,6 @@
 /// Build-time settings for the hackathon demo.
 class AppConfig {
-  static const appName = 'Koadit Learning Insights';
+  static const appName = 'StudyBeta';
   static const classLabel = 'SS 2';
   static const termLabel = 'First term';
 

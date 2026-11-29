@@ -12,7 +12,7 @@ class AttemptStore {
   final Database _db;
 
   static Future<AttemptStore> open({String? path}) async {
-    final dbPath = path ?? p.join(await getDatabasesPath(), 'koadit_insights.db');
+    final dbPath = path ?? p.join(await getDatabasesPath(), 'studybeta.db');
     final db = await openDatabase(
       dbPath,
       version: 1,

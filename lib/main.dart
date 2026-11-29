@@ -20,11 +20,11 @@ Future<void> main() async {
   }
   final store = await AttemptStore.open();
   final state = await AppState.load(rootBundle, store);
-  runApp(KoaditApp(state: state));
+  runApp(StudyBetaApp(state: state));
 }
 
-class KoaditApp extends StatelessWidget {
-  const KoaditApp({super.key, required this.state});
+class StudyBetaApp extends StatelessWidget {
+  const StudyBetaApp({super.key, required this.state});
 
   final AppState state;
 

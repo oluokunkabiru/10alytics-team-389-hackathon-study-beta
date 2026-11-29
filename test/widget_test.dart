@@ -17,7 +17,7 @@ void main() {
       return AppState.load(rootBundle, store);
     }))!;
 
-    await tester.pumpWidget(KoaditApp(state: state));
+    await tester.pumpWidget(StudyBetaApp(state: state));
     await tester.pumpAndSettle();
 
     expect(find.text('Week 1 of 10'), findsOneWidget);

@@ -5,10 +5,10 @@
 // 'flutter create' template.
 
 // The application's name. By default this is also the title of the Flutter window.
-PRODUCT_NAME = team389_hackathon
+PRODUCT_NAME = StudyBeta
 
 // The application's bundle identifier
 PRODUCT_BUNDLE_IDENTIFIER = com.team389.team389Hackathon
 
 // The copyright displayed in application information
-PRODUCT_COPYRIGHT = Copyright © 2026 com.team389. All rights reserved.
+PRODUCT_COPYRIGHT = Copyright © 2026 The StudyBeta team. All rights reserved.

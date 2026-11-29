@@ -1,20 +1,19 @@
-# Koadit Learning Insights
+# StudyBeta
 
 **Weekly, curriculum-aligned question banks with AI-generated questions and learning analytics, so students practise what they are taught each week and schools spend study time, paper and teacher hours where they matter most.**
 
 Built for the **10Alytics Global Hackathon 2026**, Education track (aligned with **SDG 12: Responsible Consumption and Production**).
 
-Koadit Learning Insights organises practice around the **NERDC curriculum**, week by week: Class → Subject → Term → Week → Topic → Questions. When Week 4 of SS 2 Biology is *Excretion*, students get a question bank on Excretion only, combining AI-generated questions with standard exam-style questions on that same topic. Their answers feed machine-learning models and a school dashboard that show teachers which topics each class has mastered and which need reteaching.
+StudyBeta organises practice around the **NERDC curriculum**, week by week: Class → Subject → Term → Week → Topic → Questions. When Week 4 of SS 2 Biology is *Excretion*, students get a question bank on Excretion only, combining AI-generated questions with standard exam-style questions on that same topic. Their answers feed machine-learning models and a school dashboard that show teachers which topics each class has mastered and which need reteaching.
 
-It works as an analytics and AI layer for [Koadit Exam Prep](https://play.google.com/store/apps/details?id=com.koadit.examprep), an offline exam-practice app built in Flutter. This repository holds the hackathon module: the curriculum map, the AI question generator, the data pipeline, the models, the dashboard and the impact calculator.
+StudyBeta has two parts: an offline student app built in Flutter (Android, iOS, macOS, Windows and Linux), and a Python analytics layer. This repository holds both: the curriculum map, the question banks, the student app, the AI question generator, the data pipeline, the models, the dashboard and the impact calculator.
 
 | | |
 |---|---|
 | Live dashboard | `<add deployed Streamlit URL>` |
 | Demo video | `<add link>` |
 | Pitch deck (PDF) | [`docs/pitch-deck.pdf`](docs/pitch-deck.pdf) |
-| Host app (Android) | [Koadit Exam Prep on Google Play](https://play.google.com/store/apps/details?id=com.koadit.examprep) |
-| Host app (Windows / Linux) | [koadit.com/products/koadit-exam-prep/desktop](https://koadit.com/products/koadit-exam-prep/desktop) |
+| Student app builds | `<add release links>` |
 
 ---
 
@@ -64,7 +63,7 @@ Teachers rarely have the data to see which students are falling behind, in which
 | **School dashboard** | Weekly topic mastery by class, topics to reteach, at-risk students and AI question quality | Teachers, school heads |
 | **Impact calculator** | Estimates paper, teacher time, data and money saved, with every formula and assumption shown | Schools, funders, judges |
 
-Everything is designed for schools with **little or no internet**. Questions are generated and approved ahead of time, then shared to students' phones offline by the host app. Results come back to the teacher's device over nearby links, and the dashboard can run locally on a school computer.
+Everything is designed for schools with **little or no internet**. Questions are generated and approved ahead of time, then bundled into the student app, which works fully offline. Results come back to the teacher's device over nearby links, and the dashboard can run locally on a school computer.
 
 ## 3. Demo scope
 
@@ -72,12 +71,12 @@ To keep the demo focused, the hackathon build covers:
 
 | | |
 |---|---|
-| **Class** | `<e.g. SS 2>` |
-| **Term** | `<e.g. First term>` |
-| **Subjects** | `<3–5 subjects, e.g. Biology, Agricultural Science, Geography, Chemistry, Mathematics>` |
-| **Weeks** | `<e.g. Weeks 1–10>` |
-| **Topics** | `<n>` topics, from the NERDC scheme of work |
-| **Questions** | `<n>` AI-generated and teacher-approved, plus `<n>` exam-style questions (kept private, see [Section 14](#14-scope-of-this-repository-and-content-rights)) |
+| **Class** | SS 2 |
+| **Term** | First term |
+| **Subjects** | Biology, Agricultural Science, Geography |
+| **Weeks** | Weeks 1–10 |
+| **Topics** | 30 topics (14 with sustainability content), 60 learning objectives, from the NERDC scheme of work |
+| **Questions** | 90 AI-generated questions awaiting teacher review, plus `<n>` exam-style questions (kept private, see [Section 14](#14-scope-of-this-repository-and-content-rights)) |
 
 Subjects were chosen so that several weekly topics carry sustainability content (for example ecology and pollution in Biology, soil conservation and food storage in Agricultural Science), which addresses the sustainability literacy gap straight from the curriculum.
 
@@ -95,7 +94,7 @@ Subjects were chosen so that several weekly topics carry sustainability content 
  Weekly topic question banks (JSON packs)
             │  loaded into the Flutter app, shared to phones offline
             ▼
- Students' phones (Koadit Exam Prep, Flutter, offline, local SQLite)
+ Students' devices (StudyBeta app, Flutter, offline, local SQLite)
             │  answers, keyed by class, subject, week, topic and question
             ▼
  Teacher's device: "Collect results"  ──►  export (CSV, anonymised)
@@ -116,9 +115,13 @@ Subjects were chosen so that several weekly topics carry sustainability content 
 ## 5. Repository structure
 
 ```
-koadit-learning-insights/
+studybeta/
 ├── README.md
 ├── LICENSE
+├── pubspec.yaml              # Flutter student app
+├── lib/                      # app code: curriculum loading, quiz, mastery, CSV export
+├── test/                     # Flutter tests
+├── android/ ios/ macos/ windows/ linux/
 ├── requirements.txt
 ├── Dockerfile
 ├── .env.example
@@ -343,6 +346,7 @@ Every figure is calculated in `src/impact/` and explained in [`docs/impact-asses
 ### Requirements
 
 - Python 3.11 or newer
+- Flutter 3.47 or newer (for the student app)
 - Git
 - An API key for the language model, only if you want to generate new questions
 - Optional: Docker 24+
@@ -350,8 +354,8 @@ Every figure is calculated in `src/impact/` and explained in [`docs/impact-asses
 ### Install
 
 ```bash
-git clone https://github.com/<your-username>/koadit-learning-insights.git
-cd koadit-learning-insights
+git clone https://github.com/<your-username>/studybeta.git
+cd studybeta
 
 python -m venv .venv
 # macOS / Linux
@@ -382,6 +386,16 @@ python -m src.models.train --data data/processed/ --out models/
 python -m src.impact.report --data data/processed/ --out docs/impact-report.json
 ```
 
+### Run the student app
+
+```bash
+flutter pub get
+flutter run -d linux      # or windows, macos, or a connected Android/iOS device
+flutter test
+```
+
+The app reads `curriculum/` and `content/question-banks/` as bundled assets. Teachers export `attempts.csv` from the "Collect results" screen.
+
 ### Run the dashboard
 
 ```bash
@@ -409,8 +423,8 @@ pytest
 ### Option B: Docker (any server or a school computer)
 
 ```bash
-docker build -t koadit-learning-insights .
-docker run -p 8501:8501 --env-file .env koadit-learning-insights
+docker build -t studybeta .
+docker run -p 8501:8501 --env-file .env studybeta
 ```
 
 Open http://localhost:8501.
@@ -447,12 +461,12 @@ Most users are children, so privacy comes first:
 
 ## 14. Scope of this repository and content rights
 
-This repository contains **only the hackathon module**: the curriculum map, the AI question generator, the AI-generated question banks, the analytics pipeline, the models, the dashboard and the impact calculator.
+This repository contains the hackathon build: the curriculum map, the student app, the AI question generator, the AI-generated question banks, the analytics pipeline, the models, the dashboard and the impact calculator.
 
 - **NERDC curriculum.** Only topic names, week numbers and short learning-objective descriptions are included, as a reference map. The curriculum documents themselves are not reproduced.
 - **Past exam questions.** WAEC, NECO and JAMB questions belong to their exam bodies and are **not** published here. Only their metadata (topic, source, year, difficulty) is used in the public analysis.
 - **AI-generated questions.** Created for this project and published in `content/question-banks/`.
-- **Host app.** Koadit Exam Prep is a proprietary product of KOADIT Digital Solutions, already live on Google Play, Windows and Linux. Its source code, built-in question bank and device-to-device sharing technology are not part of this repository. Judges can install the app from the links at the top of this README.
+- **Student app.** Built for this hackathon by the StudyBeta team, in `lib/`.
 
 ## 15. Team
 
@@ -464,6 +478,4 @@ This repository contains **only the hackathon module**: the curriculum map, the 
 
 ## 16. License
 
-`<Choose before submission, after checking the hackathon rules. For example: AGPL-3.0, or "Copyright © 2026 KOADIT Digital Solutions. All rights reserved." for view-only.>`
-
-"Koadit" and "Koadit Exam Prep" are names of KOADIT Digital Solutions.
+`<Choose before submission, after checking the hackathon rules. For example: AGPL-3.0, or "Copyright © 2026 The StudyBeta team. All rights reserved." for view-only.>`

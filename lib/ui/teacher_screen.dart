@@ -65,7 +65,7 @@ class _TeacherScreenState extends State<TeacherScreen> {
         await file.writeAsBytes(bytes);
         await SharePlus.instance.share(ShareParams(
           files: [XFile(file.path, mimeType: 'text/csv')],
-          subject: 'Koadit attempts export',
+          subject: 'StudyBeta attempts export',
         ));
       } else {
         final location = await getSaveLocation(

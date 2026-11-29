@@ -89,13 +89,13 @@ BEGIN
     BEGIN
         BLOCK "040904e4"
         BEGIN
-            VALUE "CompanyName", "com.team389" "\0"
-            VALUE "FileDescription", "team389_hackathon" "\0"
+            VALUE "CompanyName", "The StudyBeta team" "\0"
+            VALUE "FileDescription", "StudyBeta" "\0"
             VALUE "FileVersion", VERSION_AS_STRING "\0"
             VALUE "InternalName", "team389_hackathon" "\0"
-            VALUE "LegalCopyright", "Copyright (C) 2026 com.team389. All rights reserved." "\0"
+            VALUE "LegalCopyright", "Copyright (C) 2026 The StudyBeta team. All rights reserved." "\0"
             VALUE "OriginalFilename", "team389_hackathon.exe" "\0"
-            VALUE "ProductName", "team389_hackathon" "\0"
+            VALUE "ProductName", "StudyBeta" "\0"
             VALUE "ProductVersion", VERSION_AS_STRING "\0"
         END
     END

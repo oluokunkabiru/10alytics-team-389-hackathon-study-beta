@@ -1,0 +1,48 @@
+# Impact calculator assumptions (README Section 9).
+#
+# Every value below is a PLACEHOLDER ESTIMATE until a source is added.
+# Replace `value` with a sourced figure and fill `source` (title, link, date
+# accessed) before quoting any result in the pitch.
+
+questions_per_printed_page:
+  value: 10
+  unit: questions per A4 page
+  source: "<add source: typical layout of a printed class test or past-question booklet>"
+
+kg_co2_per_sheet:
+  value: 0.0046
+  unit: kg CO2e per A4 sheet (paper production and printing)
+  source: "<add source: e.g. a published paper life-cycle estimate>"
+
+hours_per_weekly_test:
+  value: 1.5
+  unit: teacher hours to write, print and mark one topic test by hand
+  source: "<add source: teacher survey or pilot-school interviews>"
+
+full_bank_mb_per_student:
+  value: 25
+  unit: MB a student would download to get a full past-question bank
+  source: "<add source: size of a typical exam-prep app or question-bank download>"
+
+naira_per_page:
+  value: 20
+  unit: NGN per printed or photocopied page
+  source: "<add source: local photocopy price survey>"
+
+naira_per_mb:
+  value: 1.0
+  unit: NGN per MB of mobile data
+  source: "<add source: published Nigerian mobile data prices>"
+
+reteach_accuracy_threshold:
+  value: 0.5
+  unit: class accuracy on a topic; below this the class should reteach it
+  source: "design choice"
+
+# Illustrative only: replace with enrolment figures from a cited source.
+# Projections scale per-student figures linearly; teacher hours really scale
+# with the number of classes, so treat that row as a rough guide.
+scale_students:
+  one_school: 300
+  one_state: 100000
+  national: 1500000

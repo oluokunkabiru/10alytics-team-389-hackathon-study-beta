@@ -4,4 +4,5 @@ numpy>=2.0
 jsonschema>=4.23
 python-dotenv>=1.0
 scikit-learn>=1.5
+pyyaml>=6.0
 pytest>=8.3

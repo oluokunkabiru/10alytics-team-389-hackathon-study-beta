@@ -1,0 +1,138 @@
+import 'package:flutter/material.dart';
+
+import '../data/models.dart';
+import '../logic/mastery.dart';
+import 'theme.dart';
+
+class MasteryChip extends StatelessWidget {
+  const MasteryChip(this.mastery, {super.key});
+
+  final TopicMastery mastery;
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    final level = mastery.level;
+    final color = level.color(scheme);
+    final acc = mastery.accuracy;
+    final text = level == MasteryLevel.notStarted || acc == null
+        ? level.label
+        : '${level.label} · ${(acc * 100).round()}%';
+    return Container(
+      padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
+      decoration: BoxDecoration(
+        color: color.withValues(alpha: 0.12),
+        borderRadius: BorderRadius.circular(12),
+      ),
+      child: Text(
+        text,
+        style: Theme.of(context)
+            .textTheme
+            .labelSmall
+            ?.copyWith(color: color, fontWeight: FontWeight.w600),
+      ),
+    );
+  }
+}
+
+class SustainabilityBadge extends StatelessWidget {
+  const SustainabilityBadge({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return const Tooltip(
+      message: 'Carries sustainability content',
+      child: Icon(Icons.eco, size: 18, color: Color(0xFF2E8B57)),
+    );
+  }
+}
+
+class TopicTile extends StatelessWidget {
+  const TopicTile({
+    super.key,
+    required this.topic,
+    required this.mastery,
+    required this.onTap,
+    this.showSubject = false,
+  });
+
+  final Topic topic;
+  final TopicMastery mastery;
+  final VoidCallback onTap;
+  final bool showSubject;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    return ListTile(
+      onTap: onTap,
+      leading: CircleAvatar(
+        backgroundColor: theme.colorScheme.primaryContainer,
+        foregroundColor: theme.colorScheme.onPrimaryContainer,
+        child: Text('${topic.week}'),
+      ),
+      title: Row(
+        children: [
+          Flexible(child: Text(topic.topicName)),
+          if (topic.sustainabilityLink) ...[
+            const SizedBox(width: 6),
+            const SustainabilityBadge(),
+          ],
+        ],
+      ),
+      subtitle: Padding(
+        padding: const EdgeInsets.only(top: 4),
+        child: Row(
+          children: [
+            if (showSubject) ...[
+              Text(topic.subjectName),
+              const SizedBox(width: 8),
+            ] else ...[
+              Text('Week ${topic.week}'),
+              const SizedBox(width: 8),
+            ],
+            MasteryChip(mastery),
+          ],
+        ),
+      ),
+      trailing: const Icon(Icons.chevron_right),
+    );
+  }
+}
+
+class SectionHeader extends StatelessWidget {
+  const SectionHeader(this.text, {super.key, this.trailing});
+
+  final String text;
+  final Widget? trailing;
+
+  @override
+  Widget build(BuildContext context) {
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(16, 20, 16, 8),
+      child: Row(
+        children: [
+          Expanded(
+            child: Text(text, style: Theme.of(context).textTheme.titleMedium),
+          ),
+          ?trailing,
+        ],
+      ),
+    );
+  }
+}
+
+/// Centres content and caps its width so desktop windows stay readable.
+class ContentWidth extends StatelessWidget {
+  const ContentWidth({super.key, required this.child});
+
+  final Widget child;
+
+  @override
+  Widget build(BuildContext context) => Center(
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(maxWidth: 760),
+          child: child,
+        ),
+      );
+}

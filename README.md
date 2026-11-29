@@ -145,8 +145,9 @@ studybeta/
 │   ├── 03_weak_topic_model.ipynb
 │   ├── 04_readiness_model.ipynb
 │   ├── 05_question_difficulty.ipynb
-│   ├── 06_ai_vs_exam_questions.ipynb
-│   └── 07_impact_assessment.ipynb
+│   ├── 06_ai_vs_exam_questions.ipynb   # planned: needs exam-style questions in the banks
+│   ├── 07_impact_assessment.ipynb
+│   └── build_notebooks.py    # writes and runs the notebooks
 ├── src/
 │   ├── generation/           # AI question generation and automatic checks
 │   ├── pipeline/             # loading and validation
@@ -309,7 +310,9 @@ The Flutter app writes `attempts.csv` from its local SQLite database. The Python
 
 Results are measured on 400 held-out students from the seeded synthetic data (`--seed 42`), not on real pupils. On this data the readiness model only slightly beats mastery alone, because the simulation links exam results mainly to mastery; its value is in early warning (from week 4) and in the per-student reasons.
 
-The AI-versus-exam comparison is in `notebooks/06_ai_vs_exam_questions.ipynb`. It tests whether AI-generated questions are as hard and as discriminating as real exam questions on the same topic.
+The notebooks in `notebooks/` walk through each step with charts: cleaning (01), exploration (02), the three models (03 to 05) and impact (07).
+
+The AI-versus-exam comparison is planned for `notebooks/06_ai_vs_exam_questions.ipynb`. It will test whether AI-generated questions are as hard and as discriminating as real exam questions on the same topic. It needs exam-style questions in the banks first; until then `ai_vs_exam` in `src/models/difficulty.py` reports that there is nothing to compare.
 
 ## 8. Dashboard
 
@@ -391,6 +394,15 @@ python -m src.models.train --data data/processed/ --out models/
 # 5. Calculate impact
 python -m src.impact.report --data data/processed/ --out docs/impact-report.json
 ```
+
+### Open the notebooks
+
+```bash
+pip install -r notebooks/requirements.txt
+jupyter lab notebooks/
+```
+
+The notebooks are committed with their outputs. To rerun them all after the data changes, use `python notebooks/build_notebooks.py`.
 
 ### Run the student app
 

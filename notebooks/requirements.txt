@@ -1,0 +1,7 @@
+# Extra packages for the analysis notebooks (not needed by the dashboard image).
+-r ../requirements.txt
+matplotlib>=3.8
+jupyterlab>=4.0
+ipykernel>=6.29
+nbformat>=5.9
+nbclient>=0.10

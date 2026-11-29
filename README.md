@@ -423,8 +423,8 @@ pytest
 1. Push this repository to a public GitHub repo.
 2. Sign in at [share.streamlit.io](https://share.streamlit.io) and choose **New app**.
 3. Select the repository, branch `main` and main file `dashboard/app.py`.
-4. Under **Advanced settings**, set Python 3.11 and add the values from `.env.example` as secrets. Never commit the API key.
-5. Deploy. The trained models, approved question banks and synthetic sample are loaded at startup.
+4. Under **Advanced settings**, set Python 3.11 or newer. The dashboard needs no secrets; add `LLM_API_KEY` only if you run question generation there. Never commit the API key.
+5. Deploy. The trained models and question banks are in the repository. The synthetic sample isn't, so the first visitor waits about 30 seconds while it is rebuilt from the seed; after that it is cached.
 
 ### Option B: Docker (any server or a school computer)
 
@@ -433,7 +433,7 @@ docker build -t studybeta .
 docker run -p 8501:8501 --env-file .env studybeta
 ```
 
-Open http://localhost:8501.
+Open http://localhost:8501. The image contains only the Python layer, with the synthetic sample built into it so the dashboard opens at once.
 
 ### Option C: Offline on a school computer
 

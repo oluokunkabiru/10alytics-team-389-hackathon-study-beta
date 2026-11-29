@@ -49,3 +49,29 @@ def score(
         "readiness_scores": scores,
         "question_quality": quality,
     }
+
+
+def main() -> None:
+    """Score processed data with the saved models (no retraining).
+
+        python -m src.models.score --data data/processed/
+    """
+    import argparse
+
+    from src.pipeline import load
+
+    ap = argparse.ArgumentParser(description="Score processed data with the saved models.")
+    ap.add_argument("--data", type=Path, default=config.ROOT / "data/processed")
+    ap.add_argument("--models", type=Path, default=config.MODEL_DIR)
+    args = ap.parse_args()
+    topics = load.load_topics()
+    questions = load.load_question_meta()
+    attempts = load.read_clean_attempts(args.data / "attempts_clean.csv")
+    stats = pd.read_csv(args.data / "question_stats.csv")
+    for name, df in score(attempts, stats, topics, questions, args.models).items():
+        df.to_csv(args.data / f"{name}.csv", index=False)
+        print(f"{name}: {len(df):,} rows")
+
+
+if __name__ == "__main__":
+    main()

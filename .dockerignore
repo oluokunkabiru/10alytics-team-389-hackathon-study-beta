@@ -1,0 +1,19 @@
+# Only the Python analytics layer goes into the image.
+.git
+.venv
+.env
+**/__pycache__
+.pytest_cache
+.dart_tool
+build
+data
+docs
+tests
+test
+lib
+android
+ios
+macos
+windows
+linux
+*.iml

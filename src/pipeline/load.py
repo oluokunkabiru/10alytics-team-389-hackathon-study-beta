@@ -64,3 +64,12 @@ def load_question_meta(directory: Path | None = None) -> pd.DataFrame:
 def read_attempts(path: Path) -> pd.DataFrame:
     """Reads attempts.csv as text; `src.pipeline.validate` parses and checks types."""
     return pd.read_csv(path, dtype=str, keep_default_na=False)
+
+
+def read_clean_attempts(path: Path) -> pd.DataFrame:
+    """Reads `attempts_clean.csv` written by `src.pipeline.run`, restoring types."""
+    df = pd.read_csv(path, dtype={"student_id": str, "school_id": str, "question_id": str, "topic_id": str})
+    for col in ["is_correct", "skipped", "sustainability_link"]:
+        df[col] = df[col].astype(str).str.lower().eq("true")
+    df["answered_at"] = pd.to_datetime(df["answered_at"], utc=True, format="ISO8601")
+    return df

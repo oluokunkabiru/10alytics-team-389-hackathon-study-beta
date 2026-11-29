@@ -278,15 +278,15 @@ The Flutter app writes `attempts.csv` from its local SQLite database. The Python
 ### 7.2 Weak-topic model
 
 - **Task:** predict `P(correct)` for a student on each topic and learning objective.
-- **Approach:** `<Bayesian Knowledge Tracing / gradient-boosted classifier>` using recent accuracy, attempts, time taken, days since the topic was taught and question difficulty.
+- **Approach:** a gradient-boosted classifier (scikit-learn `HistGradientBoostingClassifier`) using accuracy so far on the topic, subject and overall, number of answers, weeks since the topic was taught and since it was last practised, and the question's Rasch difficulty. Each training row only uses answers given before it.
 - **Output:** a ranked list of topics to revisit, including topics from earlier weeks that are slipping.
 
 ### 7.3 Readiness model
 
 - **Task:** estimate the probability that a student passes the subject at the end of term.
 - **Features:** weekly mastery, share of taught topics practised, test scores, streak length, spaced-review completion.
-- **Approach:** `<logistic regression>`, small enough to export as JSON weights and run inside the Flutter app with no internet.
-- **Explainability:** SHAP values show which factors raised or lowered each student's score.
+- **Approach:** logistic regression on standardised features, trained on snapshots at weeks 4, 6, 8 and 10 so it works mid-term. It is small enough to export as JSON weights (`models/readiness.json`) and run inside the Flutter app with no internet.
+- **Explainability:** SHAP values show which factors raised or lowered each student's score. For a linear model these are exact: coefficient × standardised feature value.
 
 ### 7.4 Question difficulty and quality
 
@@ -301,9 +301,13 @@ The Flutter app writes `attempts.csv` from its local SQLite database. The Python
 | AI generator | Share passing automatic checks | n/a | `<value>` |
 | AI generator | Share approved by teachers | n/a | `<value>` |
 | AI vs exam questions | Difference in mean Rasch difficulty on the same topics | n/a | `<value>` |
-| Weak-topic | AUC | `<rule-based drill>` | `<value>` |
-| Readiness | AUC | `<value>` | `<value>` |
-| Readiness | Calibration (Brier) | `<value>` | `<value>` |
+| Weak-topic | AUC | 0.5937 (app's mastery rule) | 0.7413 |
+| Readiness | AUC | 0.8562 (mastery only) | 0.8617 (week 4: 0.8314) |
+| Readiness | Calibration (Brier, lower is better) | 0.2366 (base rate) | 0.1459 |
+
+| Question quality | Planted faulty questions flagged (synthetic) | n/a | 2/2, no false flags |
+
+Results are measured on 400 held-out students from the seeded synthetic data (`--seed 42`), not on real pupils. On this data the readiness model only slightly beats mastery alone, because the simulation links exam results mainly to mastery; its value is in early warning (from week 4) and in the per-student reasons.
 
 The AI-versus-exam comparison is in `notebooks/06_ai_vs_exam_questions.ipynb`. It tests whether AI-generated questions are as hard and as discriminating as real exam questions on the same topic.
 

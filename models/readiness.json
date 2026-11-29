@@ -1,0 +1,49 @@
+{
+  "model": "logistic_regression",
+  "version": 1,
+  "features": [
+    "weekly_mastery",
+    "coverage",
+    "on_time_share",
+    "streak_share",
+    "sessions_per_week",
+    "review_share"
+  ],
+  "labels": {
+    "weekly_mastery": "mastery of taught topics",
+    "coverage": "share of taught topics practised",
+    "on_time_share": "topics practised in the week taught",
+    "streak_share": "consistency (longest run of active weeks)",
+    "sessions_per_week": "practice sessions per week",
+    "review_share": "time spent revising earlier topics"
+  },
+  "mean": [
+    0.516036,
+    0.613887,
+    0.584931,
+    0.478244,
+    0.671851,
+    0.114475
+  ],
+  "scale": [
+    0.092078,
+    0.272891,
+    0.277879,
+    0.295761,
+    0.321255,
+    0.161634
+  ],
+  "coef": [
+    2.078184,
+    0.518017,
+    -0.249789,
+    0.037582,
+    0.022316,
+    -0.049906
+  ],
+  "intercept": 0.614064,
+  "threshold": 0.5,
+  "formula": "p_pass = 1 / (1 + exp(-(intercept + sum(coef[i] * (x[i] - mean[i]) / scale[i]))))",
+  "trained_on": "processed (24,000 snapshots, weeks [4, 6, 8, 10])",
+  "trained_at": "2026-11-29T09:32:11+00:00"
+}

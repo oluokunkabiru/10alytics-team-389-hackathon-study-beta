@@ -29,12 +29,14 @@ class _QuizScreenState extends State<QuizScreen> {
   int? _selected;
   bool _saved = false;
   bool _initialised = false;
+  late final int _appWeek;
 
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
     if (_initialised) return;
     _initialised = true;
+    _appWeek = AppScope.of(context).currentWeek;
     _questions = [...AppScope.of(context).curriculum.questionsFor(widget.topic.topicId)]
       ..shuffle(Random());
     _watch.start();
@@ -55,6 +57,7 @@ class _QuizScreenState extends State<QuizScreen> {
       skipped: skipped,
       timeTakenS: max(1, _watch.elapsed.inSeconds),
       answeredAt: DateTime.now(),
+      appWeek: _appWeek,
     ));
   }
 

@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../data/models.dart';
 import '../logic/mastery.dart';
+import '../logic/readiness.dart';
 import 'theme.dart';
 
 class MasteryChip extends StatelessWidget {
@@ -135,4 +136,67 @@ class ContentWidth extends StatelessWidget {
           child: child,
         ),
       );
+}
+
+/// Predicted chance of passing a subject, with what is lowering it.
+class ReadinessCard extends StatelessWidget {
+  const ReadinessCard({super.key, required this.result, required this.week});
+
+  final ReadinessResult result;
+  final int week;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final scheme = theme.colorScheme;
+    final color = result.atRisk ? scheme.error : MasteryLevel.mastered.color(scheme);
+    return Card(
+      child: Padding(
+        padding: const EdgeInsets.all(16),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text('End-of-term readiness', style: theme.textTheme.labelLarge),
+            const SizedBox(height: 4),
+            Row(
+              crossAxisAlignment: CrossAxisAlignment.end,
+              children: [
+                Text('${(result.pPass * 100).round()}%', style: theme.textTheme.headlineMedium),
+                const SizedBox(width: 8),
+                Padding(
+                  padding: const EdgeInsets.only(bottom: 6),
+                  child: Text('predicted chance of passing', style: theme.textTheme.bodySmall),
+                ),
+              ],
+            ),
+            const SizedBox(height: 6),
+            Row(children: [
+              Icon(result.atRisk ? Icons.warning_amber_rounded : Icons.check_circle_outline,
+                  size: 18, color: color),
+              const SizedBox(width: 6),
+              Text(result.atRisk ? 'At risk' : 'On track',
+                  style: theme.textTheme.labelLarge?.copyWith(color: color)),
+              const SizedBox(width: 8),
+              Text('as of week $week', style: theme.textTheme.bodySmall),
+            ]),
+            if (result.reasons.isNotEmpty) ...[
+              const SizedBox(height: 12),
+              Text('What is lowering it', style: theme.textTheme.labelMedium),
+              for (final r in result.reasons.take(3))
+                Padding(
+                  padding: const EdgeInsets.only(top: 4),
+                  child: Row(children: [
+                    const Icon(Icons.arrow_downward, size: 14),
+                    const SizedBox(width: 6),
+                    Expanded(child: Text(_sentence(r.label))),
+                  ]),
+                ),
+            ],
+          ],
+        ),
+      ),
+    );
+  }
+
+  static String _sentence(String label) => '${label[0].toUpperCase()}${label.substring(1)}';
 }

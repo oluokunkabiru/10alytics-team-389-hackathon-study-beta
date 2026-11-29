@@ -1,0 +1,637 @@
+{
+ "cases": [
+  {
+   "student_id": "STU-22H4FJ5V",
+   "week": 6,
+   "attempts": [
+    {
+     "topic_id": "SS2-BIO-T1-W1",
+     "session_id": "1558e71b-f934-4dea-b649-6aab3c633034",
+     "mode": "weekly",
+     "is_correct": false,
+     "skipped": false,
+     "app_week": 1
+    },
+    {
+     "topic_id": "SS2-BIO-T1-W1",
+     "session_id": "1558e71b-f934-4dea-b649-6aab3c633034",
+     "mode": "weekly",
+     "is_correct": true,
+     "skipped": false,
+     "app_week": 1
+    },
+    {
+     "topic_id": "SS2-BIO-T1-W1",
+     "session_id": "1558e71b-f934-4dea-b649-6aab3c633034",
+     "mode": "weekly",
+     "is_correct": true,
+     "skipped": false,
+     "app_week": 1
+    },
+    {
+     "topic_id": "SS2-GEO-T1-W1",
+     "session_id": "9caacf23-e939-468a-a1e8-470598414523",
+     "mode": "weekly",
+     "is_correct": false,
+     "skipped": false,
+     "app_week": 1
+    },
+    {
+     "topic_id": "SS2-GEO-T1-W1",
+     "session_id": "9caacf23-e939-468a-a1e8-470598414523",
+     "mode": "weekly",
+     "is_correct": true,
+     "skipped": false,
+     "app_week": 1
+    },
+    {
+     "topic_id": "SS2-GEO-T1-W1",
+     "session_id": "9caacf23-e939-468a-a1e8-470598414523",
+     "mode": "weekly",
+     "is_correct": false,
+     "skipped": false,
+     "app_week": 1
+    },
+    {
+     "topic_id": "SS2-BIO-T1-W2",
+     "session_id": "48c67e28-3b0f-447e-b904-91dc0660f76a",
+     "mode": "weekly",
+     "is_correct": true,
+     "skipped": false,
+     "app_week": 2
+    },
+    {
+     "topic_id": "SS2-BIO-T1-W2",
+     "session_id": "48c67e28-3b0f-447e-b904-91dc0660f76a",
+     "mode": "weekly",
+     "is_correct": false,
+     "skipped": false,
+     "app_week": 2
+    },
+    {
+     "topic_id": "SS2-BIO-T1-W2",
+     "session_id": "48c67e28-3b0f-447e-b904-91dc0660f76a",
+     "mode": "weekly",
+     "is_correct": false,
+     "skipped": false,
+     "app_week": 2
+    },
+    {
+     "topic_id": "SS2-AGR-T1-W2",
+     "session_id": "fc7b6ad7-5407-49ff-8949-ef19c83dd331",
+     "mode": "weekly",
+     "is_correct": false,
+     "skipped": false,
+     "app_week": 2
+    },
+    {
+     "topic_id": "SS2-AGR-T1-W2",
+     "session_id": "fc7b6ad7-5407-49ff-8949-ef19c83dd331",
+     "mode": "weekly",
+     "is_correct": false,
+     "skipped": false,
+     "app_week": 2
+    },
+    {
+     "topic_id": "SS2-AGR-T1-W2",
+     "session_id": "fc7b6ad7-5407-49ff-8949-ef19c83dd331",
+     "mode": "weekly",
+     "is_correct": false,
+     "skipped": false,
+     "app_week": 2
+    },
+    {
+     "topic_id": "SS2-BIO-T1-W3",
+     "session_id": "03163126-a791-4327-8ed8-1703a78533d2",
+     "mode": "weekly",
+     "is_correct": false,
+     "skipped": false,
+     "app_week": 3
+    },
+    {
+     "topic_id": "SS2-BIO-T1-W3",
+     "session_id": "03163126-a791-4327-8ed8-1703a78533d2",
+     "mode": "weekly",
+     "is_correct": false,
+     "skipped": true,
+     "app_week": 3
+    },
+    {
+     "topic_id": "SS2-BIO-T1-W3",
+     "session_id": "03163126-a791-4327-8ed8-1703a78533d2",
+     "mode": "weekly",
+     "is_correct": false,
+     "skipped": false,
+     "app_week": 3
+    },
+    {
+     "topic_id": "SS2-GEO-T1-W4",
+     "session_id": "b16834b5-dc7e-406c-a377-5f04a0e89f83",
+     "mode": "weekly",
+     "is_correct": true,
+     "skipped": false,
+     "app_week": 4
+    },
+    {
+     "topic_id": "SS2-GEO-T1-W4",
+     "session_id": "b16834b5-dc7e-406c-a377-5f04a0e89f83",
+     "mode": "weekly",
+     "is_correct": false,
+     "skipped": false,
+     "app_week": 4
+    },
+    {
+     "topic_id": "SS2-GEO-T1-W4",
+     "session_id": "b16834b5-dc7e-406c-a377-5f04a0e89f83",
+     "mode": "weekly",
+     "is_correct": false,
+     "skipped": false,
+     "app_week": 4
+    },
+    {
+     "topic_id": "SS2-AGR-T1-W4",
+     "session_id": "25e13d5b-fe7f-425d-aa31-af673ae397d1",
+     "mode": "weekly",
+     "is_correct": false,
+     "skipped": true,
+     "app_week": 4
+    },
+    {
+     "topic_id": "SS2-AGR-T1-W4",
+     "session_id": "25e13d5b-fe7f-425d-aa31-af673ae397d1",
+     "mode": "weekly",
+     "is_correct": false,
+     "skipped": false,
+     "app_week": 4
+    },
+    {
+     "topic_id": "SS2-AGR-T1-W4",
+     "session_id": "25e13d5b-fe7f-425d-aa31-af673ae397d1",
+     "mode": "weekly",
+     "is_correct": true,
+     "skipped": false,
+     "app_week": 4
+    },
+    {
+     "topic_id": "SS2-BIO-T1-W2",
+     "session_id": "3db88359-81bc-4f66-af00-c0c0a522c4af",
+     "mode": "practice",
+     "is_correct": false,
+     "skipped": true,
+     "app_week": 4
+    },
+    {
+     "topic_id": "SS2-BIO-T1-W2",
+     "session_id": "3db88359-81bc-4f66-af00-c0c0a522c4af",
+     "mode": "practice",
+     "is_correct": false,
+     "skipped": false,
+     "app_week": 4
+    },
+    {
+     "topic_id": "SS2-BIO-T1-W2",
+     "session_id": "3db88359-81bc-4f66-af00-c0c0a522c4af",
+     "mode": "practice",
+     "is_correct": true,
+     "skipped": false,
+     "app_week": 4
+    },
+    {
+     "topic_id": "SS2-BIO-T1-W4",
+     "session_id": "4a277f64-6c9f-4784-8fb4-4cac498b062e",
+     "mode": "weekly",
+     "is_correct": true,
+     "skipped": false,
+     "app_week": 4
+    },
+    {
+     "topic_id": "SS2-BIO-T1-W4",
+     "session_id": "4a277f64-6c9f-4784-8fb4-4cac498b062e",
+     "mode": "weekly",
+     "is_correct": false,
+     "skipped": false,
+     "app_week": 4
+    },
+    {
+     "topic_id": "SS2-BIO-T1-W4",
+     "session_id": "4a277f64-6c9f-4784-8fb4-4cac498b062e",
+     "mode": "weekly",
+     "is_correct": true,
+     "skipped": false,
+     "app_week": 4
+    },
+    {
+     "topic_id": "SS2-GEO-T1-W5",
+     "session_id": "a5e3449b-228a-4025-aee1-cbf78cce469b",
+     "mode": "weekly",
+     "is_correct": false,
+     "skipped": true,
+     "app_week": 5
+    },
+    {
+     "topic_id": "SS2-GEO-T1-W5",
+     "session_id": "a5e3449b-228a-4025-aee1-cbf78cce469b",
+     "mode": "weekly",
+     "is_correct": false,
+     "skipped": false,
+     "app_week": 5
+    },
+    {
+     "topic_id": "SS2-GEO-T1-W5",
+     "session_id": "a5e3449b-228a-4025-aee1-cbf78cce469b",
+     "mode": "weekly",
+     "is_correct": false,
+     "skipped": false,
+     "app_week": 5
+    },
+    {
+     "topic_id": "SS2-BIO-T1-W5",
+     "session_id": "f0a83854-76fd-4260-99da-ecfd05498973",
+     "mode": "weekly",
+     "is_correct": false,
+     "skipped": false,
+     "app_week": 5
+    },
+    {
+     "topic_id": "SS2-BIO-T1-W5",
+     "session_id": "f0a83854-76fd-4260-99da-ecfd05498973",
+     "mode": "weekly",
+     "is_correct": false,
+     "skipped": true,
+     "app_week": 5
+    },
+    {
+     "topic_id": "SS2-BIO-T1-W5",
+     "session_id": "f0a83854-76fd-4260-99da-ecfd05498973",
+     "mode": "weekly",
+     "is_correct": false,
+     "skipped": false,
+     "app_week": 5
+    },
+    {
+     "topic_id": "SS2-GEO-T1-W6",
+     "session_id": "1768fbb8-4e4e-489b-baed-99ad9f8e70e9",
+     "mode": "weekly",
+     "is_correct": true,
+     "skipped": false,
+     "app_week": 6
+    },
+    {
+     "topic_id": "SS2-GEO-T1-W6",
+     "session_id": "1768fbb8-4e4e-489b-baed-99ad9f8e70e9",
+     "mode": "weekly",
+     "is_correct": false,
+     "skipped": false,
+     "app_week": 6
+    },
+    {
+     "topic_id": "SS2-GEO-T1-W6",
+     "session_id": "1768fbb8-4e4e-489b-baed-99ad9f8e70e9",
+     "mode": "weekly",
+     "is_correct": false,
+     "skipped": false,
+     "app_week": 6
+    },
+    {
+     "topic_id": "SS2-AGR-T1-W6",
+     "session_id": "98cf7f44-d54b-435e-a50c-a952940dd9d0",
+     "mode": "weekly",
+     "is_correct": false,
+     "skipped": false,
+     "app_week": 6
+    },
+    {
+     "topic_id": "SS2-AGR-T1-W6",
+     "session_id": "98cf7f44-d54b-435e-a50c-a952940dd9d0",
+     "mode": "weekly",
+     "is_correct": false,
+     "skipped": false,
+     "app_week": 6
+    },
+    {
+     "topic_id": "SS2-AGR-T1-W6",
+     "session_id": "98cf7f44-d54b-435e-a50c-a952940dd9d0",
+     "mode": "weekly",
+     "is_correct": false,
+     "skipped": true,
+     "app_week": 6
+    }
+   ],
+   "expected": {
+    "AGR": {
+     "weekly_mastery": 0.3833333333333333,
+     "coverage": 0.5,
+     "on_time_share": 0.5,
+     "streak_share": 0.16666666666666666,
+     "sessions_per_week": 0.5,
+     "review_share": 0.0,
+     "p_pass": 0.0733022081702716
+    },
+    "BIO": {
+     "weekly_mastery": 0.4124999999999999,
+     "coverage": 0.8333333333333334,
+     "on_time_share": 0.8333333333333334,
+     "streak_share": 0.8333333333333334,
+     "sessions_per_week": 1.0,
+     "review_share": 0.16666666666666666,
+     "p_pass": 0.1857825279074402
+    },
+    "GEO": {
+     "weekly_mastery": 0.39999999999999997,
+     "coverage": 0.6666666666666666,
+     "on_time_share": 0.6666666666666666,
+     "streak_share": 0.5,
+     "sessions_per_week": 0.6666666666666666,
+     "review_share": 0.0,
+     "p_pass": 0.12560588543267012
+    }
+   }
+  },
+  {
+   "student_id": "STU-23PJELXZ",
+   "week": 6,
+   "attempts": [
+    {
+     "topic_id": "SS2-BIO-T1-W1",
+     "session_id": "7ac78a62-20b4-4aca-8b2c-dc998148673a",
+     "mode": "weekly",
+     "is_correct": false,
+     "skipped": false,
+     "app_week": 1
+    },
+    {
+     "topic_id": "SS2-BIO-T1-W1",
+     "session_id": "7ac78a62-20b4-4aca-8b2c-dc998148673a",
+     "mode": "weekly",
+     "is_correct": false,
+     "skipped": true,
+     "app_week": 1
+    },
+    {
+     "topic_id": "SS2-BIO-T1-W1",
+     "session_id": "7ac78a62-20b4-4aca-8b2c-dc998148673a",
+     "mode": "weekly",
+     "is_correct": false,
+     "skipped": false,
+     "app_week": 1
+    },
+    {
+     "topic_id": "SS2-BIO-T1-W2",
+     "session_id": "4605ee8f-82b6-4e27-8713-960eb529f3b6",
+     "mode": "weekly",
+     "is_correct": true,
+     "skipped": false,
+     "app_week": 2
+    },
+    {
+     "topic_id": "SS2-BIO-T1-W2",
+     "session_id": "4605ee8f-82b6-4e27-8713-960eb529f3b6",
+     "mode": "weekly",
+     "is_correct": false,
+     "skipped": false,
+     "app_week": 2
+    },
+    {
+     "topic_id": "SS2-BIO-T1-W2",
+     "session_id": "4605ee8f-82b6-4e27-8713-960eb529f3b6",
+     "mode": "weekly",
+     "is_correct": true,
+     "skipped": false,
+     "app_week": 2
+    },
+    {
+     "topic_id": "SS2-BIO-T1-W3",
+     "session_id": "20696021-e10a-4797-929b-72830aa8d591",
+     "mode": "weekly",
+     "is_correct": true,
+     "skipped": false,
+     "app_week": 3
+    },
+    {
+     "topic_id": "SS2-BIO-T1-W3",
+     "session_id": "20696021-e10a-4797-929b-72830aa8d591",
+     "mode": "weekly",
+     "is_correct": false,
+     "skipped": false,
+     "app_week": 3
+    },
+    {
+     "topic_id": "SS2-BIO-T1-W3",
+     "session_id": "20696021-e10a-4797-929b-72830aa8d591",
+     "mode": "weekly",
+     "is_correct": true,
+     "skipped": false,
+     "app_week": 3
+    },
+    {
+     "topic_id": "SS2-AGR-T1-W4",
+     "session_id": "ade495fd-ab5c-49cf-bbe4-52a5adfeaa4e",
+     "mode": "weekly",
+     "is_correct": true,
+     "skipped": false,
+     "app_week": 4
+    },
+    {
+     "topic_id": "SS2-AGR-T1-W4",
+     "session_id": "ade495fd-ab5c-49cf-bbe4-52a5adfeaa4e",
+     "mode": "weekly",
+     "is_correct": false,
+     "skipped": false,
+     "app_week": 4
+    },
+    {
+     "topic_id": "SS2-AGR-T1-W4",
+     "session_id": "ade495fd-ab5c-49cf-bbe4-52a5adfeaa4e",
+     "mode": "weekly",
+     "is_correct": true,
+     "skipped": false,
+     "app_week": 4
+    },
+    {
+     "topic_id": "SS2-GEO-T1-W5",
+     "session_id": "c8f9c421-9ee2-41f6-a1fd-1fe512015293",
+     "mode": "weekly",
+     "is_correct": false,
+     "skipped": false,
+     "app_week": 5
+    },
+    {
+     "topic_id": "SS2-GEO-T1-W5",
+     "session_id": "c8f9c421-9ee2-41f6-a1fd-1fe512015293",
+     "mode": "weekly",
+     "is_correct": false,
+     "skipped": false,
+     "app_week": 5
+    },
+    {
+     "topic_id": "SS2-GEO-T1-W5",
+     "session_id": "c8f9c421-9ee2-41f6-a1fd-1fe512015293",
+     "mode": "weekly",
+     "is_correct": true,
+     "skipped": false,
+     "app_week": 5
+    },
+    {
+     "topic_id": "SS2-GEO-T1-W3",
+     "session_id": "cd660b1c-3fe6-440b-9b43-06a5e4a0d768",
+     "mode": "practice",
+     "is_correct": true,
+     "skipped": false,
+     "app_week": 5
+    },
+    {
+     "topic_id": "SS2-GEO-T1-W3",
+     "session_id": "cd660b1c-3fe6-440b-9b43-06a5e4a0d768",
+     "mode": "practice",
+     "is_correct": false,
+     "skipped": false,
+     "app_week": 5
+    },
+    {
+     "topic_id": "SS2-GEO-T1-W3",
+     "session_id": "cd660b1c-3fe6-440b-9b43-06a5e4a0d768",
+     "mode": "practice",
+     "is_correct": true,
+     "skipped": false,
+     "app_week": 5
+    },
+    {
+     "topic_id": "SS2-BIO-T1-W6",
+     "session_id": "490380b1-cf6e-4fb8-9dbb-a62ae8d651b2",
+     "mode": "weekly",
+     "is_correct": true,
+     "skipped": false,
+     "app_week": 6
+    },
+    {
+     "topic_id": "SS2-BIO-T1-W6",
+     "session_id": "490380b1-cf6e-4fb8-9dbb-a62ae8d651b2",
+     "mode": "weekly",
+     "is_correct": false,
+     "skipped": false,
+     "app_week": 6
+    },
+    {
+     "topic_id": "SS2-BIO-T1-W6",
+     "session_id": "490380b1-cf6e-4fb8-9dbb-a62ae8d651b2",
+     "mode": "weekly",
+     "is_correct": false,
+     "skipped": false,
+     "app_week": 6
+    }
+   ],
+   "expected": {
+    "AGR": {
+     "weekly_mastery": 0.5166666666666667,
+     "coverage": 0.16666666666666666,
+     "on_time_share": 0.16666666666666666,
+     "streak_share": 0.16666666666666666,
+     "sessions_per_week": 0.16666666666666666,
+     "review_share": 0.0,
+     "p_pass": 0.5289683446016847
+    },
+    "BIO": {
+     "weekly_mastery": 0.4666666666666666,
+     "coverage": 0.6666666666666666,
+     "on_time_share": 0.6666666666666666,
+     "streak_share": 0.5,
+     "sessions_per_week": 0.6666666666666666,
+     "review_share": 0.0,
+     "p_pass": 0.3927595269263811
+    },
+    "GEO": {
+     "weekly_mastery": 0.5,
+     "coverage": 0.3333333333333333,
+     "on_time_share": 0.16666666666666666,
+     "streak_share": 0.16666666666666666,
+     "sessions_per_week": 0.3333333333333333,
+     "review_share": 0.5,
+     "p_pass": 0.4783668836731848
+    }
+   }
+  },
+  {
+   "student_id": "STU-2BMVC5WA",
+   "week": 6,
+   "attempts": [
+    {
+     "topic_id": "SS2-GEO-T1-W1",
+     "session_id": "09de53c4-58ca-4118-97e2-33c80142ab97",
+     "mode": "weekly",
+     "is_correct": false,
+     "skipped": false,
+     "app_week": 1
+    },
+    {
+     "topic_id": "SS2-GEO-T1-W1",
+     "session_id": "09de53c4-58ca-4118-97e2-33c80142ab97",
+     "mode": "weekly",
+     "is_correct": false,
+     "skipped": false,
+     "app_week": 1
+    },
+    {
+     "topic_id": "SS2-GEO-T1-W1",
+     "session_id": "09de53c4-58ca-4118-97e2-33c80142ab97",
+     "mode": "weekly",
+     "is_correct": true,
+     "skipped": false,
+     "app_week": 1
+    },
+    {
+     "topic_id": "SS2-BIO-T1-W2",
+     "session_id": "f9118c78-62b0-42d4-9d99-27924e2e1682",
+     "mode": "weekly",
+     "is_correct": true,
+     "skipped": false,
+     "app_week": 2
+    },
+    {
+     "topic_id": "SS2-BIO-T1-W2",
+     "session_id": "f9118c78-62b0-42d4-9d99-27924e2e1682",
+     "mode": "weekly",
+     "is_correct": true,
+     "skipped": false,
+     "app_week": 2
+    },
+    {
+     "topic_id": "SS2-BIO-T1-W2",
+     "session_id": "f9118c78-62b0-42d4-9d99-27924e2e1682",
+     "mode": "weekly",
+     "is_correct": true,
+     "skipped": false,
+     "app_week": 2
+    }
+   ],
+   "expected": {
+    "AGR": {
+     "weekly_mastery": 0.5,
+     "coverage": 0.0,
+     "on_time_share": 0.0,
+     "streak_share": 0.0,
+     "sessions_per_week": 0.0,
+     "review_share": 0.0,
+     "p_pass": 0.3871107904690773
+    },
+    "BIO": {
+     "weekly_mastery": 0.5499999999999999,
+     "coverage": 0.16666666666666666,
+     "on_time_share": 0.16666666666666666,
+     "streak_share": 0.16666666666666666,
+     "sessions_per_week": 0.16666666666666666,
+     "review_share": 0.0,
+     "p_pass": 0.7043982252059878
+    },
+    "GEO": {
+     "weekly_mastery": 0.48333333333333334,
+     "coverage": 0.16666666666666666,
+     "on_time_share": 0.16666666666666666,
+     "streak_share": 0.16666666666666666,
+     "sessions_per_week": 0.16666666666666666,
+     "review_share": 0.0,
+     "p_pass": 0.34607795696041693
+    }
+   }
+  }
+ ]
+}

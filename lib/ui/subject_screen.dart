@@ -14,11 +14,17 @@ class SubjectScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final state = AppScope.of(context);
     final topics = state.curriculum.topicsForSubject(subject.id);
+    final readiness = state.readinessFor(subject.id);
     return Scaffold(
       appBar: AppBar(title: Text(subject.name)),
       body: ContentWidth(
         child: ListView(
           children: [
+            if (readiness != null)
+              Padding(
+                padding: const EdgeInsets.fromLTRB(16, 12, 16, 4),
+                child: ReadinessCard(result: readiness, week: state.currentWeek),
+              ),
             for (final t in topics)
               Container(
                 color: t.week == state.currentWeek

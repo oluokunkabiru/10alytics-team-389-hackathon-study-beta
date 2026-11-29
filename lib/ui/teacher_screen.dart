@@ -129,6 +129,23 @@ class _TeacherScreenState extends State<TeacherScreen> {
                 ],
               ),
             ),
+            if (state.readiness != null) ...[
+              const SectionHeader('Readiness by subject'),
+              for (final s in state.curriculum.subjects)
+                if (state.readinessFor(s.id) case final r?)
+                  ListTile(
+                    dense: true,
+                    title: Text(s.name),
+                    subtitle: r.reasons.isEmpty ? null : Text('Lowered by: ${r.reasons.first.label}'),
+                    trailing: Text(
+                      '${(r.pPass * 100).round()}%${r.atRisk ? ' · at risk' : ''}',
+                      style: TextStyle(
+                        color: r.atRisk ? theme.colorScheme.error : null,
+                        fontWeight: FontWeight.w600,
+                      ),
+                    ),
+                  ),
+            ],
             const SectionHeader('Topics to revisit'),
             if (weak.isEmpty)
               const ListTile(title: Text('Every topic taught so far is mastered.'))

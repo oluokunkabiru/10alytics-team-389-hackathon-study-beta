@@ -129,21 +129,40 @@ class _SubjectTile extends StatelessWidget {
     final mastered = topics
         .where((t) => state.masteryFor(t.topicId).level == MasteryLevel.mastered)
         .length;
+    final readiness = state.readinessFor(subject.id);
+    final scheme = Theme.of(context).colorScheme;
     return ListTile(
       leading: const Icon(Icons.menu_book_outlined),
       title: Text(subject.name),
       subtitle: Padding(
         padding: const EdgeInsets.only(top: 6),
-        child: Row(
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Expanded(
-              child: LinearProgressIndicator(
-                value: topics.isEmpty ? 0 : mastered / topics.length,
-                borderRadius: BorderRadius.circular(4),
-              ),
+            Row(
+              children: [
+                Expanded(
+                  child: LinearProgressIndicator(
+                    value: topics.isEmpty ? 0 : mastered / topics.length,
+                    borderRadius: BorderRadius.circular(4),
+                  ),
+                ),
+                const SizedBox(width: 12),
+                Text('$mastered/${topics.length} mastered'),
+              ],
             ),
-            const SizedBox(width: 12),
-            Text('$mastered/${topics.length} mastered'),
+            if (readiness != null)
+              Padding(
+                padding: const EdgeInsets.only(top: 4),
+                child: Text(
+                  'Readiness ${(readiness.pPass * 100).round()}%'
+                  '${readiness.atRisk ? ' · at risk' : ''}',
+                  style: TextStyle(
+                    color: readiness.atRisk ? scheme.error : null,
+                    fontWeight: readiness.atRisk ? FontWeight.w600 : null,
+                  ),
+                ),
+              ),
           ],
         ),
       ),

@@ -133,6 +133,7 @@ class Attempt {
     required this.skipped,
     required this.timeTakenS,
     required this.answeredAt,
+    this.appWeek,
   });
 
   final String attemptId;
@@ -145,6 +146,13 @@ class Attempt {
   final int timeTakenS;
   final DateTime answeredAt;
 
+  /// The scheme-of-work week the app was set to when this was answered.
+  /// Kept on the device for the readiness model; not part of the export.
+  final int? appWeek;
+
+  /// [appWeek], or the topic's own week for answers saved before it existed.
+  int activityWeek(Topic topic) => appWeek ?? topic.week;
+
   Map<String, Object?> toDb() => {
         'attempt_id': attemptId,
         'topic_id': topicId,
@@ -155,6 +163,7 @@ class Attempt {
         'skipped': skipped ? 1 : 0,
         'time_taken_s': timeTakenS,
         'answered_at': answeredAt.toUtc().toIso8601String(),
+        'app_week': appWeek,
       };
 
   factory Attempt.fromDb(Map<String, Object?> r) => Attempt(
@@ -167,5 +176,6 @@ class Attempt {
         skipped: r['skipped'] == 1,
         timeTakenS: r['time_taken_s'] as int,
         answeredAt: DateTime.parse(r['answered_at'] as String),
+        appWeek: r['app_week'] as int?,
       );
 }

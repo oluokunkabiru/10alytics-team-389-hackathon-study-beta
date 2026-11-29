@@ -400,7 +400,7 @@ flutter run -d linux      # or windows, macos, or a connected Android/iOS device
 flutter test
 ```
 
-The app reads `curriculum/` and `content/question-banks/` as bundled assets. Teachers export `attempts.csv` from the "Collect results" screen.
+The app reads `curriculum/`, `content/question-banks/` and `models/readiness.json` as bundled assets, so it shows each student's end-of-term readiness offline. After retraining, rebuild the app and refresh the parity fixture with `python -m tests.make_readiness_fixture`, so `flutter test` keeps checking that the app and Python agree. Teachers export `attempts.csv` from the "Collect results" screen.
 
 ### Run the dashboard
 

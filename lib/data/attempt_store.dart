@@ -15,7 +15,10 @@ class AttemptStore {
     final dbPath = path ?? p.join(await getDatabasesPath(), 'studybeta.db');
     final db = await openDatabase(
       dbPath,
-      version: 1,
+      version: 2,
+      onUpgrade: (db, from, _) async {
+        if (from < 2) await db.execute('ALTER TABLE attempts ADD COLUMN app_week INTEGER');
+      },
       onCreate: (db, _) async {
         await db.execute('''
           CREATE TABLE attempts (
@@ -27,7 +30,8 @@ class AttemptStore {
             is_correct INTEGER NOT NULL,
             skipped INTEGER NOT NULL,
             time_taken_s INTEGER NOT NULL,
-            answered_at TEXT NOT NULL
+            answered_at TEXT NOT NULL,
+            app_week INTEGER
           )''');
         await db.execute('CREATE INDEX idx_attempts_topic ON attempts(topic_id)');
         await db.execute(

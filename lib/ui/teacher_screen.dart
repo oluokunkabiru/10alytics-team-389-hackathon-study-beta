@@ -220,7 +220,8 @@ class _Figure extends StatelessWidget {
   }
 }
 
-/// Subject × week grid coloured by mastery level.
+/// Subject × week grid coloured by mastery level. Cells share the available
+/// width, so all weeks fit on a phone without scrolling sideways.
 class _MasteryGrid extends StatelessWidget {
   const _MasteryGrid({required this.state});
 
@@ -228,55 +229,72 @@ class _MasteryGrid extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final scheme = Theme.of(context).colorScheme;
+    final theme = Theme.of(context);
+    final scheme = theme.colorScheme;
     final weeks = state.curriculum.maxWeek;
-    return SingleChildScrollView(
-      scrollDirection: Axis.horizontal,
+    final small = theme.textTheme.labelSmall;
+    return Padding(
       padding: const EdgeInsets.symmetric(horizontal: 16),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Row(children: [
-            const SizedBox(width: 150),
-            for (var w = 1; w <= weeks; w++)
-              SizedBox(width: 34, child: Center(child: Text('W$w'))),
-          ]),
-          for (final s in state.curriculum.subjects)
+      child: LayoutBuilder(builder: (context, constraints) {
+        final labelWidth = (constraints.maxWidth * 0.3).clamp(96.0, 160.0);
+        return Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
             Row(children: [
-              SizedBox(width: 150, child: Text(s.name, overflow: TextOverflow.ellipsis)),
+              SizedBox(width: labelWidth, child: Text('Week', style: small)),
               for (var w = 1; w <= weeks; w++)
-                _cell(scheme, s.id, w),
+                Expanded(child: Center(child: Text('$w', style: small))),
             ]),
-          const SizedBox(height: 8),
-          Wrap(spacing: 12, children: [
-            for (final l in MasteryLevel.values)
-              Row(mainAxisSize: MainAxisSize.min, children: [
-                Container(width: 12, height: 12, color: l.color(scheme)),
-                const SizedBox(width: 4),
-                Text(l.label),
+            const SizedBox(height: 4),
+            for (final s in state.curriculum.subjects)
+              Row(children: [
+                SizedBox(
+                  width: labelWidth,
+                  child: Text(s.name, maxLines: 2, overflow: TextOverflow.ellipsis,
+                      style: theme.textTheme.bodySmall),
+                ),
+                for (var w = 1; w <= weeks; w++)
+                  Expanded(child: _cell(scheme, s.id, w)),
               ]),
-          ]),
-        ],
-      ),
+            const SizedBox(height: 10),
+            Wrap(spacing: 14, runSpacing: 6, children: [
+              for (final l in MasteryLevel.values)
+                Row(mainAxisSize: MainAxisSize.min, children: [
+                  Container(
+                    width: 12,
+                    height: 12,
+                    decoration: BoxDecoration(
+                      color: _fill(scheme, l),
+                      borderRadius: BorderRadius.circular(3),
+                    ),
+                  ),
+                  const SizedBox(width: 4),
+                  Text(l.label, style: small),
+                ]),
+            ]),
+          ],
+        );
+      }),
     );
   }
+
+  static Color _fill(ColorScheme scheme, MasteryLevel l) =>
+      l.color(scheme).withValues(alpha: l == MasteryLevel.notStarted ? 0.2 : 0.85);
 
   Widget _cell(ColorScheme scheme, String subjectId, int week) {
     final topic = state.curriculum
         .topicsForSubject(subjectId)
         .where((t) => t.week == week)
         .firstOrNull;
-    if (topic == null) return const SizedBox(width: 34, height: 30);
+    if (topic == null) return const SizedBox(height: 30);
     final m = state.masteryFor(topic.topicId);
     return Tooltip(
       message: '${topic.topicName}\n${m.level.label} (${m.answered} answered)',
       child: Container(
-        width: 30,
         height: 26,
         margin: const EdgeInsets.all(2),
         decoration: BoxDecoration(
-          color: m.level.color(scheme).withValues(
-              alpha: m.level == MasteryLevel.notStarted ? 0.2 : 0.85),
+          color: _fill(scheme, m.level),
           borderRadius: BorderRadius.circular(4),
         ),
       ),

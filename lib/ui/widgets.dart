@@ -83,15 +83,13 @@ class TopicTile extends StatelessWidget {
       ),
       subtitle: Padding(
         padding: const EdgeInsets.only(top: 4),
-        child: Row(
+        // Wraps onto a second line on narrow screens or with large text.
+        child: Wrap(
+          spacing: 8,
+          runSpacing: 4,
+          crossAxisAlignment: WrapCrossAlignment.center,
           children: [
-            if (showSubject) ...[
-              Text(topic.subjectName),
-              const SizedBox(width: 8),
-            ] else ...[
-              Text('Week ${topic.week}'),
-              const SizedBox(width: 8),
-            ],
+            Text(showSubject ? topic.subjectName : 'Week ${topic.week}'),
             MasteryChip(mastery),
           ],
         ),

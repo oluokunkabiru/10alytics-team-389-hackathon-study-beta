@@ -79,7 +79,7 @@ Screenshots from the Android build running on a phone. The app works offline: th
   <tr>
     <td align="center"><img src="docs/screenshots/05-results.png" width="220" alt="Results screen: score, skips, time, updated topic mastery and questions to review"><br><sub><b>Results.</b> Score, updated mastery and what to review</sub></td>
     <td align="center"><img src="docs/screenshots/06-subject-readiness.png" width="220" alt="Subject screen: end-of-term readiness card with reasons, and the ten weekly topics"><br><sub><b>Subject.</b> Predicted chance of passing and what is lowering it, worked out on the phone</sub></td>
-    <td align="center"><img src="docs/screenshots/07-teacher.png" width="220" alt="Teacher screen: totals, readiness by subject, topics to revisit and a mastery-by-week grid"><br><sub><b>Collect results.</b> The teacher's view on the device, with CSV export</sub></td>
+    <td align="center"><img src="docs/screenshots/07-teacher.png" width="220" alt="Teacher screen: totals, readiness by subject, topics to revisit and a mastery-by-week grid"><br><sub><b>Collect results.</b> The teacher's view: readiness, topics to revisit and mastery by week, with CSV export below</sub></td>
     <td></td>
   </tr>
 </table>

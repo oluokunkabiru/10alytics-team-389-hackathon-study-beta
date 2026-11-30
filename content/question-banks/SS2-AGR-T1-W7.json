@@ -61,6 +61,146 @@
       ],
       "answer": "D",
       "explanation": "Good access cuts transport costs and post-harvest losses."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W7-Q004",
+      "topic_id": "SS2-AGR-T1-W7",
+      "objective_id": "SS2-AGR-T1-W7-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "A farmstead is:",
+      "options": [
+        "A type of crop",
+        "The part of a farm where buildings such as the house, stores and pens are located",
+        "A farm tool",
+        "A soil layer"
+      ],
+      "answer": "B",
+      "explanation": "The farmstead is the centre of farm buildings and activities."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W7-Q005",
+      "topic_id": "SS2-AGR-T1-W7",
+      "objective_id": "SS2-AGR-T1-W7-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "A farmstead should be sited near a reliable source of water because:",
+      "options": [
+        "It reduces rainfall",
+        "It keeps pests away",
+        "It increases soil acidity",
+        "Water is needed for animals, crops and household use"
+      ],
+      "answer": "D",
+      "explanation": "Daily farm operations depend on water."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W7-Q006",
+      "topic_id": "SS2-AGR-T1-W7",
+      "objective_id": "SS2-AGR-T1-W7-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Why should a farmstead be on well-drained, gently sloping land?",
+      "options": [
+        "To increase erosion",
+        "To store water in buildings",
+        "To make it hard to reach",
+        "To prevent flooding and waterlogging of buildings"
+      ],
+      "answer": "D",
+      "explanation": "Good drainage keeps buildings and stores dry."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W7-Q007",
+      "topic_id": "SS2-AGR-T1-W7",
+      "objective_id": "SS2-AGR-T1-W7-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "The farmhouse should be located:",
+      "options": [
+        "Far away from the farm",
+        "Inside the poultry house",
+        "Where the farmer can easily supervise the farm",
+        "In a swamp"
+      ],
+      "answer": "C",
+      "explanation": "A central position makes supervision and security easier."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W7-Q008",
+      "topic_id": "SS2-AGR-T1-W7",
+      "objective_id": "SS2-AGR-T1-W7-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Feed stores should be close to the animal houses so that:",
+      "options": [
+        "Animals can escape",
+        "Labour and time spent carrying feed are reduced",
+        "Rats can reach the feed",
+        "Feed gets wet"
+      ],
+      "answer": "B",
+      "explanation": "Placing related buildings together saves work."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W7-Q009",
+      "topic_id": "SS2-AGR-T1-W7",
+      "objective_id": "SS2-AGR-T1-W7-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "apply",
+      "difficulty_tag": "hard",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Wind usually blows from the east on a farm. To keep smells away from the house, the piggery should be placed:",
+      "options": [
+        "To the east of the house, upwind",
+        "Inside the house compound",
+        "To the west of the house, downwind",
+        "Directly beside the house"
+      ],
+      "answer": "C",
+      "explanation": "Putting smelly units downwind stops odours blowing towards the house."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W7-Q010",
+      "topic_id": "SS2-AGR-T1-W7",
+      "objective_id": "SS2-AGR-T1-W7-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "apply",
+      "difficulty_tag": "hard",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "A farmer chooses between two sites: one on a busy road with no water, and one near a stream with a good access road. The better choice is:",
+      "options": [
+        "Neither, because farmsteads need no roads",
+        "Either, because water does not matter",
+        "The site with no water",
+        "The site near the stream with a good access road"
+      ],
+      "answer": "D",
+      "explanation": "Water and accessibility are both key factors in farmstead planning."
     }
   ]
 }

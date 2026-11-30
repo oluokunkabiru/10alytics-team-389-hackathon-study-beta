@@ -61,6 +61,146 @@
       ],
       "answer": "B",
       "explanation": "Heavy rainfall supports dense, layered forest."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W7-Q004",
+      "topic_id": "SS2-GEO-T1-W7",
+      "objective_id": "SS2-GEO-T1-W7-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Which vegetation zone is found along the coast of southern Nigeria?",
+      "options": [
+        "Sudan savanna",
+        "Sahel savanna",
+        "Mangrove swamp forest",
+        "Montane vegetation"
+      ],
+      "answer": "C",
+      "explanation": "Salt-tolerant mangroves grow in the tidal coastal belt."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W7-Q005",
+      "topic_id": "SS2-GEO-T1-W7",
+      "objective_id": "SS2-GEO-T1-W7-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "The largest vegetation zone in Nigeria is the:",
+      "options": [
+        "Sahel savanna",
+        "Guinea savanna",
+        "Mangrove swamp",
+        "Montane forest"
+      ],
+      "answer": "B",
+      "explanation": "Guinea savanna covers much of the Middle Belt."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W7-Q006",
+      "topic_id": "SS2-GEO-T1-W7",
+      "objective_id": "SS2-GEO-T1-W7-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "The vegetation zone found on the Jos and Obudu Plateaux is:",
+      "options": [
+        "Montane vegetation",
+        "Sahel savanna",
+        "Mangrove swamp",
+        "Freshwater swamp"
+      ],
+      "answer": "A",
+      "explanation": "High altitude produces cooler montane grassland and forest."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W7-Q007",
+      "topic_id": "SS2-GEO-T1-W7",
+      "objective_id": "SS2-GEO-T1-W7-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Sudan savanna is characterised by:",
+      "options": [
+        "Mangrove trees",
+        "Short grasses and scattered thorny trees",
+        "Thick swamp forest",
+        "Tall evergreen trees with dense canopies"
+      ],
+      "answer": "B",
+      "explanation": "Lower rainfall supports shorter grass and fewer, drought-resistant trees."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W7-Q008",
+      "topic_id": "SS2-GEO-T1-W7",
+      "objective_id": "SS2-GEO-T1-W7-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Trees such as mahogany and iroko are found mainly in the:",
+      "options": [
+        "Sudan savanna",
+        "Montane grassland",
+        "Sahel savanna",
+        "Tropical rainforest"
+      ],
+      "answer": "D",
+      "explanation": "Hardwood timber trees grow in the rainforest belt."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W7-Q009",
+      "topic_id": "SS2-GEO-T1-W7",
+      "objective_id": "SS2-GEO-T1-W7-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "apply",
+      "difficulty_tag": "hard",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "As you travel from Lagos to Sokoto, the vegetation generally changes from:",
+      "options": [
+        "Mangrove to montane",
+        "Savanna to forest",
+        "Desert to rainforest",
+        "Forest to savanna with shorter grass and fewer trees"
+      ],
+      "answer": "D",
+      "explanation": "Rainfall decreases northwards, so vegetation becomes more open and sparse."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W7-Q010",
+      "topic_id": "SS2-GEO-T1-W7",
+      "objective_id": "SS2-GEO-T1-W7-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "apply",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Savanna grasses grow quickly in the rainy season and dry up in the dry season mainly because:",
+      "options": [
+        "There is too much shade",
+        "Rainfall is seasonal",
+        "It snows in the dry season",
+        "The soils are always waterlogged"
+      ],
+      "answer": "B",
+      "explanation": "Grasses respond to the wet and dry season pattern."
     }
   ]
 }

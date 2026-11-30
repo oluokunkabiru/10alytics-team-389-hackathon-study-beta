@@ -61,6 +61,146 @@
       ],
       "answer": "D",
       "explanation": "Decomposers break down dead matter and release CO2 through respiration."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W1-Q004",
+      "topic_id": "SS2-BIO-T1-W1",
+      "objective_id": "SS2-BIO-T1-W1-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Carbon is stored for millions of years in:",
+      "options": [
+        "Rainwater",
+        "Nitrogen gas in the air",
+        "Sand on the seashore",
+        "Fossil fuels such as coal and petroleum"
+      ],
+      "answer": "D",
+      "explanation": "Coal, oil and gas are the remains of ancient organisms whose carbon was buried and never released."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W1-Q005",
+      "topic_id": "SS2-BIO-T1-W1",
+      "objective_id": "SS2-BIO-T1-W1-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Animals obtain the carbon in their bodies mainly by:",
+      "options": [
+        "Breathing in oxygen",
+        "Drinking water",
+        "Eating plants or other animals",
+        "Absorbing CO2 through their skin"
+      ],
+      "answer": "C",
+      "explanation": "Carbon passes along food chains from producers to consumers through feeding."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W1-Q006",
+      "topic_id": "SS2-BIO-T1-W1",
+      "objective_id": "SS2-BIO-T1-W1-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Which process releases carbon dioxide into the atmosphere?",
+      "options": [
+        "Photosynthesis",
+        "Nitrogen fixation",
+        "Transpiration",
+        "Respiration"
+      ],
+      "answer": "D",
+      "explanation": "All living things respire, breaking down food and giving out CO2."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W1-Q007",
+      "topic_id": "SS2-BIO-T1-W1",
+      "objective_id": "SS2-BIO-T1-W1-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Large-scale deforestation increases atmospheric CO2 because:",
+      "options": [
+        "Trees give out more CO2 when they are cut",
+        "Bare soil absorbs oxygen",
+        "Fewer trees remain to absorb CO2 and burning or rotting trees release it",
+        "Animals in the forest stop respiring"
+      ],
+      "answer": "C",
+      "explanation": "Removing forests cuts photosynthesis and the felled wood releases its stored carbon."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W1-Q008",
+      "topic_id": "SS2-BIO-T1-W1",
+      "objective_id": "SS2-BIO-T1-W1-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "apply",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "A community wants to reduce its contribution to rising CO2. Which action helps most?",
+      "options": [
+        "Burning refuse in open dumps",
+        "Clearing more bush for farmland",
+        "Running generators for longer",
+        "Planting trees and using cleaner cooking fuels instead of firewood"
+      ],
+      "answer": "D",
+      "explanation": "Trees absorb CO2 and cleaner fuels release less carbon than burning wood."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W1-Q009",
+      "topic_id": "SS2-BIO-T1-W1",
+      "objective_id": "SS2-BIO-T1-W1-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "apply",
+      "difficulty_tag": "hard",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "In a sealed glass tank containing pond plants and fish kept in the dark, the CO2 level will:",
+      "options": [
+        "Fall, because plants keep photosynthesising",
+        "Fall, because fish absorb CO2",
+        "Stay exactly the same",
+        "Rise, because respiration continues but photosynthesis stops"
+      ],
+      "answer": "D",
+      "explanation": "Without light there is no photosynthesis to remove the CO2 that respiration produces."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W1-Q010",
+      "topic_id": "SS2-BIO-T1-W1",
+      "objective_id": "SS2-BIO-T1-W1-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "hard",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "The increase of carbon dioxide in the atmosphere is linked to global warming because CO2:",
+      "options": [
+        "Blocks sunlight from reaching the earth",
+        "Destroys the ozone layer",
+        "Traps heat radiated from the earth's surface",
+        "Reacts with oxygen to produce heat"
+      ],
+      "answer": "C",
+      "explanation": "CO2 is a greenhouse gas that absorbs outgoing heat, warming the lower atmosphere."
     }
   ]
 }

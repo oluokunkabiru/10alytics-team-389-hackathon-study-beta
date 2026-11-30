@@ -61,6 +61,146 @@
       ],
       "answer": "A",
       "explanation": "Low temperature slows the growth of microorganisms."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W7-Q004",
+      "topic_id": "SS2-BIO-T1-W7",
+      "objective_id": "SS2-BIO-T1-W7-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Bacteria that help decompose dead organisms are important because they:",
+      "options": [
+        "Destroy the soil",
+        "Cause diseases in plants",
+        "Pollute the air",
+        "Return nutrients to the soil"
+      ],
+      "answer": "D",
+      "explanation": "Decomposition releases minerals for plants to reuse."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W7-Q005",
+      "topic_id": "SS2-BIO-T1-W7",
+      "objective_id": "SS2-BIO-T1-W7-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Penicillin, an antibiotic, is obtained from a:",
+      "options": [
+        "Alga",
+        "Fungus",
+        "Protozoan",
+        "Virus"
+      ],
+      "answer": "B",
+      "explanation": "Penicillin is produced by the mould Penicillium."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W7-Q006",
+      "topic_id": "SS2-BIO-T1-W7",
+      "objective_id": "SS2-BIO-T1-W7-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "The breaking down of sugar by yeast to produce alcohol and carbon dioxide is called:",
+      "options": [
+        "Photosynthesis",
+        "Fermentation",
+        "Nitrification",
+        "Pasteurisation"
+      ],
+      "answer": "B",
+      "explanation": "Yeast respires anaerobically, producing ethanol and CO2."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W7-Q007",
+      "topic_id": "SS2-BIO-T1-W7",
+      "objective_id": "SS2-BIO-T1-W7-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Which disease of humans is caused by a fungus?",
+      "options": [
+        "Tuberculosis",
+        "Ringworm",
+        "Measles",
+        "Malaria"
+      ],
+      "answer": "B",
+      "explanation": "Ringworm is a fungal infection of the skin, not a worm."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W7-Q008",
+      "topic_id": "SS2-BIO-T1-W7",
+      "objective_id": "SS2-BIO-T1-W7-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Food poisoning from eating stale food is usually caused by:",
+      "options": [
+        "Fibre in the food",
+        "Too much salt",
+        "Vitamins",
+        "Bacteria and the toxins they produce"
+      ],
+      "answer": "D",
+      "explanation": "Bacteria grow in poorly stored food and some release harmful toxins."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W7-Q009",
+      "topic_id": "SS2-BIO-T1-W7",
+      "objective_id": "SS2-BIO-T1-W7-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "apply",
+      "difficulty_tag": "hard",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "A waste treatment plant uses microorganisms to treat sewage. Their role is to:",
+      "options": [
+        "Add colour to the water",
+        "Increase the amount of waste",
+        "Break down organic matter into harmless substances",
+        "Make the water salty"
+      ],
+      "answer": "C",
+      "explanation": "Microbes digest organic waste so that the treated water can be safely released."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W7-Q010",
+      "topic_id": "SS2-BIO-T1-W7",
+      "objective_id": "SS2-BIO-T1-W7-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "apply",
+      "difficulty_tag": "hard",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Heating milk to about 72 °C for 15 seconds and cooling it quickly preserves it because:",
+      "options": [
+        "It removes all the water",
+        "Most harmful bacteria are killed without spoiling the milk",
+        "It adds vitamins",
+        "It turns milk into yoghurt"
+      ],
+      "answer": "B",
+      "explanation": "This is pasteurisation, which kills most pathogens and slows spoilage."
     }
   ]
 }

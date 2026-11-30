@@ -61,6 +61,146 @@
       ],
       "answer": "C",
       "explanation": "Slow water at the mouth drops its load, building a delta."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W4-Q004",
+      "topic_id": "SS2-GEO-T1-W4",
+      "objective_id": "SS2-GEO-T1-W4-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "The place where a river begins is its:",
+      "options": [
+        "Source",
+        "Confluence",
+        "Delta",
+        "Mouth"
+      ],
+      "answer": "A",
+      "explanation": "The source is often a spring or highland area."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W4-Q005",
+      "topic_id": "SS2-GEO-T1-W4",
+      "objective_id": "SS2-GEO-T1-W4-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "The point where two rivers meet is a:",
+      "options": [
+        "Source",
+        "Watershed",
+        "Estuary",
+        "Confluence"
+      ],
+      "answer": "D",
+      "explanation": "At a confluence a tributary joins the main river, as the Niger and Benue do at Lokoja."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W4-Q006",
+      "topic_id": "SS2-GEO-T1-W4",
+      "objective_id": "SS2-GEO-T1-W4-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "In its middle course, a river mainly:",
+      "options": [
+        "Deposits all its load",
+        "Flows over waterfalls only",
+        "Erodes downwards only",
+        "Erodes sideways and forms meanders"
+      ],
+      "answer": "D",
+      "explanation": "Lateral erosion widens the valley and meanders develop."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W4-Q007",
+      "topic_id": "SS2-GEO-T1-W4",
+      "objective_id": "SS2-GEO-T1-W4-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "A waterfall is most commonly found in a river's:",
+      "options": [
+        "Upper course",
+        "Lower course",
+        "Delta",
+        "Estuary"
+      ],
+      "answer": "A",
+      "explanation": "Steep gradients and hard rock bands create waterfalls in the upper course."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W4-Q008",
+      "topic_id": "SS2-GEO-T1-W4",
+      "objective_id": "SS2-GEO-T1-W4-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "A flat area beside a river in its lower course built up by deposited silt is a:",
+      "options": [
+        "Floodplain",
+        "Gorge",
+        "Waterfall",
+        "V-shaped valley"
+      ],
+      "answer": "A",
+      "explanation": "Floods spread silt across the valley floor, building a floodplain."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W4-Q009",
+      "topic_id": "SS2-GEO-T1-W4",
+      "objective_id": "SS2-GEO-T1-W4-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "apply",
+      "difficulty_tag": "hard",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "A river slows down as it enters the calm sea and drops its load, forming new land with many channels. This feature is a:",
+      "options": [
+        "Rapid",
+        "Gorge",
+        "Delta",
+        "Interlocking spur"
+      ],
+      "answer": "C",
+      "explanation": "Deposition at the mouth builds a delta with distributaries."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W4-Q010",
+      "topic_id": "SS2-GEO-T1-W4",
+      "objective_id": "SS2-GEO-T1-W4-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "apply",
+      "difficulty_tag": "hard",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "A river flows fast down a steep slope with large boulders in its bed. This describes its:",
+      "options": [
+        "Delta",
+        "Upper course",
+        "Lower course",
+        "Floodplain"
+      ],
+      "answer": "B",
+      "explanation": "High energy on steep slopes moves large boulders in the upper course."
     }
   ]
 }

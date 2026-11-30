@@ -1,22 +1,22 @@
 {
   "observed": {
-    "students": 2000,
+    "students": 1999,
     "schools": 20,
-    "questions_answered": 128159
+    "questions_answered": 434188
   },
   "metrics": {
     "paper_saved_sheets": {
-      "value": 12816,
+      "value": 43419,
       "formula": "questions answered ÷ questions per printed page",
       "inputs": {
-        "questions_answered": 128159
+        "questions_answered": 434188
       },
       "assumptions": [
         "questions_per_printed_page"
       ]
     },
     "co2_avoided_kg": {
-      "value": 59.0,
+      "value": 199.7,
       "formula": "sheets saved × kg CO2e per sheet",
       "assumptions": [
         "kg_co2_per_sheet"
@@ -33,18 +33,18 @@
       ]
     },
     "data_saved_mb": {
-      "value": 49880,
+      "value": 49572,
       "formula": "(students × full bank size) − students × size of weekly topic banks shared",
       "inputs": {
-        "students": 2000,
-        "weekly_banks_mb_per_student": 0.06
+        "students": 1999,
+        "weekly_banks_mb_per_student": 0.202
       },
       "assumptions": [
         "full_bank_mb_per_student"
       ]
     },
     "money_saved_ngn": {
-      "value": 306198,
+      "value": 917948,
       "formula": "sheets × ₦ per page + MB saved × ₦ per MB",
       "assumptions": [
         "naira_per_page",
@@ -52,7 +52,7 @@
       ]
     },
     "gaps_caught_early": {
-      "value": 194,
+      "value": 268,
       "formula": "class-topic pairs practised in the week taught where class accuracy is below the reteach threshold",
       "inputs": {
         "class_topics_taught": 600
@@ -62,49 +62,49 @@
       ]
     },
     "learning_gain": {
-      "value": 0.1101,
+      "value": 0.2083,
       "formula": "mean accuracy on revision sessions − mean accuracy on the first session, same student and topic",
       "inputs": {
-        "gain": 0.1101,
-        "first_session_accuracy": 0.4275,
-        "revision_accuracy": 0.5376,
-        "student_topics_revisited": 4775
+        "gain": 0.2083,
+        "first_session_accuracy": 0.4295,
+        "revision_accuracy": 0.6378,
+        "student_topics_revisited": 5151
       },
       "assumptions": [],
       "caveat": "Students mostly revisit topics they did badly on, so part of this rise is regression to the mean. A pilot with a comparison group would measure the true gain."
     }
   },
   "per_student": {
-    "paper_saved_sheets": 6.408,
-    "co2_avoided_kg": 0.0295,
-    "data_saved_mb": 24.94,
-    "money_saved_ngn": 153.099,
-    "teacher_hours_saved": 0.45
+    "paper_saved_sheets": 21.7204,
+    "co2_avoided_kg": 0.0999,
+    "data_saved_mb": 24.7984,
+    "money_saved_ngn": 459.2036,
+    "teacher_hours_saved": 0.4502
   },
   "projected": {
     "one_school": {
       "students": 300,
-      "paper_saved_sheets": 1922,
-      "co2_avoided_kg": 8.8,
-      "data_saved_mb": 7482,
-      "money_saved_ngn": 45930,
+      "paper_saved_sheets": 6516,
+      "co2_avoided_kg": 30.0,
+      "data_saved_mb": 7440,
+      "money_saved_ngn": 137761,
       "teacher_hours_saved": 135
     },
     "one_state": {
       "students": 100000,
-      "paper_saved_sheets": 640800,
-      "co2_avoided_kg": 2950.0,
-      "data_saved_mb": 2494000,
-      "money_saved_ngn": 15309900,
-      "teacher_hours_saved": 45000
+      "paper_saved_sheets": 2172036,
+      "co2_avoided_kg": 9990.0,
+      "data_saved_mb": 2479840,
+      "money_saved_ngn": 45920360,
+      "teacher_hours_saved": 45023
     },
     "national": {
       "students": 1500000,
-      "paper_saved_sheets": 9612000,
-      "co2_avoided_kg": 44250.0,
-      "data_saved_mb": 37410000,
-      "money_saved_ngn": 229648500,
-      "teacher_hours_saved": 675000
+      "paper_saved_sheets": 32580540,
+      "co2_avoided_kg": 149849.9,
+      "data_saved_mb": 37197599,
+      "money_saved_ngn": 688805403,
+      "teacher_hours_saved": 675338
     }
   },
   "assumptions": {

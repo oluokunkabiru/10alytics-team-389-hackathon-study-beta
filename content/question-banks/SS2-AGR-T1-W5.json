@@ -61,6 +61,146 @@
       ],
       "answer": "B",
       "explanation": "Dry, loose soil with little cover is easily blown away."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W5-Q004",
+      "topic_id": "SS2-AGR-T1-W5",
+      "objective_id": "SS2-AGR-T1-W5-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Erosion that forms deep channels which cannot be removed by ordinary tillage is:",
+      "options": [
+        "Splash erosion",
+        "Sheet erosion",
+        "Gully erosion",
+        "Rill erosion"
+      ],
+      "answer": "C",
+      "explanation": "Gullies are deep channels cut by concentrated run-off."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W5-Q005",
+      "topic_id": "SS2-AGR-T1-W5",
+      "objective_id": "SS2-AGR-T1-W5-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Small channels formed on a slope by running water are called:",
+      "options": [
+        "Deltas",
+        "Gullies",
+        "Dunes",
+        "Rills"
+      ],
+      "answer": "D",
+      "explanation": "Rill erosion forms small channels that tillage can still fill in."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W5-Q006",
+      "topic_id": "SS2-AGR-T1-W5",
+      "objective_id": "SS2-AGR-T1-W5-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Which practice increases the risk of soil erosion?",
+      "options": [
+        "Contour ploughing",
+        "Mulching",
+        "Overgrazing and bush burning",
+        "Planting cover crops"
+      ],
+      "answer": "C",
+      "explanation": "Removing plant cover leaves soil exposed to rain and wind."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W5-Q007",
+      "topic_id": "SS2-AGR-T1-W5",
+      "objective_id": "SS2-AGR-T1-W5-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Covering the soil surface with dry grass or leaves is called:",
+      "options": [
+        "Ridging",
+        "Mulching",
+        "Thinning",
+        "Weeding"
+      ],
+      "answer": "B",
+      "explanation": "Mulch protects soil from raindrop impact and reduces run-off."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W5-Q008",
+      "topic_id": "SS2-AGR-T1-W5",
+      "objective_id": "SS2-AGR-T1-W5-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Planting rows of trees to reduce wind speed across farmland is called:",
+      "options": [
+        "Strip cropping",
+        "Windbreaks or shelterbelts",
+        "Mixed cropping",
+        "Terracing"
+      ],
+      "answer": "B",
+      "explanation": "Trees slow the wind and so reduce wind erosion."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W5-Q009",
+      "topic_id": "SS2-AGR-T1-W5",
+      "objective_id": "SS2-AGR-T1-W5-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "apply",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "A farmer on a steep hillside should build:",
+      "options": [
+        "Bare seedbeds",
+        "Terraces",
+        "Ridges running up and down the slope",
+        "Larger open drains down the slope"
+      ],
+      "answer": "B",
+      "explanation": "Terraces break the slope into steps that slow run-off."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W5-Q010",
+      "topic_id": "SS2-AGR-T1-W5",
+      "objective_id": "SS2-AGR-T1-W5-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "apply",
+      "difficulty_tag": "hard",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "After the first heavy rain on a newly cleared bare field, the soil most likely to be lost first is the:",
+      "options": [
+        "Bedrock",
+        "Parent rock",
+        "Subsoil",
+        "Fertile topsoil"
+      ],
+      "answer": "D",
+      "explanation": "Raindrops and run-off strip the loose, nutrient-rich surface layer first."
     }
   ]
 }

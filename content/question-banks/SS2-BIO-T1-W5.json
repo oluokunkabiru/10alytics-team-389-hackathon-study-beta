@@ -61,6 +61,146 @@
       ],
       "answer": "A",
       "explanation": "Cutting plastic use and recycling removes the waste without polluting air or water."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W5-Q004",
+      "topic_id": "SS2-BIO-T1-W5",
+      "objective_id": "SS2-BIO-T1-W5-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Which of these is a major air pollutant from vehicle exhausts?",
+      "options": [
+        "Water vapour",
+        "Oxygen",
+        "Carbon monoxide",
+        "Nitrogen gas"
+      ],
+      "answer": "C",
+      "explanation": "Incomplete burning of fuel in engines releases poisonous carbon monoxide."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W5-Q005",
+      "topic_id": "SS2-BIO-T1-W5",
+      "objective_id": "SS2-BIO-T1-W5-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Carbon monoxide is dangerous to humans because it:",
+      "options": [
+        "Combines with haemoglobin and reduces the oxygen the blood can carry",
+        "Destroys the ozone layer",
+        "Causes acid rain",
+        "Dissolves bones"
+      ],
+      "answer": "A",
+      "explanation": "CO binds strongly to haemoglobin, starving the body of oxygen."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W5-Q006",
+      "topic_id": "SS2-BIO-T1-W5",
+      "objective_id": "SS2-BIO-T1-W5-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Oil spillage in the Niger Delta is mainly a form of:",
+      "options": [
+        "Air pollution only",
+        "Water and land pollution",
+        "Thermal pollution",
+        "Noise pollution"
+      ],
+      "answer": "B",
+      "explanation": "Spilled crude oil covers rivers, creeks and farmland."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W5-Q007",
+      "topic_id": "SS2-BIO-T1-W5",
+      "objective_id": "SS2-BIO-T1-W5-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Untreated sewage released into a river kills fish mainly because:",
+      "options": [
+        "Bacteria decomposing it use up the dissolved oxygen",
+        "It contains too much salt",
+        "It increases the oxygen level",
+        "It makes the water too cold"
+      ],
+      "answer": "A",
+      "explanation": "Decomposers multiply on the sewage and use up oxygen that fish need."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W5-Q008",
+      "topic_id": "SS2-BIO-T1-W5",
+      "objective_id": "SS2-BIO-T1-W5-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Excessive noise from generators and loudspeakers can cause:",
+      "options": [
+        "Hearing loss and stress",
+        "Acid rain",
+        "Eutrophication",
+        "Global cooling"
+      ],
+      "answer": "A",
+      "explanation": "Prolonged loud noise damages the ear and affects health and sleep."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W5-Q009",
+      "topic_id": "SS2-BIO-T1-W5",
+      "objective_id": "SS2-BIO-T1-W5-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "apply",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Which method best reduces air pollution from a factory chimney?",
+      "options": [
+        "Building the factory nearer homes",
+        "Painting the chimney",
+        "Fitting filters and scrubbers to remove particles and gases",
+        "Burning more fuel at night"
+      ],
+      "answer": "C",
+      "explanation": "Filters and scrubbers trap pollutants before the smoke is released."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W5-Q010",
+      "topic_id": "SS2-BIO-T1-W5",
+      "objective_id": "SS2-BIO-T1-W5-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "apply",
+      "difficulty_tag": "hard",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Farmers near a lake switch from chemical fertilisers to compost. The most likely effect on the lake is:",
+      "options": [
+        "More algal blooms",
+        "The water becomes more acidic",
+        "Fewer algal blooms because less nutrient runs off",
+        "Fish die from lack of nitrates"
+      ],
+      "answer": "C",
+      "explanation": "Compost releases nutrients slowly, so less runs off to cause eutrophication."
     }
   ]
 }

@@ -61,6 +61,146 @@
       ],
       "answer": "C",
       "explanation": "Surveys fix boundaries and help in farm planning."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W6-Q004",
+      "topic_id": "SS2-AGR-T1-W6",
+      "objective_id": "SS2-AGR-T1-W6-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Farm surveying is the:",
+      "options": [
+        "Marketing of produce",
+        "Measurement and mapping of farmland",
+        "Planting of crops",
+        "Feeding of animals"
+      ],
+      "answer": "B",
+      "explanation": "Surveying finds the size, shape and features of land."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W6-Q005",
+      "topic_id": "SS2-AGR-T1-W6",
+      "objective_id": "SS2-AGR-T1-W6-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Surveying helps a farmer to:",
+      "options": [
+        "Breed animals",
+        "Increase rainfall",
+        "Know the exact size of land and plan its use",
+        "Kill pests"
+      ],
+      "answer": "C",
+      "explanation": "Accurate measurement supports planning, valuation and settling disputes."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W6-Q006",
+      "topic_id": "SS2-AGR-T1-W6",
+      "objective_id": "SS2-AGR-T1-W6-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "The instrument used to measure angles in surveying is the:",
+      "options": [
+        "Ranging pole",
+        "Prismatic compass or theodolite",
+        "Measuring tape",
+        "Arrow"
+      ],
+      "answer": "B",
+      "explanation": "Compasses and theodolites measure bearings and angles."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W6-Q007",
+      "topic_id": "SS2-AGR-T1-W6",
+      "objective_id": "SS2-AGR-T1-W6-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Arrows (pins) in chain surveying are used to:",
+      "options": [
+        "Measure height",
+        "Measure angles",
+        "Dig holes",
+        "Mark chain lengths on the ground"
+      ],
+      "answer": "D",
+      "explanation": "Arrows mark the end of each chain length."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W6-Q008",
+      "topic_id": "SS2-AGR-T1-W6",
+      "objective_id": "SS2-AGR-T1-W6-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "The Gunter's chain is how long?",
+      "options": [
+        "100 metres",
+        "50 kilometres",
+        "20.1 metres (66 feet)",
+        "1 metre"
+      ],
+      "answer": "C",
+      "explanation": "A Gunter's chain has 100 links and is 66 ft, about 20.1 m long."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W6-Q009",
+      "topic_id": "SS2-AGR-T1-W6",
+      "objective_id": "SS2-AGR-T1-W6-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "apply",
+      "difficulty_tag": "hard",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Two farmers dispute where their land boundary lies. Surveying helps by:",
+      "options": [
+        "Removing the need for title documents",
+        "Increasing the size of both farms",
+        "Fixing boundaries accurately on a map",
+        "Planting crops on the boundary"
+      ],
+      "answer": "C",
+      "explanation": "A survey plan records exact boundaries that can settle disputes."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W6-Q010",
+      "topic_id": "SS2-AGR-T1-W6",
+      "objective_id": "SS2-AGR-T1-W6-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "apply",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "A surveyor wants to find the height differences across a field before laying out irrigation channels. The best instrument is the:",
+      "options": [
+        "Level (dumpy level)",
+        "Hoe",
+        "Measuring tape only",
+        "Ranging pole only"
+      ],
+      "answer": "A",
+      "explanation": "A level measures differences in height for gradients and drainage."
     }
   ]
 }

@@ -61,6 +61,146 @@
       ],
       "answer": "C",
       "explanation": "Viruses have no cell machinery of their own."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W6-Q004",
+      "topic_id": "SS2-BIO-T1-W6",
+      "objective_id": "SS2-BIO-T1-W6-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Organisms too small to be seen with the naked eye are called:",
+      "options": [
+        "Macroorganisms",
+        "Vertebrates",
+        "Producers",
+        "Microorganisms"
+      ],
+      "answer": "D",
+      "explanation": "Microorganisms can only be seen with a microscope."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W6-Q005",
+      "topic_id": "SS2-BIO-T1-W6",
+      "objective_id": "SS2-BIO-T1-W6-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Rod-shaped bacteria are called:",
+      "options": [
+        "Cocci",
+        "Bacilli",
+        "Spirilla",
+        "Vibrios"
+      ],
+      "answer": "B",
+      "explanation": "Bacilli are rods, cocci are spheres and spirilla are spiral-shaped."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W6-Q006",
+      "topic_id": "SS2-BIO-T1-W6",
+      "objective_id": "SS2-BIO-T1-W6-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Which of these is a fungus?",
+      "options": [
+        "Rhizopus (bread mould)",
+        "Amoeba",
+        "Plasmodium",
+        "Escherichia coli"
+      ],
+      "answer": "A",
+      "explanation": "Rhizopus is a mould, a type of fungus; the others are protozoa or bacteria."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W6-Q007",
+      "topic_id": "SS2-BIO-T1-W6",
+      "objective_id": "SS2-BIO-T1-W6-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Microorganisms are found in which of these places?",
+      "options": [
+        "Only in dirty water",
+        "Air, water, soil and inside living organisms",
+        "Only in the soil",
+        "Only in hospitals"
+      ],
+      "answer": "B",
+      "explanation": "Microorganisms are found almost everywhere, including inside our bodies."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W6-Q008",
+      "topic_id": "SS2-BIO-T1-W6",
+      "objective_id": "SS2-BIO-T1-W6-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "apply",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Bread left in a warm, damp cupboard grows mould within days because:",
+      "options": [
+        "Cold air carries mould",
+        "Bread turns into mould on its own",
+        "Light causes mould to grow",
+        "Spores of fungi in the air germinate in warm, moist conditions"
+      ],
+      "answer": "D",
+      "explanation": "Fungal spores are everywhere and grow when warmth, moisture and food are present."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W6-Q009",
+      "topic_id": "SS2-BIO-T1-W6",
+      "objective_id": "SS2-BIO-T1-W6-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "hard",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Viruses are often described as being on the border between living and non-living because they:",
+      "options": [
+        "Can grow on bread",
+        "Can photosynthesise",
+        "Only show life processes inside a host cell",
+        "Are made of many cells"
+      ],
+      "answer": "C",
+      "explanation": "Outside a host cell a virus does not feed, grow or reproduce."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W6-Q010",
+      "topic_id": "SS2-BIO-T1-W6",
+      "objective_id": "SS2-BIO-T1-W6-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "apply",
+      "difficulty_tag": "hard",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "A student exposes a sterile nutrient agar plate to air in a classroom for 30 minutes and then incubates it. Colonies appear. This shows that:",
+      "options": [
+        "Bacteria only live in soil",
+        "Agar produces bacteria",
+        "Microorganisms are present in the air",
+        "Air is sterile"
+      ],
+      "answer": "C",
+      "explanation": "Microorganisms settled from the air onto the agar and multiplied into colonies."
     }
   ]
 }

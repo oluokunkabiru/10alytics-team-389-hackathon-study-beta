@@ -61,6 +61,146 @@
       ],
       "answer": "A",
       "explanation": "Reserves protect animals and their habitats from hunting and destruction."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W10-Q004",
+      "topic_id": "SS2-BIO-T1-W10",
+      "objective_id": "SS2-BIO-T1-W10-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Which of these is a non-renewable natural resource?",
+      "options": [
+        "Crude oil",
+        "Sunlight",
+        "Fish",
+        "Forest trees"
+      ],
+      "answer": "A",
+      "explanation": "Crude oil takes millions of years to form, so it cannot be replaced once used."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W10-Q005",
+      "topic_id": "SS2-BIO-T1-W10",
+      "objective_id": "SS2-BIO-T1-W10-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Conservation of natural resources means:",
+      "options": [
+        "Selling resources abroad",
+        "Using resources wisely so that they last for future generations",
+        "Using resources as fast as possible",
+        "Never using resources at all"
+      ],
+      "answer": "B",
+      "explanation": "Conservation is careful, sustainable use, not just non-use."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W10-Q006",
+      "topic_id": "SS2-BIO-T1-W10",
+      "objective_id": "SS2-BIO-T1-W10-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "A reason for conserving wildlife is that it:",
+      "options": [
+        "Spreads diseases",
+        "Increases desert land",
+        "Maintains biodiversity and supports tourism",
+        "Reduces rainfall"
+      ],
+      "answer": "C",
+      "explanation": "Wildlife keeps ecosystems balanced and brings income through tourism."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W10-Q007",
+      "topic_id": "SS2-BIO-T1-W10",
+      "objective_id": "SS2-BIO-T1-W10-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Which of these is a national park in Nigeria?",
+      "options": [
+        "Serengeti",
+        "Kruger",
+        "Yankari",
+        "Amazon"
+      ],
+      "answer": "C",
+      "explanation": "Yankari in Bauchi State is one of Nigeria's best-known game reserves and parks."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W10-Q008",
+      "topic_id": "SS2-BIO-T1-W10",
+      "objective_id": "SS2-BIO-T1-W10-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Laws banning hunting during the breeding season help to:",
+      "options": [
+        "Destroy habitats",
+        "Increase meat supply immediately",
+        "Reduce tourism",
+        "Allow animal populations to reproduce and recover"
+      ],
+      "answer": "D",
+      "explanation": "Protecting breeding animals lets young be born and numbers recover."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W10-Q009",
+      "topic_id": "SS2-BIO-T1-W10",
+      "objective_id": "SS2-BIO-T1-W10-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "apply",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Which practice conserves water at school?",
+      "options": [
+        "Fixing leaking taps and collecting rainwater",
+        "Pouring used water into the gutter",
+        "Leaving taps running",
+        "Washing floors with a running hose"
+      ],
+      "answer": "A",
+      "explanation": "Stopping leaks and harvesting rain reduce how much water is drawn from supplies."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W10-Q010",
+      "topic_id": "SS2-BIO-T1-W10",
+      "objective_id": "SS2-BIO-T1-W10-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "apply",
+      "difficulty_tag": "hard",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "A community overfishes a lake until fish catches fall sharply. The best long-term solution is to:",
+      "options": [
+        "Fish more intensively",
+        "Set fishing seasons and net mesh sizes so young fish can grow",
+        "Drain the lake",
+        "Introduce poison to kill predators"
+      ],
+      "answer": "B",
+      "explanation": "Controlling when and how fish are caught lets the stock replenish itself."
     }
   ]
 }

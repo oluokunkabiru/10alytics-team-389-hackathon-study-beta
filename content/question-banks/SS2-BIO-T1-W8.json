@@ -61,6 +61,146 @@
       ],
       "answer": "C",
       "explanation": "Nets stop Anopheles mosquitoes that carry Plasmodium from biting."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W8-Q004",
+      "topic_id": "SS2-BIO-T1-W8",
+      "objective_id": "SS2-BIO-T1-W8-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Tuberculosis is caused by a:",
+      "options": [
+        "Virus",
+        "Fungus",
+        "Protozoan",
+        "Bacterium"
+      ],
+      "answer": "D",
+      "explanation": "TB is caused by the bacterium Mycobacterium tuberculosis."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W8-Q005",
+      "topic_id": "SS2-BIO-T1-W8",
+      "objective_id": "SS2-BIO-T1-W8-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "The vector of the malaria parasite is the female:",
+      "options": [
+        "Culex mosquito",
+        "Tsetse fly",
+        "Housefly",
+        "Anopheles mosquito"
+      ],
+      "answer": "D",
+      "explanation": "Plasmodium is passed to humans by the bite of an infected female Anopheles mosquito."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W8-Q006",
+      "topic_id": "SS2-BIO-T1-W8",
+      "objective_id": "SS2-BIO-T1-W8-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Typhoid fever is mainly spread through:",
+      "options": [
+        "Mosquito bites",
+        "Sharing books",
+        "Shaking hands",
+        "Food and water contaminated with faeces"
+      ],
+      "answer": "D",
+      "explanation": "Salmonella typhi spreads where sanitation is poor and food or water is contaminated."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W8-Q007",
+      "topic_id": "SS2-BIO-T1-W8",
+      "objective_id": "SS2-BIO-T1-W8-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Oral rehydration solution (ORS) is given to a child with cholera to:",
+      "options": [
+        "Replace water and salts lost through diarrhoea",
+        "Act as a vaccine",
+        "Stop the child eating",
+        "Kill the bacteria directly"
+      ],
+      "answer": "A",
+      "explanation": "Cholera kills by dehydration, so replacing fluids and salts saves lives."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W8-Q008",
+      "topic_id": "SS2-BIO-T1-W8",
+      "objective_id": "SS2-BIO-T1-W8-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Which disease is prevented by the BCG vaccine?",
+      "options": [
+        "Tuberculosis",
+        "Cholera",
+        "Typhoid",
+        "Malaria"
+      ],
+      "answer": "A",
+      "explanation": "BCG is given to babies to protect against tuberculosis."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W8-Q009",
+      "topic_id": "SS2-BIO-T1-W8",
+      "objective_id": "SS2-BIO-T1-W8-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "apply",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "A town has frequent outbreaks of cholera. Which measure would reduce outbreaks most?",
+      "options": [
+        "Keeping more domestic animals",
+        "Providing clean water and proper sewage disposal",
+        "Using mosquito nets",
+        "Spraying insecticides"
+      ],
+      "answer": "B",
+      "explanation": "Cholera is water-borne, so clean water and sanitation break its spread."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W8-Q010",
+      "topic_id": "SS2-BIO-T1-W8",
+      "objective_id": "SS2-BIO-T1-W8-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "hard",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Herd immunity occurs when:",
+      "options": [
+        "Enough people are vaccinated that a disease cannot spread easily, protecting those not vaccinated",
+        "Everyone takes antibiotics daily",
+        "Only animals are vaccinated",
+        "A person is born immune"
+      ],
+      "answer": "A",
+      "explanation": "With few people able to catch it, the pathogen struggles to reach vulnerable people."
     }
   ]
 }

@@ -61,6 +61,146 @@
       ],
       "answer": "A",
       "explanation": "Insects use up the oxygen in a sealed bag and die, without chemicals."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W9-Q004",
+      "topic_id": "SS2-AGR-T1-W9",
+      "objective_id": "SS2-AGR-T1-W9-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Losses of crops after harvest are called:",
+      "options": [
+        "Field losses",
+        "Post-harvest losses",
+        "Pre-planting losses",
+        "Germination losses"
+      ],
+      "answer": "B",
+      "explanation": "Post-harvest losses occur during handling, storage, processing and transport."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W9-Q005",
+      "topic_id": "SS2-AGR-T1-W9",
+      "objective_id": "SS2-AGR-T1-W9-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "A major cause of post-harvest losses of tomatoes in Nigeria is:",
+      "options": [
+        "Cold storage",
+        "Use of good crates",
+        "Poor packaging and transport, causing bruising and rotting",
+        "Too much sunlight on the farm"
+      ],
+      "answer": "C",
+      "explanation": "Tomatoes are perishable and spoil quickly when damaged or kept warm."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W9-Q006",
+      "topic_id": "SS2-AGR-T1-W9",
+      "objective_id": "SS2-AGR-T1-W9-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Rodents cause post-harvest losses by:",
+      "options": [
+        "Eating and contaminating stored produce",
+        "Improving storage",
+        "Drying the grain",
+        "Killing weevils"
+      ],
+      "answer": "A",
+      "explanation": "Rats and mice consume food and spoil it with droppings and urine."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W9-Q007",
+      "topic_id": "SS2-AGR-T1-W9",
+      "objective_id": "SS2-AGR-T1-W9-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "A traditional structure used to store grains such as maize in rural areas is a:",
+      "options": [
+        "Kiln",
+        "Refrigerator",
+        "Silo made of glass",
+        "Rhumbu or barn"
+      ],
+      "answer": "D",
+      "explanation": "Rhumbus and cribs are local stores that keep grain dry and aired."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W9-Q008",
+      "topic_id": "SS2-AGR-T1-W9",
+      "objective_id": "SS2-AGR-T1-W9-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Smoking fish preserves it because it:",
+      "options": [
+        "Removes moisture and adds substances that slow microbial growth",
+        "Adds water",
+        "Increases bacteria",
+        "Makes fish rot faster"
+      ],
+      "answer": "A",
+      "explanation": "Drying plus smoke chemicals stop spoilage organisms."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W9-Q009",
+      "topic_id": "SS2-AGR-T1-W9",
+      "objective_id": "SS2-AGR-T1-W9-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "apply",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Which method is best for preserving fresh vegetables for a short time in a village without electricity?",
+      "options": [
+        "Leaving them in the sun",
+        "Storing in a hot sealed tin",
+        "Burying them in wet soil",
+        "A charcoal or clay-pot (zeer) evaporative cooler"
+      ],
+      "answer": "D",
+      "explanation": "Evaporative coolers lower temperature without electricity, slowing decay."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W9-Q010",
+      "topic_id": "SS2-AGR-T1-W9",
+      "objective_id": "SS2-AGR-T1-W9-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "apply",
+      "difficulty_tag": "hard",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Maize stored at 20% moisture develops mould and aflatoxin. To prevent this the farmer should:",
+      "options": [
+        "Dry the maize to about 13% moisture before storage",
+        "Store it in open sacks in the rain",
+        "Add water before storage",
+        "Store it in a humid room"
+      ],
+      "answer": "A",
+      "explanation": "Moulds that produce aflatoxin grow in damp grain; proper drying stops them."
     }
   ]
 }

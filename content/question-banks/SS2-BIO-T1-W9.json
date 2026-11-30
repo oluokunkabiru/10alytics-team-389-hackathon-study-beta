@@ -61,6 +61,146 @@
       ],
       "answer": "D",
       "explanation": "High blood pressure in the glomerulus forces small molecules into Bowman's capsule."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W9-Q004",
+      "topic_id": "SS2-BIO-T1-W9",
+      "objective_id": "SS2-BIO-T1-W9-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Which of these is an excretory organ in mammals?",
+      "options": [
+        "Skin",
+        "Heart",
+        "Stomach",
+        "Brain"
+      ],
+      "answer": "A",
+      "explanation": "The skin removes water, salts and some urea in sweat."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W9-Q005",
+      "topic_id": "SS2-BIO-T1-W9",
+      "objective_id": "SS2-BIO-T1-W9-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Carbon dioxide is excreted in mammals through the:",
+      "options": [
+        "Kidneys",
+        "Liver",
+        "Skin",
+        "Lungs"
+      ],
+      "answer": "D",
+      "explanation": "CO2 diffuses from the blood into the alveoli and is breathed out."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W9-Q006",
+      "topic_id": "SS2-BIO-T1-W9",
+      "objective_id": "SS2-BIO-T1-W9-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Urea is formed in the liver from:",
+      "options": [
+        "Glucose",
+        "Vitamins",
+        "Fats",
+        "The breakdown of excess amino acids"
+      ],
+      "answer": "D",
+      "explanation": "Deamination of excess amino acids in the liver produces ammonia, which is converted to urea."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W9-Q007",
+      "topic_id": "SS2-BIO-T1-W9",
+      "objective_id": "SS2-BIO-T1-W9-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Urine passes from the kidney to the bladder through the:",
+      "options": [
+        "Renal vein",
+        "Ureter",
+        "Renal artery",
+        "Urethra"
+      ],
+      "answer": "B",
+      "explanation": "Each kidney has a ureter that carries urine to the bladder."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W9-Q008",
+      "topic_id": "SS2-BIO-T1-W9",
+      "objective_id": "SS2-BIO-T1-W9-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Glucose is normally absent from urine because it is:",
+      "options": [
+        "Not filtered at all",
+        "Changed to urea",
+        "Excreted through the lungs",
+        "Reabsorbed into the blood in the kidney tubules"
+      ],
+      "answer": "D",
+      "explanation": "Glucose is filtered into the nephron but all of it is reabsorbed in the proximal tubule."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W9-Q009",
+      "topic_id": "SS2-BIO-T1-W9",
+      "objective_id": "SS2-BIO-T1-W9-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "apply",
+      "difficulty_tag": "hard",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "A urine test shows glucose in a patient's urine. This may suggest:",
+      "options": [
+        "Too much water intake",
+        "Healthy kidneys after exercise",
+        "Diabetes mellitus",
+        "Malaria"
+      ],
+      "answer": "C",
+      "explanation": "When blood glucose is very high, the tubules cannot reabsorb it all, a sign of diabetes."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W9-Q010",
+      "topic_id": "SS2-BIO-T1-W9",
+      "objective_id": "SS2-BIO-T1-W9-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "apply",
+      "difficulty_tag": "hard",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "On a hot day a person drinks little water. Their urine will be:",
+      "options": [
+        "Large in volume and dilute",
+        "Full of protein",
+        "Small in volume and concentrated",
+        "Free of urea"
+      ],
+      "answer": "C",
+      "explanation": "The kidney reabsorbs more water to conserve it, so less, more concentrated urine is produced."
     }
   ]
 }

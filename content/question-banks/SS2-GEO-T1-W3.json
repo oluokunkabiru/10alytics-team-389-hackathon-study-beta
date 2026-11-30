@@ -61,6 +61,146 @@
       ],
       "answer": "A",
       "explanation": "A horst rises between faults; a graben sinks between them."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W3-Q004",
+      "topic_id": "SS2-GEO-T1-W3",
+      "objective_id": "SS2-GEO-T1-W3-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Mountains formed by the accumulation of lava and ash are called:",
+      "options": [
+        "Residual mountains",
+        "Block mountains",
+        "Volcanic mountains",
+        "Fold mountains"
+      ],
+      "answer": "C",
+      "explanation": "Repeated eruptions build up cones of lava and ash."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W3-Q005",
+      "topic_id": "SS2-GEO-T1-W3",
+      "objective_id": "SS2-GEO-T1-W3-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Mountains that remain after surrounding land has been worn down are:",
+      "options": [
+        "Fold mountains",
+        "Volcanic mountains",
+        "Block mountains",
+        "Residual mountains"
+      ],
+      "answer": "D",
+      "explanation": "Residual mountains are remnants left by long erosion."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W3-Q006",
+      "topic_id": "SS2-GEO-T1-W3",
+      "objective_id": "SS2-GEO-T1-W3-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Mount Kilimanjaro is an example of a:",
+      "options": [
+        "Fold mountain",
+        "Volcanic mountain",
+        "Block mountain",
+        "Residual mountain"
+      ],
+      "answer": "B",
+      "explanation": "Kilimanjaro is a dormant volcano."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W3-Q007",
+      "topic_id": "SS2-GEO-T1-W3",
+      "objective_id": "SS2-GEO-T1-W3-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "A rift valley is formed when:",
+      "options": [
+        "Glaciers erode the land",
+        "A block of land sinks between two parallel faults",
+        "A river cuts deeply",
+        "Wind deposits sand"
+      ],
+      "answer": "B",
+      "explanation": "Tension pulls the crust apart and the central block drops."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W3-Q008",
+      "topic_id": "SS2-GEO-T1-W3",
+      "objective_id": "SS2-GEO-T1-W3-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Mountains are important to people because they:",
+      "options": [
+        "Are sources of rivers and attract tourists",
+        "Make transport easier",
+        "Always prevent rainfall",
+        "Are the best land for large farms"
+      ],
+      "answer": "A",
+      "explanation": "Mountains feed rivers, influence rainfall and offer scenery and minerals."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W3-Q009",
+      "topic_id": "SS2-GEO-T1-W3",
+      "objective_id": "SS2-GEO-T1-W3-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "apply",
+      "difficulty_tag": "hard",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "The Jos Plateau has a cooler climate than surrounding lowlands mainly because:",
+      "options": [
+        "It lies on the equator",
+        "It receives no sunshine",
+        "Temperature falls with increasing altitude",
+        "It is closer to the sea"
+      ],
+      "answer": "C",
+      "explanation": "Air cools as altitude increases, about 6 °C per 1000 m."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W3-Q010",
+      "topic_id": "SS2-GEO-T1-W3",
+      "objective_id": "SS2-GEO-T1-W3-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "apply",
+      "difficulty_tag": "hard",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Moist winds rise over a mountain range. The windward side is likely to have:",
+      "options": [
+        "No clouds",
+        "Snow all year in Nigeria",
+        "Desert conditions",
+        "Heavy relief rainfall"
+      ],
+      "answer": "D",
+      "explanation": "Rising air cools and condenses, causing rain on the windward slope."
     }
   ]
 }

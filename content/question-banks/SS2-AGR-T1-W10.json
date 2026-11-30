@@ -61,6 +61,146 @@
       ],
       "answer": "B",
       "explanation": "Farmers grow crops between seedlings until the canopy closes."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W10-Q004",
+      "topic_id": "SS2-AGR-T1-W10",
+      "objective_id": "SS2-AGR-T1-W10-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Which of these is a product obtained from forests?",
+      "options": [
+        "Cement",
+        "Petrol",
+        "Plastic",
+        "Timber"
+      ],
+      "answer": "D",
+      "explanation": "Forests supply timber, fuelwood, fruits and medicines."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W10-Q005",
+      "topic_id": "SS2-AGR-T1-W10",
+      "objective_id": "SS2-AGR-T1-W10-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Forests help to conserve soil because:",
+      "options": [
+        "Tree roots bind soil and leaf cover reduces raindrop impact",
+        "Trees remove all rainfall",
+        "Leaves make soil hard",
+        "Forests cause floods"
+      ],
+      "answer": "A",
+      "explanation": "Vegetation protects soil from erosion."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W10-Q006",
+      "topic_id": "SS2-AGR-T1-W10",
+      "objective_id": "SS2-AGR-T1-W10-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Forests influence local climate by:",
+      "options": [
+        "Increasing temperature",
+        "Releasing water vapour through transpiration, adding to rainfall",
+        "Stopping all rainfall",
+        "Producing smoke"
+      ],
+      "answer": "B",
+      "explanation": "Transpiration returns moisture to the air and cools the area."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W10-Q007",
+      "topic_id": "SS2-AGR-T1-W10",
+      "objective_id": "SS2-AGR-T1-W10-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "An area of forest protected by the government and kept for timber and wildlife is a:",
+      "options": [
+        "Farmstead",
+        "Forest reserve",
+        "Market",
+        "Fallow plot"
+      ],
+      "answer": "B",
+      "explanation": "Forest reserves are legally protected areas."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W10-Q008",
+      "topic_id": "SS2-AGR-T1-W10",
+      "objective_id": "SS2-AGR-T1-W10-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Afforestation means:",
+      "options": [
+        "Draining swamps",
+        "Cutting down forests",
+        "Planting trees where there was no forest before",
+        "Burning bushes"
+      ],
+      "answer": "C",
+      "explanation": "Afforestation creates new forest on land that was not forested."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W10-Q009",
+      "topic_id": "SS2-AGR-T1-W10",
+      "objective_id": "SS2-AGR-T1-W10-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "apply",
+      "difficulty_tag": "hard",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "A state wants to stop illegal logging in its reserves. The most effective measure is to:",
+      "options": [
+        "Remove all forest laws",
+        "Sell all reserves",
+        "Encourage bush burning",
+        "Employ forest guards and enforce permits with penalties"
+      ],
+      "answer": "D",
+      "explanation": "Enforcement and licensing control who may fell trees."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W10-Q010",
+      "topic_id": "SS2-AGR-T1-W10",
+      "objective_id": "SS2-AGR-T1-W10-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "apply",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "To keep a timber supply for the future, loggers should:",
+      "options": [
+        "Cut only young trees",
+        "Replant trees after felling",
+        "Fell all trees at once",
+        "Burn stumps and leave the land bare"
+      ],
+      "answer": "B",
+      "explanation": "Replanting replaces what is harvested, keeping the forest productive."
     }
   ]
 }

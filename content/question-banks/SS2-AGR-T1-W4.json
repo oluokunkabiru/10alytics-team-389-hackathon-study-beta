@@ -61,6 +61,146 @@
       ],
       "answer": "C",
       "explanation": "Organic manure feeds soil life and improves water retention."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W4-Q004",
+      "topic_id": "SS2-AGR-T1-W4",
+      "objective_id": "SS2-AGR-T1-W4-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Which nutrient is mainly responsible for root development and early maturity in crops?",
+      "options": [
+        "Sodium",
+        "Iron",
+        "Nitrogen",
+        "Phosphorus"
+      ],
+      "answer": "D",
+      "explanation": "Phosphorus promotes root growth, flowering and early maturity."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W4-Q005",
+      "topic_id": "SS2-AGR-T1-W4",
+      "objective_id": "SS2-AGR-T1-W4-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Potassium in plants helps to:",
+      "options": [
+        "Stop flowering",
+        "Make leaves yellow",
+        "Strengthen stems and improve resistance to disease",
+        "Reduce root growth"
+      ],
+      "answer": "C",
+      "explanation": "Potassium aids water balance, stem strength and disease resistance."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W4-Q006",
+      "topic_id": "SS2-AGR-T1-W4",
+      "objective_id": "SS2-AGR-T1-W4-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Nitrogen is needed by plants mainly for:",
+      "options": [
+        "Vigorous leafy growth and protein formation",
+        "Making soil acidic",
+        "Reducing photosynthesis",
+        "Seed coat hardening"
+      ],
+      "answer": "A",
+      "explanation": "Nitrogen is a part of chlorophyll and proteins, so it drives leaf growth."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W4-Q007",
+      "topic_id": "SS2-AGR-T1-W4",
+      "objective_id": "SS2-AGR-T1-W4-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "The fertiliser NPK 15:15:15 contains:",
+      "options": [
+        "Equal parts of nitrogen, phosphorus and potassium",
+        "No nutrients",
+        "Only potassium",
+        "Only nitrogen"
+      ],
+      "answer": "A",
+      "explanation": "The numbers give the percentage of N, P2O5 and K2O, here in equal amounts."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W4-Q008",
+      "topic_id": "SS2-AGR-T1-W4",
+      "objective_id": "SS2-AGR-T1-W4-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Leaving land to rest so that it regains its fertility is called:",
+      "options": [
+        "Over-grazing",
+        "Bush fallowing",
+        "Mono-cropping",
+        "Bush burning"
+      ],
+      "answer": "B",
+      "explanation": "During fallow, vegetation grows and returns organic matter to the soil."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W4-Q009",
+      "topic_id": "SS2-AGR-T1-W4",
+      "objective_id": "SS2-AGR-T1-W4-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "apply",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "A farmer wants to add nitrogen to the soil naturally. The best crop to include in the rotation is:",
+      "options": [
+        "Cassava",
+        "Yam",
+        "Maize",
+        "Cowpea or groundnut"
+      ],
+      "answer": "D",
+      "explanation": "Legumes have nitrogen-fixing bacteria in their root nodules."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W4-Q010",
+      "topic_id": "SS2-AGR-T1-W4",
+      "objective_id": "SS2-AGR-T1-W4-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "apply",
+      "difficulty_tag": "hard",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Burning crop residues instead of ploughing them in will:",
+      "options": [
+        "Increase humus",
+        "Improve soil structure",
+        "Increase nitrogen permanently",
+        "Reduce soil organic matter and kill useful soil organisms"
+      ],
+      "answer": "D",
+      "explanation": "Burning destroys organic matter that feeds soil life and holds nutrients."
     }
   ]
 }

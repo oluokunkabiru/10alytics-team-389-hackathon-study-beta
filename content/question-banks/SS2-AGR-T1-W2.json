@@ -61,6 +61,146 @@
       ],
       "answer": "D",
       "explanation": "Sharing among heirs splits land into plots too small to farm efficiently."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W2-Q004",
+      "topic_id": "SS2-AGR-T1-W2",
+      "objective_id": "SS2-AGR-T1-W2-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Land tenure means:",
+      "options": [
+        "The size of a farm",
+        "The fertility of the soil",
+        "A tool for measuring land",
+        "The system by which land is owned, held and used"
+      ],
+      "answer": "D",
+      "explanation": "Land tenure is the set of rules governing access to and use of land."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W2-Q005",
+      "topic_id": "SS2-AGR-T1-W2",
+      "objective_id": "SS2-AGR-T1-W2-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "In the leasehold system, the user of the land:",
+      "options": [
+        "Pays rent to use land for an agreed period",
+        "Inherits it from parents",
+        "Owns the land forever",
+        "Receives it free from the community"
+      ],
+      "answer": "A",
+      "explanation": "A lease gives use of land for a fixed period in return for payment."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W2-Q006",
+      "topic_id": "SS2-AGR-T1-W2",
+      "objective_id": "SS2-AGR-T1-W2-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Land held by a whole community and allocated by the chief or elders is under:",
+      "options": [
+        "Leasehold tenure",
+        "Communal tenure",
+        "Rent tenure",
+        "Freehold tenure"
+      ],
+      "answer": "B",
+      "explanation": "Communal land belongs to the community and is shared out by its leaders."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W2-Q007",
+      "topic_id": "SS2-AGR-T1-W2",
+      "objective_id": "SS2-AGR-T1-W2-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "An advantage of freehold (outright purchase) of land is that the owner:",
+      "options": [
+        "Cannot sell it",
+        "Can make long-term improvements without fear of losing the land",
+        "Loses it after five years",
+        "Must share it with the community"
+      ],
+      "answer": "B",
+      "explanation": "Security of ownership encourages investment in the land."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W2-Q008",
+      "topic_id": "SS2-AGR-T1-W2",
+      "objective_id": "SS2-AGR-T1-W2-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "A disadvantage of the communal land tenure system is that:",
+      "options": [
+        "Individuals may not invest in improving land they do not own",
+        "It is controlled by banks",
+        "It increases land prices",
+        "It always leads to large farms"
+      ],
+      "answer": "A",
+      "explanation": "Without secure rights, users have little reason to improve the land."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W2-Q009",
+      "topic_id": "SS2-AGR-T1-W2",
+      "objective_id": "SS2-AGR-T1-W2-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "apply",
+      "difficulty_tag": "hard",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Over three generations, a family's farm is shared among many heirs. The most likely result is:",
+      "options": [
+        "Fragmentation into small plots that are hard to mechanise",
+        "Higher land fertility",
+        "Larger farms",
+        "More use of tractors"
+      ],
+      "answer": "A",
+      "explanation": "Repeated division among heirs makes holdings smaller and scattered."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W2-Q010",
+      "topic_id": "SS2-AGR-T1-W2",
+      "objective_id": "SS2-AGR-T1-W2-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "apply",
+      "difficulty_tag": "hard",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Under the Land Use Act, a person who wants to use land for a large farm must obtain a:",
+      "options": [
+        "Tax clearance only",
+        "Birth certificate",
+        "Certificate of occupancy",
+        "Driving licence"
+      ],
+      "answer": "C",
+      "explanation": "The Act requires a certificate of occupancy granted on behalf of the state governor."
     }
   ]
 }

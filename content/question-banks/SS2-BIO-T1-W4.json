@@ -61,6 +61,146 @@
       ],
       "answer": "D",
       "explanation": "Aerenchyma traps air and makes the plant buoyant."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W4-Q004",
+      "topic_id": "SS2-BIO-T1-W4",
+      "objective_id": "SS2-BIO-T1-W4-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "The best conditions within an organism's tolerance range, where it grows and reproduces best, are called its:",
+      "options": [
+        "Optimum range",
+        "Niche",
+        "Habitat",
+        "Limiting factor"
+      ],
+      "answer": "A",
+      "explanation": "The optimum is the part of the tolerance range where the organism performs best."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W4-Q005",
+      "topic_id": "SS2-BIO-T1-W4",
+      "objective_id": "SS2-BIO-T1-W4-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "An environmental factor that restricts the growth or distribution of a population is a:",
+      "options": [
+        "Biotic potential",
+        "Neutral factor",
+        "Optimum factor",
+        "Limiting factor"
+      ],
+      "answer": "D",
+      "explanation": "When a factor such as water or light is in short supply, it limits growth even if others are plentiful."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W4-Q006",
+      "topic_id": "SS2-BIO-T1-W4",
+      "objective_id": "SS2-BIO-T1-W4-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "The thick fur and fat layer of animals in cold regions are adaptations for:",
+      "options": [
+        "Swimming faster",
+        "Attracting mates",
+        "Conserving body heat",
+        "Losing water"
+      ],
+      "answer": "C",
+      "explanation": "Fur and fat insulate the body and reduce heat loss."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W4-Q007",
+      "topic_id": "SS2-BIO-T1-W4",
+      "objective_id": "SS2-BIO-T1-W4-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Camels survive long periods without drinking because they:",
+      "options": [
+        "Do not need water at all",
+        "Produce little sweat and concentrated urine",
+        "Store water in their humps",
+        "Absorb water through their skin"
+      ],
+      "answer": "B",
+      "explanation": "Camels conserve water by sweating little and excreting very concentrated urine; the hump stores fat."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W4-Q008",
+      "topic_id": "SS2-BIO-T1-W4",
+      "objective_id": "SS2-BIO-T1-W4-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Hydrophytes such as water lily have large air spaces in their stems and leaves to:",
+      "options": [
+        "Store water for dry periods",
+        "Reduce photosynthesis",
+        "Help them float and store air for respiration",
+        "Trap insects"
+      ],
+      "answer": "C",
+      "explanation": "Air spaces give buoyancy and hold oxygen for tissues surrounded by water."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W4-Q009",
+      "topic_id": "SS2-BIO-T1-W4",
+      "objective_id": "SS2-BIO-T1-W4-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "apply",
+      "difficulty_tag": "hard",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "A species of fish lives only in water between 20 °C and 30 °C. If a stream warms to 35 °C, the fish will most likely:",
+      "options": [
+        "Remain unaffected",
+        "Reproduce more",
+        "Grow faster",
+        "Move away or die because the temperature is outside its tolerance range"
+      ],
+      "answer": "D",
+      "explanation": "Conditions beyond the tolerance limit stress the organism, so it migrates or dies."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W4-Q010",
+      "topic_id": "SS2-BIO-T1-W4",
+      "objective_id": "SS2-BIO-T1-W4-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "apply",
+      "difficulty_tag": "hard",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "A plant has sunken stomata, a thick waxy cuticle and leaves reduced to spines. It most likely lives in a:",
+      "options": [
+        "Freshwater pond",
+        "Mangrove swamp",
+        "Desert",
+        "Tropical rainforest floor"
+      ],
+      "answer": "C",
+      "explanation": "These features cut water loss, which is vital in dry habitats."
     }
   ]
 }

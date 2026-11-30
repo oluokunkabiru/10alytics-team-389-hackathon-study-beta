@@ -61,6 +61,146 @@
       ],
       "answer": "C",
       "explanation": "Clear drains and open floodplains let water flow away."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W8-Q004",
+      "topic_id": "SS2-GEO-T1-W8",
+      "objective_id": "SS2-GEO-T1-W8-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Which of these is an environmental hazard common in Nigeria?",
+      "options": [
+        "Tsunamis daily",
+        "Snowstorms",
+        "Earthquakes every week",
+        "Flooding"
+      ],
+      "answer": "D",
+      "explanation": "Floods affect many states, especially along rivers and coasts."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W8-Q005",
+      "topic_id": "SS2-GEO-T1-W8",
+      "objective_id": "SS2-GEO-T1-W8-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "The spread of desert-like conditions into once-productive land is:",
+      "options": [
+        "Urbanisation",
+        "Afforestation",
+        "Desertification",
+        "Irrigation"
+      ],
+      "answer": "C",
+      "explanation": "Desertification affects northern states such as Sokoto and Yobe."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W8-Q006",
+      "topic_id": "SS2-GEO-T1-W8",
+      "objective_id": "SS2-GEO-T1-W8-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Oil spillage is an environmental hazard in the:",
+      "options": [
+        "Niger Delta",
+        "Mambilla Plateau",
+        "Sahel region",
+        "Jos Plateau"
+      ],
+      "answer": "A",
+      "explanation": "Pipelines and oil activities in the Niger Delta lead to spills."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W8-Q007",
+      "topic_id": "SS2-GEO-T1-W8",
+      "objective_id": "SS2-GEO-T1-W8-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "A major cause of urban flooding in Nigerian cities is:",
+      "options": [
+        "Blocked drains and building on floodplains",
+        "Wide drainage channels",
+        "Planting trees",
+        "Proper waste disposal"
+      ],
+      "answer": "A",
+      "explanation": "Refuse in drains and building on waterways stop water draining away."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W8-Q008",
+      "topic_id": "SS2-GEO-T1-W8",
+      "objective_id": "SS2-GEO-T1-W8-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "The Great Green Wall project aims to:",
+      "options": [
+        "Drain Lake Chad",
+        "Clear forests for farming",
+        "Build a concrete wall in the desert",
+        "Plant trees across the Sahel to halt desertification"
+      ],
+      "answer": "D",
+      "explanation": "A belt of trees and vegetation slows the advance of the desert."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W8-Q009",
+      "topic_id": "SS2-GEO-T1-W8",
+      "objective_id": "SS2-GEO-T1-W8-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "apply",
+      "difficulty_tag": "hard",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "In a town where gullies are eating into roads and homes, the best long-term control is to:",
+      "options": [
+        "Dig more sand from the gully",
+        "Build houses at the edge of the gully",
+        "Remove all vegetation",
+        "Plant vegetation, build check dams and channel run-off safely"
+      ],
+      "answer": "D",
+      "explanation": "Slowing and guiding run-off while protecting soil stops gullies growing."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W8-Q010",
+      "topic_id": "SS2-GEO-T1-W8",
+      "objective_id": "SS2-GEO-T1-W8-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "apply",
+      "difficulty_tag": "hard",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Heavy rains and the release of water from upstream dams flood farms along the River Benue. This hazard is best described as:",
+      "options": [
+        "Desertification",
+        "Oil pollution",
+        "Drought",
+        "River flooding"
+      ],
+      "answer": "D",
+      "explanation": "Overflowing rivers inundate the floodplains."
     }
   ]
 }

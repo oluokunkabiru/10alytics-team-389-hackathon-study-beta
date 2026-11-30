@@ -61,6 +61,146 @@
       ],
       "answer": "D",
       "explanation": "Using less fuel-generated electricity cuts CO2 emissions."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W6-Q004",
+      "topic_id": "SS2-GEO-T1-W6",
+      "objective_id": "SS2-GEO-T1-W6-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Climate change refers to:",
+      "options": [
+        "Changes from day to night",
+        "Seasonal rain only",
+        "Long-term changes in average temperature and weather patterns",
+        "Daily changes in weather"
+      ],
+      "answer": "C",
+      "explanation": "Climate change is measured over decades, not days."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W6-Q005",
+      "topic_id": "SS2-GEO-T1-W6",
+      "objective_id": "SS2-GEO-T1-W6-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Clearing forests contributes to climate change because:",
+      "options": [
+        "Fewer trees absorb CO2 and burning releases stored carbon",
+        "Forests cool the earth too much",
+        "Trees produce greenhouse gases",
+        "It increases rainfall everywhere"
+      ],
+      "answer": "A",
+      "explanation": "Deforestation both removes a carbon sink and releases carbon."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W6-Q006",
+      "topic_id": "SS2-GEO-T1-W6",
+      "objective_id": "SS2-GEO-T1-W6-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Methane, a greenhouse gas, is released mainly from:",
+      "options": [
+        "Solar panels",
+        "Wind turbines",
+        "Livestock, rice fields and rotting waste in dumps",
+        "Planting trees"
+      ],
+      "answer": "C",
+      "explanation": "Methane comes from cattle digestion, flooded paddies and landfill decay."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W6-Q007",
+      "topic_id": "SS2-GEO-T1-W6",
+      "objective_id": "SS2-GEO-T1-W6-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Using solar panels instead of diesel generators reduces climate change because solar energy:",
+      "options": [
+        "Uses more fuel",
+        "Produces no greenhouse gases when generating electricity",
+        "Releases more CO2",
+        "Requires burning wood"
+      ],
+      "answer": "B",
+      "explanation": "Renewables generate electricity without burning fossil fuel."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W6-Q008",
+      "topic_id": "SS2-GEO-T1-W6",
+      "objective_id": "SS2-GEO-T1-W6-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "A likely effect of climate change on farming in northern Nigeria is:",
+      "options": [
+        "Longer, wetter rainy seasons everywhere",
+        "More frequent droughts and shorter rainy seasons",
+        "Snowfall",
+        "Fewer pests"
+      ],
+      "answer": "B",
+      "explanation": "Rising temperatures and erratic rain stress crops in the Sahel."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W6-Q009",
+      "topic_id": "SS2-GEO-T1-W6",
+      "objective_id": "SS2-GEO-T1-W6-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "apply",
+      "difficulty_tag": "hard",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "The drying of Lake Chad over recent decades has mainly led to:",
+      "options": [
+        "Loss of livelihoods for farmers and fishers and competition for resources",
+        "Cooler temperatures around the lake",
+        "More fish catches",
+        "Increased lake area"
+      ],
+      "answer": "A",
+      "explanation": "Shrinking water reduces fishing, farming and grazing, causing hardship and conflict."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W6-Q010",
+      "topic_id": "SS2-GEO-T1-W6",
+      "objective_id": "SS2-GEO-T1-W6-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "apply",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Which measure helps a coastal community adapt to rising sea levels?",
+      "options": [
+        "Clearing mangroves for houses",
+        "Restoring mangroves and building sea defences",
+        "Building closer to the shore",
+        "Sand mining on beaches"
+      ],
+      "answer": "B",
+      "explanation": "Mangroves and defences absorb wave energy and reduce flooding."
     }
   ]
 }

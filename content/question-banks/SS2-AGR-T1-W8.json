@@ -61,6 +61,146 @@
       ],
       "answer": "A",
       "explanation": "Introduction brings in varieties suited to local conditions."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W8-Q004",
+      "topic_id": "SS2-AGR-T1-W8",
+      "objective_id": "SS2-AGR-T1-W8-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Which of these is an aim of crop improvement?",
+      "options": [
+        "Longer time to mature with lower yield",
+        "Greater pest attack",
+        "Higher yield",
+        "Lower quality"
+      ],
+      "answer": "C",
+      "explanation": "Breeders aim for higher yield, quality and resistance."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W8-Q005",
+      "topic_id": "SS2-AGR-T1-W8",
+      "objective_id": "SS2-AGR-T1-W8-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Breeding drought-tolerant maize varieties is important because:",
+      "options": [
+        "They grow only in swamps",
+        "They can produce in areas with low or unreliable rainfall",
+        "They cannot be eaten",
+        "They need more water"
+      ],
+      "answer": "B",
+      "explanation": "Drought tolerance protects yields where rains fail."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W8-Q006",
+      "topic_id": "SS2-AGR-T1-W8",
+      "objective_id": "SS2-AGR-T1-W8-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Choosing the best plants from a population and using their seeds for the next planting is called:",
+      "options": [
+        "Selection",
+        "Grafting",
+        "Mutation",
+        "Introduction"
+      ],
+      "answer": "A",
+      "explanation": "Selection picks plants with desired traits to propagate."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W8-Q007",
+      "topic_id": "SS2-AGR-T1-W8",
+      "objective_id": "SS2-AGR-T1-W8-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Hybrid vigour refers to:",
+      "options": [
+        "Weakness in inbred plants",
+        "The improved performance of offspring from crossing two different parents",
+        "Plants grown only from cuttings",
+        "Plants without seeds"
+      ],
+      "answer": "B",
+      "explanation": "Crossing unrelated parents often gives stronger, higher-yielding offspring."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W8-Q008",
+      "topic_id": "SS2-AGR-T1-W8",
+      "objective_id": "SS2-AGR-T1-W8-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "A sudden change in the genetic material of a plant is called:",
+      "options": [
+        "Selection",
+        "Introduction",
+        "Mutation",
+        "Hybridisation"
+      ],
+      "answer": "C",
+      "explanation": "Mutations can create new traits that breeders may select."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W8-Q009",
+      "topic_id": "SS2-AGR-T1-W8",
+      "objective_id": "SS2-AGR-T1-W8-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "apply",
+      "difficulty_tag": "hard",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Farmers who replant seeds saved from a hybrid maize crop often find lower yields. This is because:",
+      "options": [
+        "Soil becomes infertile",
+        "Hybrid seeds cannot germinate",
+        "Hybrid traits segregate in the next generation",
+        "Hybrids are always weaker"
+      ],
+      "answer": "C",
+      "explanation": "The uniform hybrid vigour is lost as genes separate in the F2 generation."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W8-Q010",
+      "topic_id": "SS2-AGR-T1-W8",
+      "objective_id": "SS2-AGR-T1-W8-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "apply",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "A cassava variety is developed that resists cassava mosaic disease. The main benefit to farmers is:",
+      "options": [
+        "Shorter storage life",
+        "Bitter taste",
+        "Reduced crop losses and less need for chemicals",
+        "Higher fertiliser needs"
+      ],
+      "answer": "C",
+      "explanation": "Disease resistance protects yields and cuts costs."
     }
   ]
 }

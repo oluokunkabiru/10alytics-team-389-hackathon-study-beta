@@ -61,6 +61,146 @@
       ],
       "answer": "B",
       "explanation": "Many move to towns for jobs and amenities."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W9-Q004",
+      "topic_id": "SS2-GEO-T1-W9",
+      "objective_id": "SS2-GEO-T1-W9-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Which of these areas in Nigeria is densely populated?",
+      "options": [
+        "Sambisa Forest",
+        "Yankari Game Reserve",
+        "The Sahel desert edge",
+        "Lagos"
+      ],
+      "answer": "D",
+      "explanation": "Lagos is a commercial centre with very high population density."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W9-Q005",
+      "topic_id": "SS2-GEO-T1-W9",
+      "objective_id": "SS2-GEO-T1-W9-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Fertile soil attracts dense population because it:",
+      "options": [
+        "Causes diseases",
+        "Reduces water supply",
+        "Makes transport difficult",
+        "Supports farming and food production"
+      ],
+      "answer": "D",
+      "explanation": "People settle where land can feed them."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W9-Q006",
+      "topic_id": "SS2-GEO-T1-W9",
+      "objective_id": "SS2-GEO-T1-W9-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Areas infested by tsetse flies are often sparsely populated because:",
+      "options": [
+        "There is too much industry",
+        "The roads are very good",
+        "The flies spread sleeping sickness in people and cattle",
+        "The soil is too fertile"
+      ],
+      "answer": "C",
+      "explanation": "Disease risk discourages settlement and livestock keeping."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W9-Q007",
+      "topic_id": "SS2-GEO-T1-W9",
+      "objective_id": "SS2-GEO-T1-W9-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "A population census is:",
+      "options": [
+        "A survey of rocks",
+        "A map of rivers",
+        "A weather report",
+        "An official count of people in a country"
+      ],
+      "answer": "D",
+      "explanation": "Censuses record numbers and characteristics of people."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W9-Q008",
+      "topic_id": "SS2-GEO-T1-W9",
+      "objective_id": "SS2-GEO-T1-W9-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Rapid population growth in cities can lead to:",
+      "options": [
+        "Overcrowding, traffic congestion and slums",
+        "Fewer people needing houses",
+        "Lower demand for water",
+        "Empty schools"
+      ],
+      "answer": "A",
+      "explanation": "Services and housing struggle to keep up with the growth."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W9-Q009",
+      "topic_id": "SS2-GEO-T1-W9",
+      "objective_id": "SS2-GEO-T1-W9-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "apply",
+      "difficulty_tag": "hard",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "A state has 4,000,000 people and an area of 20,000 km². Its population density is:",
+      "options": [
+        "2,000 people per km²",
+        "80 people per km²",
+        "200 people per km²",
+        "20 people per km²"
+      ],
+      "answer": "C",
+      "explanation": "Density = population ÷ area = 4,000,000 ÷ 20,000 = 200 per km²."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W9-Q010",
+      "topic_id": "SS2-GEO-T1-W9",
+      "objective_id": "SS2-GEO-T1-W9-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "apply",
+      "difficulty_tag": "hard",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "A rural area loses many young people to cities. The likely effect on the rural area is:",
+      "options": [
+        "Rapid industrial growth",
+        "Labour shortage on farms and an ageing population",
+        "Overcrowded schools",
+        "More young farmers"
+      ],
+      "answer": "B",
+      "explanation": "Out-migration of youth leaves fewer workers and more elderly people."
     }
   ]
 }

@@ -61,6 +61,146 @@
       ],
       "answer": "B",
       "explanation": "Parent material determines the soil's mineral content."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W3-Q004",
+      "topic_id": "SS2-AGR-T1-W3",
+      "objective_id": "SS2-AGR-T1-W3-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Which of these is a factor of soil formation?",
+      "options": [
+        "Market price",
+        "Tractors",
+        "Climate",
+        "Fertiliser"
+      ],
+      "answer": "C",
+      "explanation": "Parent material, climate, organisms, topography and time are the factors of soil formation."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W3-Q005",
+      "topic_id": "SS2-AGR-T1-W3",
+      "objective_id": "SS2-AGR-T1-W3-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Chemical weathering of rocks during soil formation involves:",
+      "options": [
+        "Breaking rocks by temperature changes only",
+        "Rocks being carried by wind",
+        "Changing the minerals in the rock, for example through oxidation",
+        "Animals trampling rocks"
+      ],
+      "answer": "C",
+      "explanation": "Chemical weathering alters rock minerals through reactions such as oxidation and hydrolysis."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W3-Q006",
+      "topic_id": "SS2-AGR-T1-W3",
+      "objective_id": "SS2-AGR-T1-W3-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Earthworms and termites help soil formation by:",
+      "options": [
+        "Making rocks harder",
+        "Mixing soil and breaking down organic matter",
+        "Removing all humus",
+        "Preventing weathering"
+      ],
+      "answer": "B",
+      "explanation": "Living organisms mix soil layers and add organic matter."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W3-Q007",
+      "topic_id": "SS2-AGR-T1-W3",
+      "objective_id": "SS2-AGR-T1-W3-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "The vertical section of soil showing its layers is called the:",
+      "options": [
+        "Soil texture",
+        "Soil pH",
+        "Soil structure",
+        "Soil profile"
+      ],
+      "answer": "D",
+      "explanation": "A soil profile shows the horizons from the surface down to the parent rock."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W3-Q008",
+      "topic_id": "SS2-AGR-T1-W3",
+      "objective_id": "SS2-AGR-T1-W3-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "The layer made of unweathered rock at the bottom of a soil profile is:",
+      "options": [
+        "Humus layer (O horizon)",
+        "Subsoil (B horizon)",
+        "Bedrock (R horizon)",
+        "Topsoil (A horizon)"
+      ],
+      "answer": "C",
+      "explanation": "The bedrock is the solid rock under the soil."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W3-Q009",
+      "topic_id": "SS2-AGR-T1-W3",
+      "objective_id": "SS2-AGR-T1-W3-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "The subsoil (B horizon) is where:",
+      "options": [
+        "Leaf litter collects",
+        "Minerals washed down from the topsoil accumulate",
+        "Rock has not weathered at all",
+        "Most humus is found"
+      ],
+      "answer": "B",
+      "explanation": "Leaching moves clay and minerals down into the B horizon."
+    },
+    {
+      "question_id": "SS2-AGR-T1-W3-Q010",
+      "topic_id": "SS2-AGR-T1-W3",
+      "objective_id": "SS2-AGR-T1-W3-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "apply",
+      "difficulty_tag": "hard",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Two soils form from the same rock, one in a hot wet area and one in a cool dry area. The soil in the hot wet area is likely to be:",
+      "options": [
+        "Without any horizons",
+        "Deeper, because weathering is faster",
+        "Exactly the same depth",
+        "Shallower, because weathering is slower"
+      ],
+      "answer": "B",
+      "explanation": "Heat and moisture speed chemical weathering, forming deeper soils."
     }
   ]
 }

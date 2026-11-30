@@ -61,6 +61,146 @@
       ],
       "answer": "B",
       "explanation": "A hygrometer (wet and dry bulb) measures humidity."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W5-Q004",
+      "topic_id": "SS2-GEO-T1-W5",
+      "objective_id": "SS2-GEO-T1-W5-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Weather is the:",
+      "options": [
+        "Condition of the atmosphere at a place over a short period",
+        "Average condition over 35 years",
+        "Height of a place",
+        "Type of soil in a place"
+      ],
+      "answer": "A",
+      "explanation": "Weather describes day-to-day atmospheric conditions."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W5-Q005",
+      "topic_id": "SS2-GEO-T1-W5",
+      "objective_id": "SS2-GEO-T1-W5-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Which of these is an element of weather?",
+      "options": [
+        "Rainfall",
+        "Altitude",
+        "Relief",
+        "Latitude"
+      ],
+      "answer": "A",
+      "explanation": "Elements include temperature, rainfall, humidity, pressure, wind and sunshine."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W5-Q006",
+      "topic_id": "SS2-GEO-T1-W5",
+      "objective_id": "SS2-GEO-T1-W5-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Rainfall is measured with a:",
+      "options": [
+        "Hygrometer",
+        "Barometer",
+        "Anemometer",
+        "Rain gauge"
+      ],
+      "answer": "D",
+      "explanation": "A rain gauge collects and measures rain in millimetres."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W5-Q007",
+      "topic_id": "SS2-GEO-T1-W5",
+      "objective_id": "SS2-GEO-T1-W5-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Wind direction is shown by a:",
+      "options": [
+        "Wind vane",
+        "Thermometer",
+        "Barometer",
+        "Rain gauge"
+      ],
+      "answer": "A",
+      "explanation": "A wind vane points to the direction from which wind blows."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W5-Q008",
+      "topic_id": "SS2-GEO-T1-W5",
+      "objective_id": "SS2-GEO-T1-W5-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "The Six's thermometer records:",
+      "options": [
+        "Humidity",
+        "Maximum and minimum temperatures",
+        "Sunshine hours",
+        "Air pressure"
+      ],
+      "answer": "B",
+      "explanation": "Six's thermometer has markers that stay at the day's highest and lowest temperatures."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W5-Q009",
+      "topic_id": "SS2-GEO-T1-W5",
+      "objective_id": "SS2-GEO-T1-W5-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "apply",
+      "difficulty_tag": "hard",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "A town recorded a maximum of 34 °C and a minimum of 22 °C. Its daily temperature range is:",
+      "options": [
+        "22 °C",
+        "56 °C",
+        "12 °C",
+        "28 °C"
+      ],
+      "answer": "C",
+      "explanation": "Range = maximum − minimum = 34 − 22 = 12 °C."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W5-Q010",
+      "topic_id": "SS2-GEO-T1-W5",
+      "objective_id": "SS2-GEO-T1-W5-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "apply",
+      "difficulty_tag": "hard",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Daily temperatures for a week were 30, 31, 29, 32, 30, 28 and 30 °C. The mean temperature is:",
+      "options": [
+        "31 °C",
+        "30 °C",
+        "29 °C",
+        "32 °C"
+      ],
+      "answer": "B",
+      "explanation": "Sum = 210; 210 ÷ 7 = 30 °C."
     }
   ]
 }

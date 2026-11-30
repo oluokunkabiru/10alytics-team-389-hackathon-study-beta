@@ -61,6 +61,146 @@
       ],
       "answer": "B",
       "explanation": "Towns offer trade, industry and services."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W10-Q004",
+      "topic_id": "SS2-GEO-T1-W10",
+      "objective_id": "SS2-GEO-T1-W10-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "A settlement is:",
+      "options": [
+        "A weather instrument",
+        "A river feature",
+        "A type of rock",
+        "A place where people live and carry out activities"
+      ],
+      "answer": "D",
+      "explanation": "Settlements range from single homesteads to large cities."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W10-Q005",
+      "topic_id": "SS2-GEO-T1-W10",
+      "objective_id": "SS2-GEO-T1-W10-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Urban settlements differ from rural ones because urban people are mainly engaged in:",
+      "options": [
+        "Farming and fishing",
+        "Secondary and tertiary occupations such as trading and manufacturing",
+        "Hunting only",
+        "Gathering fruits"
+      ],
+      "answer": "B",
+      "explanation": "Towns are centres of industry, trade and services."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W10-Q006",
+      "topic_id": "SS2-GEO-T1-W10",
+      "objective_id": "SS2-GEO-T1-W10-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "A settlement where houses are scattered far apart across farmland has a:",
+      "options": [
+        "Nucleated pattern",
+        "Planned grid pattern",
+        "Linear pattern",
+        "Dispersed pattern"
+      ],
+      "answer": "D",
+      "explanation": "Dispersed settlements have isolated homesteads."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W10-Q007",
+      "topic_id": "SS2-GEO-T1-W10",
+      "objective_id": "SS2-GEO-T1-W10-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "A nucleated settlement is one in which:",
+      "options": [
+        "There are no houses",
+        "Houses are spread out",
+        "Houses lie along a road",
+        "Buildings are clustered closely around a centre"
+      ],
+      "answer": "D",
+      "explanation": "Nucleated settlements gather around a market, water point or crossroads."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W10-Q008",
+      "topic_id": "SS2-GEO-T1-W10",
+      "objective_id": "SS2-GEO-T1-W10-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Abuja is an example of a settlement whose main function is:",
+      "options": [
+        "Fishing",
+        "Farming",
+        "Mining",
+        "Administrative"
+      ],
+      "answer": "D",
+      "explanation": "Abuja is Nigeria's capital and seat of government."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W10-Q009",
+      "topic_id": "SS2-GEO-T1-W10",
+      "objective_id": "SS2-GEO-T1-W10-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "apply",
+      "difficulty_tag": "hard",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "A town grew up where two major roads cross and now has a large market. Its main function is most likely:",
+      "options": [
+        "Commercial",
+        "Religious",
+        "Military",
+        "Mining"
+      ],
+      "answer": "A",
+      "explanation": "Route centres attract trade and markets."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W10-Q010",
+      "topic_id": "SS2-GEO-T1-W10",
+      "objective_id": "SS2-GEO-T1-W10-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "apply",
+      "difficulty_tag": "hard",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "A village with a few hundred people, mostly farmers, gets a factory and thousands of workers move in. It is undergoing:",
+      "options": [
+        "Deforestation",
+        "Ruralisation",
+        "Urbanisation",
+        "Desertification"
+      ],
+      "answer": "C",
+      "explanation": "Growth of population and non-farm work changes it into an urban place."
     }
   ]
 }

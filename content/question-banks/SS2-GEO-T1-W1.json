@@ -61,6 +61,146 @@
       ],
       "answer": "C",
       "explanation": "The crust is the thin rocky outer layer."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W1-Q004",
+      "topic_id": "SS2-GEO-T1-W1",
+      "objective_id": "SS2-GEO-T1-W1-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "The innermost layer of the earth is the:",
+      "options": [
+        "Core",
+        "Crust",
+        "Atmosphere",
+        "Mantle"
+      ],
+      "answer": "A",
+      "explanation": "The earth has a crust, a mantle and a core at the centre."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W1-Q005",
+      "topic_id": "SS2-GEO-T1-W1",
+      "objective_id": "SS2-GEO-T1-W1-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "The layer between the crust and the core is the:",
+      "options": [
+        "Stratosphere",
+        "Lithosphere",
+        "Hydrosphere",
+        "Mantle"
+      ],
+      "answer": "D",
+      "explanation": "The mantle is a thick layer of hot, partly molten rock."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W1-Q006",
+      "topic_id": "SS2-GEO-T1-W1",
+      "objective_id": "SS2-GEO-T1-W1-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "The continental crust is mainly made of lighter rocks rich in silica and aluminium, called:",
+      "options": [
+        "Sial",
+        "Sima",
+        "Magma",
+        "Nife"
+      ],
+      "answer": "A",
+      "explanation": "Sial (silica and aluminium) forms continents; sima forms the ocean floor."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W1-Q007",
+      "topic_id": "SS2-GEO-T1-W1",
+      "objective_id": "SS2-GEO-T1-W1-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Sedimentary rocks are formed by:",
+      "options": [
+        "The deposition and compaction of particles in layers",
+        "Volcanic eruptions only",
+        "The cooling of lava",
+        "Intense heat and pressure only"
+      ],
+      "answer": "A",
+      "explanation": "Sediments laid down in layers are compacted and cemented into rock."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W1-Q008",
+      "topic_id": "SS2-GEO-T1-W1",
+      "objective_id": "SS2-GEO-T1-W1-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Granite is an example of:",
+      "options": [
+        "Metamorphic rock",
+        "Organic rock",
+        "Igneous rock",
+        "Sedimentary rock"
+      ],
+      "answer": "C",
+      "explanation": "Granite forms from magma cooling slowly underground."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W1-Q009",
+      "topic_id": "SS2-GEO-T1-W1",
+      "objective_id": "SS2-GEO-T1-W1-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "hard",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Coal is an organic sedimentary rock because it is formed from:",
+      "options": [
+        "Cooled lava",
+        "Compressed remains of plants",
+        "Shells of sea animals only",
+        "Heated sandstone"
+      ],
+      "answer": "B",
+      "explanation": "Buried plant material was compacted over millions of years to form coal."
+    },
+    {
+      "question_id": "SS2-GEO-T1-W1-Q010",
+      "topic_id": "SS2-GEO-T1-W1",
+      "objective_id": "SS2-GEO-T1-W1-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "apply",
+      "difficulty_tag": "hard",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "A rock has large crystals and no layers. It most likely formed by:",
+      "options": [
+        "Evaporation of seawater",
+        "Slow cooling of magma deep underground",
+        "Rapid cooling of lava on the surface",
+        "Deposition in a river"
+      ],
+      "answer": "B",
+      "explanation": "Slow cooling allows large crystals, typical of intrusive igneous rock."
     }
   ]
 }

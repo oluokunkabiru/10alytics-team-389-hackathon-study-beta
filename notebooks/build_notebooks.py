@@ -422,7 +422,7 @@ for w, v in by_week["model AUC"].items():
 ax.set_title("AUC on test students at each point in the term")
 ax.set_xlabel("week of snapshot")
 ax.set_xticks(SNAPSHOT_WEEKS)
-ax.set_ylim(0.75, 0.95)
+ax.set_ylim(0.8, 1.0)
 ax.legend(loc="lower right")
 plt.show()
 by_week
@@ -680,62 +680,62 @@ FINDINGS = {
     "01": """
 ## What we found
 
-- 1,194 of 129,353 raw rows (0.9%) were removed. Re-sync duplicates were the largest group (515),
-  followed by impossible answer times (295).
-- 91 answers over 600 seconds were capped rather than dropped.
+- 4,027 of 438,215 raw rows (0.9%) were removed. Re-sync duplicates were the largest group (1,745),
+  followed by impossible answer times (974).
+- 335 answers over 600 seconds were capped rather than dropped.
 - 82% of answers were given in the week the topic was taught; the rest are revision.
 """,
     "02": """
 ## What we found
 
-- Practice grows through the term, from about 10,500 answers in week 1 to about 15,200 in week 10.
-- Eight of the 30 topics fall below the 50% reteach threshold. Five are in Agricultural Science,
-  so it is the subject most in need of reteaching.
-- Geography week 1 (*The earth's crust and rocks*) is the weakest topic at 34%. Part of this is a
-  faulty question (see notebook 05).
-- Schools differ widely, from 42% to 66% accuracy, so the dashboard compares each school with
+- Practice grows through the term, from about 35,800 answers in week 1 to about 51,000 in week 10.
+- Fifteen of the 30 topics fall below the 50% reteach threshold: six in Geography, five in Biology
+  and four in Agricultural Science. Overall accuracy is lower than with the first 30-question
+  banks because each topic now has harder questions (47 of the 300 are tagged hard).
+- *Farmstead planning* (Agricultural Science week 7) is the weakest topic at 37%, followed by
+  *Pollution* (Biology week 5) at 38%.
+- Schools differ widely, from 36% to 58% accuracy, so the dashboard compares each school with
   itself rather than ranking schools.
 """,
     "03": """
 ## What we found
 
-- On 400 held-out students the model reaches AUC 0.74, against 0.59 for the app's current rule.
-- Question difficulty and the student's overall mastery carry most of the signal. Mastery on the
-  topic itself adds little once those are known, because a student's few answers on one topic are
-  a noisy measure.
-- Three of the four planted hard topics are the weakest predicted. The miss, *Farmstead planning*,
-  ranks fifth, just behind *Mountains*.
+- On 399 held-out students the model reaches AUC 0.77, against 0.65 for the app's current rule.
+- Question difficulty and the student's overall mastery carry most of the signal, followed by
+  subject mastery. Mastery on the topic itself adds little once those are known.
+- All four planted hard topics are among the four weakest predicted.
 - These are results on synthetic data. They show the method works, not how it will do in schools.
 """,
     "04": """
 ## What we found
 
-- AUC is 0.83 at week 4 and 0.89 at week 10, so the model can warn teachers with six weeks of term
+- AUC is 0.92 at week 4 and 0.96 at week 10, so the model can warn teachers with six weeks of term
   left.
-- It is well calibrated (Brier 0.146 against 0.237 for the base rate), which matters because the
+- It is well calibrated (Brier 0.091 against 0.223 for the base rate), which matters because the
   app shows the percentage to students.
-- It only slightly beats mastery alone. The simulation links exam results mainly to mastery; real
-  data will show whether habits such as coverage add more.
-- At week 10, 1,168 of 2,000 students are at risk in at least one subject.
+- It beats mastery alone (AUC 0.94 against 0.89). With ten questions per topic, the share of taught
+  topics a student practises adds clear signal on top of mastery. Real data will show whether
+  this holds.
+- At week 10, 915 of 1,999 students are at risk in at least one subject.
 """,
     "05": """
 ## What we found
 
 - Both planted faulty questions are flagged, with no false flags. In each, weak students do better
   than strong ones, which is the sign of a wrong answer key.
-- The difficulty tags given when the questions were written broadly hold: easy questions measure
-  easier than medium ones. Only two questions were tagged hard, so the bank needs more hard
-  questions.
-- No question is extreme enough (under 15% or over 95% correct) to need replacing for that reason.
+- The difficulty tags given when the questions were written hold: easy questions measure easier
+  than medium ones, and medium easier than hard (mean difficulty -0.66, +0.23 and +1.12).
+- One question, SS2-BIO-T1-W5-Q010, is answered correctly by under 15% of students and should be
+  checked by a teacher before approval.
 """,
     "07": """
 ## What we found
 
-- With the placeholder assumptions, this term's usage saves about 12,800 printed sheets, 900
-  teacher hours and ₦306,000.
+- With the placeholder assumptions, this term's usage saves about 43,400 printed sheets, 900
+  teacher hours and ₦918,000.
 - Questions per printed page and price per page drive most of the money figure; source those two
   first.
-- Revision accuracy is 11 points above first-attempt accuracy, but part of this is regression to
+- Revision accuracy is 21 points above first-attempt accuracy, but part of this is regression to
   the mean. Only a pilot with a comparison group can measure the real learning gain.
 """,
 }

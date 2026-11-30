@@ -61,6 +61,146 @@
       ],
       "answer": "A",
       "explanation": "The tapeworm benefits while the host is harmed."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W3-Q004",
+      "topic_id": "SS2-BIO-T1-W3",
+      "objective_id": "SS2-BIO-T1-W3-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "An association in which one organism benefits and the other is neither harmed nor helped is:",
+      "options": [
+        "Commensalism",
+        "Parasitism",
+        "Predation",
+        "Mutualism"
+      ],
+      "answer": "A",
+      "explanation": "In commensalism only one partner gains and the other is unaffected."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W3-Q005",
+      "topic_id": "SS2-BIO-T1-W3",
+      "objective_id": "SS2-BIO-T1-W3-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Parasitism differs from mutualism because in parasitism:",
+      "options": [
+        "Both organisms are harmed",
+        "The host is harmed while the parasite benefits",
+        "Neither organism benefits",
+        "Both organisms benefit"
+      ],
+      "answer": "B",
+      "explanation": "A parasite feeds on or in its host and harms it, whereas mutualism helps both partners."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W3-Q006",
+      "topic_id": "SS2-BIO-T1-W3",
+      "objective_id": "SS2-BIO-T1-W3-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "remember",
+      "difficulty_tag": "easy",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Lichens are an example of mutualism between:",
+      "options": [
+        "A bacterium and a virus",
+        "A tapeworm and a pig",
+        "A tick and a cow",
+        "An alga and a fungus"
+      ],
+      "answer": "D",
+      "explanation": "The alga makes food by photosynthesis and the fungus provides shelter and water."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W3-Q007",
+      "topic_id": "SS2-BIO-T1-W3",
+      "objective_id": "SS2-BIO-T1-W3-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "The remora fish that attaches to a shark to feed on scraps is an example of:",
+      "options": [
+        "Parasitism",
+        "Competition",
+        "Commensalism",
+        "Mutualism"
+      ],
+      "answer": "C",
+      "explanation": "The remora gains food and transport while the shark is largely unaffected."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W3-Q008",
+      "topic_id": "SS2-BIO-T1-W3",
+      "objective_id": "SS2-BIO-T1-W3-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "apply",
+      "difficulty_tag": "medium",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Cattle egrets feed on insects disturbed by grazing cattle without affecting the cattle. This is:",
+      "options": [
+        "Mutualism",
+        "Saprophytism",
+        "Parasitism",
+        "Commensalism"
+      ],
+      "answer": "D",
+      "explanation": "The egret benefits from easier food while the cow neither gains nor loses."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W3-Q009",
+      "topic_id": "SS2-BIO-T1-W3",
+      "objective_id": "SS2-BIO-T1-W3-O1",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "understand",
+      "difficulty_tag": "hard",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "A dodder plant twines round a host and sinks haustoria into its stem. The dodder is:",
+      "options": [
+        "A parasite",
+        "A saprophyte",
+        "A commensal",
+        "A symbiont that helps the host"
+      ],
+      "answer": "A",
+      "explanation": "Dodder draws water and food from the host through haustoria, harming it."
+    },
+    {
+      "question_id": "SS2-BIO-T1-W3-Q010",
+      "topic_id": "SS2-BIO-T1-W3",
+      "objective_id": "SS2-BIO-T1-W3-O2",
+      "source": "ai",
+      "exam_year": null,
+      "bloom_level": "apply",
+      "difficulty_tag": "hard",
+      "review_status": "draft",
+      "generator_model": "claude-opus-5-5",
+      "question": "Bacteria in the rumen of a cow digest cellulose, and the cow gives them food and shelter. This shows:",
+      "options": [
+        "Mutualism",
+        "Parasitism",
+        "Predation",
+        "Commensalism"
+      ],
+      "answer": "A",
+      "explanation": "Both the cow and the bacteria benefit from living together."
     }
   ]
 }

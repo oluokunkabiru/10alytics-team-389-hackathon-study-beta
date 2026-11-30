@@ -101,7 +101,7 @@ To keep the demo focused, the hackathon build covers:
 | **Subjects** | Biology, Agricultural Science, Geography |
 | **Weeks** | Weeks 1–10 |
 | **Topics** | 30 topics (14 with sustainability content), 60 learning objectives, from the NERDC scheme of work |
-| **Questions** | 90 AI-generated questions awaiting teacher review, plus `<n>` exam-style questions (kept private, see [Section 14](#14-scope-of-this-repository-and-content-rights)) |
+| **Questions** | 300 AI-generated questions awaiting teacher review (100 per subject, 10 per weekly topic), plus `<n>` exam-style questions (kept private, see [Section 14](#14-scope-of-this-repository-and-content-rights)) |
 
 Subjects were chosen so that several weekly topics carry sustainability content (for example ecology and pollution in Biology, soil conservation and food storage in Agricultural Science), which addresses the sustainability literacy gap straight from the curriculum.
 
@@ -254,6 +254,32 @@ The full formats are in [`schema/`](schema/).
 | `generator_model` | string | AI model used, for `ai` questions |
 | `question`, `options`, `answer`, `explanation` | — | Included for AI-generated questions only |
 
+**Question banks.** `content/question-banks/` has one JSON file per weekly topic, named after its topic ID (for example `SS2-BIO-T1-W4.json`). Every bank holds 10 four-option multiple-choice questions, so each subject has 100 questions for the term. Each question is linked to one of the topic's two learning objectives and carries an answer key and a short explanation. The correct options are spread across A to D. All 300 questions are AI-generated (`generator_model: claude-opus-5-5`) and marked `draft` until a teacher approves them.
+
+| Subject | Questions | Easy / medium / hard | Remember / understand / apply |
+|---|---|---|---|
+| Biology | 100 | 42 / 42 / 16 | 39 / 40 / 21 |
+| Agricultural Science | 100 | 42 / 45 / 13 | 42 / 35 / 23 |
+| Geography | 100 | 40 / 42 / 18 | 37 / 42 / 21 |
+| **Total** | **300** | 124 / 129 / 47 | 118 / 117 / 65 |
+
+Every topic below has 10 questions:
+
+| Week | Biology | Agricultural Science | Geography |
+|---|---|---|---|
+| 1 | Nutrient cycling: the carbon cycle | Land and its uses | The earth's crust and rocks |
+| 2 | Nitrogen and water cycles | Land tenure systems | Weathering |
+| 3 | Ecological associations | Soil formation and the soil profile | Mountains |
+| 4 | Tolerance and adaptation | Soil fertility and its maintenance | Rivers and river features |
+| 5 | Pollution | Soil erosion and conservation | Elements of weather and climate |
+| 6 | Microorganisms around us | Farm surveying | Climate change |
+| 7 | Microorganisms in action | Farmstead planning | Vegetation zones of Nigeria |
+| 8 | Towards better health | Crop improvement | Environmental hazards |
+| 9 | Excretion in animals | Crop storage and food preservation | Population |
+| 10 | Conservation of natural resources | Forest management | Settlements |
+
+`tests/test_content.py` checks every bank against `schema/question.schema.json` and confirms that every question ID is unique and each question links to an objective of its own topic.
+
 **`attempts.csv`**: one row per answered question, exported from the Flutter app.
 
 | Field | Type | Description |
@@ -327,13 +353,13 @@ The Flutter app writes `attempts.csv` from its local SQLite database. The Python
 | AI generator | Share passing automatic checks | n/a | `<value>` |
 | AI generator | Share approved by teachers | n/a | `<value>` |
 | AI vs exam questions | Difference in mean Rasch difficulty on the same topics | n/a | `<value>` |
-| Weak-topic | AUC | 0.5937 (app's mastery rule) | 0.7413 |
-| Readiness | AUC | 0.8562 (mastery only) | 0.8617 (week 4: 0.8314) |
-| Readiness | Calibration (Brier, lower is better) | 0.2366 (base rate) | 0.1459 |
+| Weak-topic | AUC | 0.6526 (app's mastery rule) | 0.7735 |
+| Readiness | AUC | 0.8923 (mastery only) | 0.9420 (week 4: 0.9177) |
+| Readiness | Calibration (Brier, lower is better) | 0.2225 (base rate) | 0.0907 |
 
 | Question quality | Planted faulty questions flagged (synthetic) | n/a | 2/2, no false flags |
 
-Results are measured on 400 held-out students from the seeded synthetic data (`--seed 42`), not on real pupils. On this data the readiness model only slightly beats mastery alone, because the simulation links exam results mainly to mastery; its value is in early warning (from week 4) and in the per-student reasons.
+Results are measured on 399 held-out students from the seeded synthetic data (`--seed 42`, 1,999 of the 2,000 simulated students practised at least once), not on real pupils. They use the full 300-question banks, so each simulated session answers 10 questions per topic. On this data the readiness model beats mastery alone (AUC 0.94 against 0.89), mainly because the share of taught topics a student practises adds signal on top of mastery. It also gives early warning (AUC 0.92 at week 4) and per-student reasons. The question difficulty model separates the three difficulty tags as expected (mean Rasch difficulty −0.66 for easy, +0.23 for medium and +1.12 for hard), and flags one very hard question for teacher review.
 
 The notebooks in `notebooks/` walk through each step with charts: cleaning (01), exploration (02), the three models (03 to 05) and impact (07).
 

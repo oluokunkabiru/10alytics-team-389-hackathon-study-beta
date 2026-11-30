@@ -73,13 +73,19 @@ Screenshots from the Android build running on a phone. The app works offline: th
   <tr>
     <td align="center" width="25%"><img src="docs/screenshots/01-home.png" width="220" alt="Home screen: the current week's topics with mastery levels, and each subject's progress and readiness"><br><sub><b>Home.</b> This week's topics, mastery so far, and readiness per subject</sub></td>
     <td align="center" width="25%"><img src="docs/screenshots/02-topic.png" width="220" alt="Topic screen: week, learning objectives, sustainability badge and a button to start practice"><br><sub><b>Topic.</b> Learning objectives from the scheme of work</sub></td>
-    <td align="center" width="25%"><img src="docs/screenshots/03-quiz-correct.png" width="220" alt="Quiz question answered correctly, with an explanation"><br><sub><b>Practice.</b> Each question is labelled with its source and review status</sub></td>
-    <td align="center" width="25%"><img src="docs/screenshots/04-quiz-feedback.png" width="220" alt="Quiz question answered wrongly, showing the right answer and why"><br><sub><b>Feedback.</b> A wrong answer shows the right one and why</sub></td>
+    <td align="center" width="25%"><img src="docs/screenshots/08-quiz-question.png" width="220" alt="Quiz question with four options, a progress bar and a skip button"><br><sub><b>Question.</b> Each question is labelled with its source and review status</sub></td>
+    <td align="center" width="25%"><img src="docs/screenshots/03-quiz-correct.png" width="220" alt="Quiz question answered correctly, with an explanation"><br><sub><b>Correct.</b> The answer is confirmed with a short explanation</sub></td>
   </tr>
   <tr>
+    <td align="center"><img src="docs/screenshots/04-quiz-feedback.png" width="220" alt="Quiz question answered wrongly, showing the right answer and why"><br><sub><b>Feedback.</b> A wrong answer shows the right one and why</sub></td>
     <td align="center"><img src="docs/screenshots/05-results.png" width="220" alt="Results screen: score, skips, time, updated topic mastery and questions to review"><br><sub><b>Results.</b> Score, updated mastery and what to review</sub></td>
+    <td align="center"><img src="docs/screenshots/09-topic-after-practice.png" width="220" alt="Topic screen after practice: mastery now shows Developing at 67% with 3 answered"><br><sub><b>Progress.</b> The topic's mastery updates straight after practice</sub></td>
     <td align="center"><img src="docs/screenshots/06-subject-readiness.png" width="220" alt="Subject screen: end-of-term readiness card with reasons, and the ten weekly topics"><br><sub><b>Subject.</b> Predicted chance of passing and what is lowering it, worked out on the phone</sub></td>
-    <td align="center"><img src="docs/screenshots/07-teacher.png" width="220" alt="Teacher screen: totals, readiness by subject, topics to revisit and a mastery-by-week grid"><br><sub><b>Collect results.</b> The teacher's view: readiness, topics to revisit and mastery by week, with CSV export below</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/07-teacher.png" width="220" alt="Teacher screen: totals, readiness by subject, topics to revisit and a mastery-by-week grid"><br><sub><b>Collect results.</b> The teacher's view: readiness, topics to revisit and mastery by week</sub></td>
+    <td align="center"><img src="docs/screenshots/10-teacher-export.png" width="220" alt="Teacher screen scrolled down: mastery-by-week grid, school ID field and the Export attempts.csv button"><br><sub><b>Export.</b> Results leave the device as a CSV with random IDs only, no names</sub></td>
+    <td></td>
     <td></td>
   </tr>
 </table>
